@@ -5,7 +5,7 @@
     <parent>
         <groupId>org.springframework.boot</groupId>
         <artifactId>spring-boot-starter-parent</artifactId>
-        <version>4.1.1</version>
+        <version>4.2.0</version>
         <relativePath/> <!-- lookup parent from repository -->
     </parent>
     <groupId>com.mptc.training</groupId>
@@ -22,6 +22,9 @@
         <module>customer-service</module>
         <module>gateway-service</module>
         <module>user-service</module>
+        <module>common/common-core</module>
+        <module>notification-service</module>
+        <module>common/common-rocketmq</module>
     </modules>
 
     <properties>
@@ -30,7 +33,7 @@
         <lombok-mapstruct-binding.version>0.2.0</lombok-mapstruct-binding.version>
         <maven-compiler-plugin.version>3.15.0</maven-compiler-plugin.version>
         <spring-cloud-alibaba.version>2025.1.0.0</spring-cloud-alibaba.version>
-        <spring-cloud.version>2025.1.2</spring-cloud.version>
+        <spring-cloud.version>2026.0.0</spring-cloud.version>
     </properties>
 
     <dependencyManagement>
@@ -38,6 +41,11 @@
             <dependency>
                 <groupId>com.mptc.training</groupId>
                 <artifactId>common-domain</artifactId>
+                <version>${project.version}</version>
+            </dependency>
+            <dependency>
+                <groupId>com.mptc.training</groupId>
+                <artifactId>common-rocketmq</artifactId>
                 <version>${project.version}</version>
             </dependency>
             <dependency>
@@ -50,7 +58,11 @@
                 <artifactId>common-restapi</artifactId>
                 <version>${project.version}</version>
             </dependency>
-
+            <dependency>
+                <groupId>com.mptc.training</groupId>
+                <artifactId>common-core</artifactId>
+                <version>${project.version}</version>
+            </dependency>
             <dependency>
                 <groupId>com.mptc.training</groupId>
                 <artifactId>order-domain-core</artifactId>

@@ -1,10 +1,10 @@
-2026-10-30 15:21:02,778 INFO PERFORMANCE:|serviceCount|ipCount|subscribeCount|maxPushCost|avgPushCost|totalPushCount|failPushCount
+2026-12-02 17:39:02,425 INFO PERFORMANCE:|serviceCount|ipCount|subscribeCount|maxPushCost|avgPushCost|totalPushCount|failPushCount
 
-2026-10-30 15:21:02,785 INFO DISTRO:|V1SyncDone|V1SyncFail|V2SyncDone|V2SyncFail|V2VerifyFail|
+2026-12-02 17:39:02,433 INFO DISTRO:|V1SyncDone|V1SyncFail|V2SyncDone|V2SyncFail|V2VerifyFail|
 
-2026-10-30 15:21:02,785 INFO PERFORMANCE:|0|0|0|-1|-1|0|0
+2026-12-02 17:39:02,433 INFO PERFORMANCE:|0|0|0|-1|-1|0|0
 
-2026-10-30 15:21:02,789 INFO Task worker status: 
+2026-12-02 17:39:02,436 INFO Task worker status: 
 naming_0%16, pending tasks: 0
 naming_1%16, pending tasks: 0
 naming_2%16, pending tasks: 0
@@ -23,11 +23,11 @@ naming_14%16, pending tasks: 0
 naming_15%16, pending tasks: 0
 
 
-2026-10-30 15:21:02,791 INFO DISTRO:|0|0|0|
+2026-12-02 17:39:02,476 INFO DISTRO:|0|0|0|
 
-2026-10-30 15:22:02,785 INFO PERFORMANCE:|1|1|1|605|605|1|0
+2026-12-02 17:40:02,472 INFO PERFORMANCE:|0|0|0|-1|-1|0|0
 
-2026-10-30 15:22:02,787 INFO Task worker status: 
+2026-12-02 17:40:02,473 INFO Task worker status: 
 naming_0%16, pending tasks: 0
 naming_1%16, pending tasks: 0
 naming_2%16, pending tasks: 0
@@ -46,11 +46,11 @@ naming_14%16, pending tasks: 0
 naming_15%16, pending tasks: 0
 
 
-2026-10-30 15:22:02,788 INFO DISTRO:|0|0|0|
+2026-12-02 17:40:02,473 INFO DISTRO:|0|0|0|
 
-2026-10-30 15:23:02,782 INFO PERFORMANCE:|1|1|1|-1|-1|1|0
+2026-12-02 17:41:02,470 INFO PERFORMANCE:|0|0|0|-1|-1|0|0
 
-2026-10-30 15:23:02,783 INFO Task worker status: 
+2026-12-02 17:41:02,471 INFO Task worker status: 
 naming_0%16, pending tasks: 0
 naming_1%16, pending tasks: 0
 naming_2%16, pending tasks: 0
@@ -69,11 +69,11 @@ naming_14%16, pending tasks: 0
 naming_15%16, pending tasks: 0
 
 
-2026-10-30 15:23:02,784 INFO DISTRO:|0|0|0|
+2026-12-02 17:41:02,471 INFO DISTRO:|0|0|0|
 
-2026-10-30 15:24:02,781 INFO PERFORMANCE:|2|2|1|-1|-1|1|0
+2026-12-02 17:42:02,468 INFO PERFORMANCE:|0|0|0|-1|-1|0|0
 
-2026-10-30 15:24:02,781 INFO Task worker status: 
+2026-12-02 17:42:02,469 INFO Task worker status: 
 naming_0%16, pending tasks: 0
 naming_1%16, pending tasks: 0
 naming_2%16, pending tasks: 0
@@ -92,11 +92,11 @@ naming_14%16, pending tasks: 0
 naming_15%16, pending tasks: 0
 
 
-2026-10-30 15:24:02,781 INFO DISTRO:|0|0|0|
+2026-12-02 17:42:02,469 INFO DISTRO:|0|0|0|
 
-2026-10-30 15:25:02,779 INFO PERFORMANCE:|2|2|2|595|595|2|0
+2026-12-02 17:43:02,465 INFO PERFORMANCE:|0|0|0|-1|-1|0|0
 
-2026-10-30 15:25:02,780 INFO Task worker status: 
+2026-12-02 17:43:02,466 INFO Task worker status: 
 naming_0%16, pending tasks: 0
 naming_1%16, pending tasks: 0
 naming_2%16, pending tasks: 0
@@ -115,11 +115,11 @@ naming_14%16, pending tasks: 0
 naming_15%16, pending tasks: 0
 
 
-2026-10-30 15:25:02,780 INFO DISTRO:|0|0|0|
+2026-12-02 17:43:02,467 INFO DISTRO:|0|0|0|
 
-2026-10-30 15:26:02,778 INFO PERFORMANCE:|2|2|2|-1|-1|2|0
+2026-12-02 17:44:02,464 INFO PERFORMANCE:|0|0|0|-1|-1|0|0
 
-2026-10-30 15:26:02,839 INFO Task worker status: 
+2026-12-02 17:44:02,464 INFO Task worker status: 
 naming_0%16, pending tasks: 0
 naming_1%16, pending tasks: 0
 naming_2%16, pending tasks: 0
@@ -138,11 +138,11 @@ naming_14%16, pending tasks: 0
 naming_15%16, pending tasks: 0
 
 
-2026-10-30 15:26:02,976 INFO DISTRO:|0|0|0|
+2026-12-02 17:44:02,465 INFO DISTRO:|0|0|0|
 
-2026-10-30 15:27:03,048 INFO PERFORMANCE:|2|2|2|-1|-1|2|0
+2026-12-02 17:45:02,461 INFO PERFORMANCE:|0|0|0|-1|-1|0|0
 
-2026-10-30 15:27:03,049 INFO Task worker status: 
+2026-12-02 17:45:02,464 INFO Task worker status: 
 naming_0%16, pending tasks: 0
 naming_1%16, pending tasks: 0
 naming_2%16, pending tasks: 0
@@ -161,11 +161,11 @@ naming_14%16, pending tasks: 0
 naming_15%16, pending tasks: 0
 
 
-2026-10-30 15:27:03,049 INFO DISTRO:|0|0|0|
+2026-12-02 17:45:02,466 INFO DISTRO:|0|0|0|
 
-2026-10-30 15:28:03,047 INFO PERFORMANCE:|2|2|2|-1|-1|2|0
+2026-12-02 17:46:02,465 INFO PERFORMANCE:|0|0|0|-1|-1|0|0
 
-2026-10-30 15:28:03,050 INFO Task worker status: 
+2026-12-02 17:46:02,466 INFO Task worker status: 
 naming_0%16, pending tasks: 0
 naming_1%16, pending tasks: 0
 naming_2%16, pending tasks: 0
@@ -184,11 +184,11 @@ naming_14%16, pending tasks: 0
 naming_15%16, pending tasks: 0
 
 
-2026-10-30 15:28:03,052 INFO DISTRO:|0|0|0|
+2026-12-02 17:46:02,467 INFO DISTRO:|0|0|0|
 
-2026-10-30 15:29:03,052 INFO PERFORMANCE:|2|2|2|-1|-1|2|0
+2026-12-02 17:47:02,463 INFO PERFORMANCE:|1|1|1|576|576|1|0
 
-2026-10-30 15:29:03,052 INFO Task worker status: 
+2026-12-02 17:47:02,463 INFO Task worker status: 
 naming_0%16, pending tasks: 0
 naming_1%16, pending tasks: 0
 naming_2%16, pending tasks: 0
@@ -207,11 +207,11 @@ naming_14%16, pending tasks: 0
 naming_15%16, pending tasks: 0
 
 
-2026-10-30 15:29:03,053 INFO DISTRO:|0|0|0|
+2026-12-02 17:47:02,464 INFO DISTRO:|0|0|0|
 
-2026-10-30 15:30:03,050 INFO PERFORMANCE:|2|0|0|-1|-1|2|0
+2026-12-02 17:48:02,460 INFO PERFORMANCE:|2|2|2|587|587|2|0
 
-2026-10-30 15:30:03,051 INFO Task worker status: 
+2026-12-02 17:48:02,461 INFO Task worker status: 
 naming_0%16, pending tasks: 0
 naming_1%16, pending tasks: 0
 naming_2%16, pending tasks: 0
@@ -230,15 +230,15 @@ naming_14%16, pending tasks: 0
 naming_15%16, pending tasks: 0
 
 
-2026-10-30 15:30:03,052 INFO DISTRO:|0|0|0|
+2026-12-02 17:48:02,462 INFO DISTRO:|0|0|0|
 
-2026-10-30 15:31:03,049 INFO PERFORMANCE:|serviceCount|ipCount|subscribeCount|maxPushCost|avgPushCost|totalPushCount|failPushCount
+2026-12-02 17:49:02,459 INFO PERFORMANCE:|serviceCount|ipCount|subscribeCount|maxPushCost|avgPushCost|totalPushCount|failPushCount
 
-2026-10-30 15:31:03,050 INFO DISTRO:|V1SyncDone|V1SyncFail|V2SyncDone|V2SyncFail|V2VerifyFail|
+2026-12-02 17:49:02,460 INFO DISTRO:|V1SyncDone|V1SyncFail|V2SyncDone|V2SyncFail|V2VerifyFail|
 
-2026-10-30 15:31:03,050 INFO PERFORMANCE:|2|2|2|612|593|5|0
+2026-12-02 17:49:02,460 INFO PERFORMANCE:|2|2|2|-1|-1|2|0
 
-2026-10-30 15:31:03,051 INFO Task worker status: 
+2026-12-02 17:49:02,461 INFO Task worker status: 
 naming_0%16, pending tasks: 0
 naming_1%16, pending tasks: 0
 naming_2%16, pending tasks: 0
@@ -257,11 +257,11 @@ naming_14%16, pending tasks: 0
 naming_15%16, pending tasks: 0
 
 
-2026-10-30 15:31:03,051 INFO DISTRO:|0|0|0|
+2026-12-02 17:49:02,461 INFO DISTRO:|0|0|0|
 
-2026-10-30 15:32:03,048 INFO PERFORMANCE:|2|2|2|597|596|7|0
+2026-12-02 17:50:02,458 INFO PERFORMANCE:|2|2|2|-1|-1|2|0
 
-2026-10-30 15:32:03,049 INFO Task worker status: 
+2026-12-02 17:50:02,459 INFO Task worker status: 
 naming_0%16, pending tasks: 0
 naming_1%16, pending tasks: 0
 naming_2%16, pending tasks: 0
@@ -280,11 +280,11 @@ naming_14%16, pending tasks: 0
 naming_15%16, pending tasks: 0
 
 
-2026-10-30 15:32:03,050 INFO DISTRO:|0|0|0|
+2026-12-02 17:50:02,459 INFO DISTRO:|0|0|0|
 
-2026-10-30 15:33:03,047 INFO PERFORMANCE:|2|2|2|-1|-1|7|0
+2026-12-02 17:51:02,454 INFO PERFORMANCE:|2|2|2|-1|-1|2|0
 
-2026-10-30 15:33:03,049 INFO Task worker status: 
+2026-12-02 17:51:02,455 INFO Task worker status: 
 naming_0%16, pending tasks: 0
 naming_1%16, pending tasks: 0
 naming_2%16, pending tasks: 0
@@ -303,11 +303,11 @@ naming_14%16, pending tasks: 0
 naming_15%16, pending tasks: 0
 
 
-2026-10-30 15:33:03,049 INFO DISTRO:|0|0|0|
+2026-12-02 17:51:02,456 INFO DISTRO:|0|0|0|
 
-2026-10-30 15:34:03,047 INFO PERFORMANCE:|2|2|2|-1|-1|7|0
+2026-12-02 17:52:02,453 INFO PERFORMANCE:|2|2|2|-1|-1|2|0
 
-2026-10-30 15:34:03,047 INFO Task worker status: 
+2026-12-02 17:52:02,454 INFO Task worker status: 
 naming_0%16, pending tasks: 0
 naming_1%16, pending tasks: 0
 naming_2%16, pending tasks: 0
@@ -326,11 +326,11 @@ naming_14%16, pending tasks: 0
 naming_15%16, pending tasks: 0
 
 
-2026-10-30 15:34:03,048 INFO DISTRO:|0|0|0|
+2026-12-02 17:52:02,454 INFO DISTRO:|0|0|0|
 
-2026-10-30 15:35:03,045 INFO PERFORMANCE:|2|2|2|-1|-1|7|0
+2026-12-02 17:53:02,451 INFO PERFORMANCE:|2|2|2|-1|-1|2|0
 
-2026-10-30 15:35:03,046 INFO Task worker status: 
+2026-12-02 17:53:02,452 INFO Task worker status: 
 naming_0%16, pending tasks: 0
 naming_1%16, pending tasks: 0
 naming_2%16, pending tasks: 0
@@ -349,11 +349,11 @@ naming_14%16, pending tasks: 0
 naming_15%16, pending tasks: 0
 
 
-2026-10-30 15:35:03,047 INFO DISTRO:|0|0|0|
+2026-12-02 17:53:02,452 INFO DISTRO:|0|0|0|
 
-2026-10-30 15:36:03,044 INFO PERFORMANCE:|2|2|2|-1|-1|7|0
+2026-12-02 17:54:02,449 INFO PERFORMANCE:|2|2|2|-1|-1|2|0
 
-2026-10-30 15:36:03,045 INFO Task worker status: 
+2026-12-02 17:54:02,449 INFO Task worker status: 
 naming_0%16, pending tasks: 0
 naming_1%16, pending tasks: 0
 naming_2%16, pending tasks: 0
@@ -372,11 +372,11 @@ naming_14%16, pending tasks: 0
 naming_15%16, pending tasks: 0
 
 
-2026-10-30 15:36:03,045 INFO DISTRO:|0|0|0|
+2026-12-02 17:54:02,450 INFO DISTRO:|0|0|0|
 
-2026-10-30 15:37:03,042 INFO PERFORMANCE:|2|2|2|-1|-1|7|0
+2026-12-02 17:55:02,446 INFO PERFORMANCE:|2|2|2|-1|-1|2|0
 
-2026-10-30 15:37:03,043 INFO Task worker status: 
+2026-12-02 17:55:02,447 INFO Task worker status: 
 naming_0%16, pending tasks: 0
 naming_1%16, pending tasks: 0
 naming_2%16, pending tasks: 0
@@ -395,11 +395,11 @@ naming_14%16, pending tasks: 0
 naming_15%16, pending tasks: 0
 
 
-2026-10-30 15:37:03,043 INFO DISTRO:|0|0|0|
+2026-12-02 17:55:02,448 INFO DISTRO:|0|0|0|
 
-2026-10-30 15:38:03,041 INFO PERFORMANCE:|2|2|2|-1|-1|7|0
+2026-12-02 17:56:02,445 INFO PERFORMANCE:|2|2|2|-1|-1|2|0
 
-2026-10-30 15:38:03,042 INFO Task worker status: 
+2026-12-02 17:56:02,446 INFO Task worker status: 
 naming_0%16, pending tasks: 0
 naming_1%16, pending tasks: 0
 naming_2%16, pending tasks: 0
@@ -418,11 +418,11 @@ naming_14%16, pending tasks: 0
 naming_15%16, pending tasks: 0
 
 
-2026-10-30 15:38:03,043 INFO DISTRO:|0|0|0|
+2026-12-02 17:56:02,446 INFO DISTRO:|0|0|0|
 
-2026-10-30 15:39:03,040 INFO PERFORMANCE:|2|2|2|-1|-1|7|0
+2026-12-02 17:57:02,442 INFO PERFORMANCE:|2|2|2|-1|-1|2|0
 
-2026-10-30 15:39:03,041 INFO Task worker status: 
+2026-12-02 17:57:02,443 INFO Task worker status: 
 naming_0%16, pending tasks: 0
 naming_1%16, pending tasks: 0
 naming_2%16, pending tasks: 0
@@ -441,11 +441,11 @@ naming_14%16, pending tasks: 0
 naming_15%16, pending tasks: 0
 
 
-2026-10-30 15:39:03,042 INFO DISTRO:|0|0|0|
+2026-12-02 17:57:02,443 INFO DISTRO:|0|0|0|
 
-2026-10-30 15:40:03,040 INFO PERFORMANCE:|2|2|2|-1|-1|7|0
+2026-12-02 17:58:02,440 INFO PERFORMANCE:|2|2|2|-1|-1|2|0
 
-2026-10-30 15:40:03,041 INFO Task worker status: 
+2026-12-02 17:58:02,441 INFO Task worker status: 
 naming_0%16, pending tasks: 0
 naming_1%16, pending tasks: 0
 naming_2%16, pending tasks: 0
@@ -464,15 +464,15 @@ naming_14%16, pending tasks: 0
 naming_15%16, pending tasks: 0
 
 
-2026-10-30 15:40:03,041 INFO DISTRO:|0|0|0|
+2026-12-02 17:58:02,441 INFO DISTRO:|0|0|0|
 
-2026-10-30 15:41:03,039 INFO PERFORMANCE:|serviceCount|ipCount|subscribeCount|maxPushCost|avgPushCost|totalPushCount|failPushCount
+2026-12-02 17:59:02,438 INFO PERFORMANCE:|serviceCount|ipCount|subscribeCount|maxPushCost|avgPushCost|totalPushCount|failPushCount
 
-2026-10-30 15:41:03,039 INFO DISTRO:|V1SyncDone|V1SyncFail|V2SyncDone|V2SyncFail|V2VerifyFail|
+2026-12-02 17:59:02,439 INFO DISTRO:|V1SyncDone|V1SyncFail|V2SyncDone|V2SyncFail|V2VerifyFail|
 
-2026-10-30 15:41:03,040 INFO PERFORMANCE:|2|2|2|-1|-1|7|0
+2026-12-02 17:59:02,439 INFO PERFORMANCE:|2|2|2|-1|-1|2|0
 
-2026-10-30 15:41:03,040 INFO Task worker status: 
+2026-12-02 17:59:02,439 INFO Task worker status: 
 naming_0%16, pending tasks: 0
 naming_1%16, pending tasks: 0
 naming_2%16, pending tasks: 0
@@ -491,11 +491,11 @@ naming_14%16, pending tasks: 0
 naming_15%16, pending tasks: 0
 
 
-2026-10-30 15:41:03,041 INFO DISTRO:|0|0|0|
+2026-12-02 17:59:02,440 INFO DISTRO:|0|0|0|
 
-2026-10-30 15:42:03,038 INFO PERFORMANCE:|2|2|2|-1|-1|7|0
+2026-12-02 18:00:02,436 INFO PERFORMANCE:|2|2|2|-1|-1|2|0
 
-2026-10-30 15:42:03,039 INFO Task worker status: 
+2026-12-02 18:00:02,437 INFO Task worker status: 
 naming_0%16, pending tasks: 0
 naming_1%16, pending tasks: 0
 naming_2%16, pending tasks: 0
@@ -514,11 +514,11 @@ naming_14%16, pending tasks: 0
 naming_15%16, pending tasks: 0
 
 
-2026-10-30 15:42:03,039 INFO DISTRO:|0|0|0|
+2026-12-02 18:00:02,438 INFO DISTRO:|0|0|0|
 
-2026-10-30 15:43:03,037 INFO PERFORMANCE:|2|2|2|-1|-1|7|0
+2026-12-02 18:01:02,435 INFO PERFORMANCE:|2|2|2|-1|-1|2|0
 
-2026-10-30 15:43:03,038 INFO Task worker status: 
+2026-12-02 18:01:02,435 INFO Task worker status: 
 naming_0%16, pending tasks: 0
 naming_1%16, pending tasks: 0
 naming_2%16, pending tasks: 0
@@ -537,11 +537,11 @@ naming_14%16, pending tasks: 0
 naming_15%16, pending tasks: 0
 
 
-2026-10-30 15:43:03,039 INFO DISTRO:|0|0|0|
+2026-12-02 18:01:02,436 INFO DISTRO:|0|0|0|
 
-2026-10-30 15:44:03,036 INFO PERFORMANCE:|2|2|2|-1|-1|7|0
+2026-12-02 18:02:02,433 INFO PERFORMANCE:|2|2|2|-1|-1|2|0
 
-2026-10-30 15:44:03,037 INFO Task worker status: 
+2026-12-02 18:02:02,434 INFO Task worker status: 
 naming_0%16, pending tasks: 0
 naming_1%16, pending tasks: 0
 naming_2%16, pending tasks: 0
@@ -560,11 +560,11 @@ naming_14%16, pending tasks: 0
 naming_15%16, pending tasks: 0
 
 
-2026-10-30 15:44:03,038 INFO DISTRO:|0|0|0|
+2026-12-02 18:02:02,435 INFO DISTRO:|0|0|0|
 
-2026-10-30 15:45:03,036 INFO PERFORMANCE:|2|2|2|-1|-1|7|0
+2026-12-02 18:03:02,431 INFO PERFORMANCE:|2|1|2|596|596|3|0
 
-2026-10-30 15:45:03,036 INFO Task worker status: 
+2026-12-02 18:03:02,432 INFO Task worker status: 
 naming_0%16, pending tasks: 0
 naming_1%16, pending tasks: 0
 naming_2%16, pending tasks: 0
@@ -583,11 +583,11 @@ naming_14%16, pending tasks: 0
 naming_15%16, pending tasks: 0
 
 
-2026-10-30 15:45:03,037 INFO DISTRO:|0|0|0|
+2026-12-02 18:03:02,433 INFO DISTRO:|0|0|0|
 
-2026-10-30 15:46:03,035 INFO PERFORMANCE:|2|2|2|-1|-1|7|0
+2026-12-02 18:04:02,430 INFO PERFORMANCE:|2|2|2|543|543|4|0
 
-2026-10-30 15:46:03,038 INFO Task worker status: 
+2026-12-02 18:04:02,431 INFO Task worker status: 
 naming_0%16, pending tasks: 0
 naming_1%16, pending tasks: 0
 naming_2%16, pending tasks: 0
@@ -606,11 +606,11 @@ naming_14%16, pending tasks: 0
 naming_15%16, pending tasks: 0
 
 
-2026-10-30 15:46:03,040 INFO DISTRO:|0|0|0|
+2026-12-02 18:04:02,432 INFO DISTRO:|0|0|0|
 
-2026-10-30 15:47:03,040 INFO PERFORMANCE:|2|2|2|-1|-1|7|0
+2026-12-02 18:05:02,428 INFO PERFORMANCE:|2|2|2|-1|-1|4|0
 
-2026-10-30 15:47:03,041 INFO Task worker status: 
+2026-12-02 18:05:02,429 INFO Task worker status: 
 naming_0%16, pending tasks: 0
 naming_1%16, pending tasks: 0
 naming_2%16, pending tasks: 0
@@ -629,11 +629,11 @@ naming_14%16, pending tasks: 0
 naming_15%16, pending tasks: 0
 
 
-2026-10-30 15:47:03,041 INFO DISTRO:|0|0|0|
+2026-12-02 18:05:02,430 INFO DISTRO:|0|0|0|
 
-2026-10-30 15:48:03,039 INFO PERFORMANCE:|2|2|2|-1|-1|7|0
+2026-12-02 18:06:02,427 INFO PERFORMANCE:|2|2|2|-1|-1|4|0
 
-2026-10-30 15:48:03,040 INFO Task worker status: 
+2026-12-02 18:06:02,428 INFO Task worker status: 
 naming_0%16, pending tasks: 0
 naming_1%16, pending tasks: 0
 naming_2%16, pending tasks: 0
@@ -652,11 +652,11 @@ naming_14%16, pending tasks: 0
 naming_15%16, pending tasks: 0
 
 
-2026-10-30 15:48:03,041 INFO DISTRO:|0|0|0|
+2026-12-02 18:06:02,429 INFO DISTRO:|0|0|0|
 
-2026-10-30 15:49:03,038 INFO PERFORMANCE:|2|2|2|-1|-1|7|0
+2026-12-02 18:07:02,426 INFO PERFORMANCE:|2|2|2|-1|-1|4|0
 
-2026-10-30 15:49:03,039 INFO Task worker status: 
+2026-12-02 18:07:02,427 INFO Task worker status: 
 naming_0%16, pending tasks: 0
 naming_1%16, pending tasks: 0
 naming_2%16, pending tasks: 0
@@ -675,11 +675,11 @@ naming_14%16, pending tasks: 0
 naming_15%16, pending tasks: 0
 
 
-2026-10-30 15:49:03,039 INFO DISTRO:|0|0|0|
+2026-12-02 18:07:02,427 INFO DISTRO:|0|0|0|
 
-2026-10-30 15:50:03,036 INFO PERFORMANCE:|2|2|2|-1|-1|7|0
+2026-12-02 18:08:02,424 INFO PERFORMANCE:|2|2|2|-1|-1|4|0
 
-2026-10-30 15:50:03,037 INFO Task worker status: 
+2026-12-02 18:08:02,424 INFO Task worker status: 
 naming_0%16, pending tasks: 0
 naming_1%16, pending tasks: 0
 naming_2%16, pending tasks: 0
@@ -698,15 +698,15 @@ naming_14%16, pending tasks: 0
 naming_15%16, pending tasks: 0
 
 
-2026-10-30 15:50:03,037 INFO DISTRO:|0|0|0|
+2026-12-02 18:08:02,425 INFO DISTRO:|0|0|0|
 
-2026-10-30 15:51:03,034 INFO PERFORMANCE:|serviceCount|ipCount|subscribeCount|maxPushCost|avgPushCost|totalPushCount|failPushCount
+2026-12-02 18:09:02,422 INFO PERFORMANCE:|serviceCount|ipCount|subscribeCount|maxPushCost|avgPushCost|totalPushCount|failPushCount
 
-2026-10-30 15:51:03,035 INFO DISTRO:|V1SyncDone|V1SyncFail|V2SyncDone|V2SyncFail|V2VerifyFail|
+2026-12-02 18:09:02,422 INFO DISTRO:|V1SyncDone|V1SyncFail|V2SyncDone|V2SyncFail|V2VerifyFail|
 
-2026-10-30 15:51:03,036 INFO PERFORMANCE:|2|2|2|-1|-1|7|0
+2026-12-02 18:09:02,423 INFO PERFORMANCE:|2|2|2|-1|-1|4|0
 
-2026-10-30 15:51:03,036 INFO Task worker status: 
+2026-12-02 18:09:02,423 INFO Task worker status: 
 naming_0%16, pending tasks: 0
 naming_1%16, pending tasks: 0
 naming_2%16, pending tasks: 0
@@ -725,11 +725,11 @@ naming_14%16, pending tasks: 0
 naming_15%16, pending tasks: 0
 
 
-2026-10-30 15:51:03,036 INFO DISTRO:|0|0|0|
+2026-12-02 18:09:02,424 INFO DISTRO:|0|0|0|
 
-2026-10-30 15:52:03,034 INFO PERFORMANCE:|2|2|2|-1|-1|7|0
+2026-12-02 18:10:02,421 INFO PERFORMANCE:|2|2|2|-1|-1|4|0
 
-2026-10-30 15:52:03,038 INFO Task worker status: 
+2026-12-02 18:10:02,422 INFO Task worker status: 
 naming_0%16, pending tasks: 0
 naming_1%16, pending tasks: 0
 naming_2%16, pending tasks: 0
@@ -748,11 +748,11 @@ naming_14%16, pending tasks: 0
 naming_15%16, pending tasks: 0
 
 
-2026-10-30 15:52:03,040 INFO DISTRO:|0|0|0|
+2026-12-02 18:10:02,422 INFO DISTRO:|0|0|0|
 
-2026-10-30 15:53:03,039 INFO PERFORMANCE:|2|2|2|-1|-1|7|0
+2026-12-02 18:11:02,419 INFO PERFORMANCE:|2|2|2|-1|-1|4|0
 
-2026-10-30 15:53:03,040 INFO Task worker status: 
+2026-12-02 18:11:02,420 INFO Task worker status: 
 naming_0%16, pending tasks: 0
 naming_1%16, pending tasks: 0
 naming_2%16, pending tasks: 0
@@ -771,11 +771,11 @@ naming_14%16, pending tasks: 0
 naming_15%16, pending tasks: 0
 
 
-2026-10-30 15:53:03,040 INFO DISTRO:|0|0|0|
+2026-12-02 18:11:02,420 INFO DISTRO:|0|0|0|
 
-2026-10-30 15:54:03,040 INFO PERFORMANCE:|2|2|2|-1|-1|7|0
+2026-12-02 18:12:02,417 INFO PERFORMANCE:|2|2|2|-1|-1|4|0
 
-2026-10-30 15:54:03,041 INFO Task worker status: 
+2026-12-02 18:12:02,418 INFO Task worker status: 
 naming_0%16, pending tasks: 0
 naming_1%16, pending tasks: 0
 naming_2%16, pending tasks: 0
@@ -794,11 +794,11 @@ naming_14%16, pending tasks: 0
 naming_15%16, pending tasks: 0
 
 
-2026-10-30 15:54:03,041 INFO DISTRO:|0|0|0|
+2026-12-02 18:12:02,419 INFO DISTRO:|0|0|0|
 
-2026-10-30 15:55:03,040 INFO PERFORMANCE:|2|2|2|-1|-1|7|0
+2026-12-02 18:13:02,417 INFO PERFORMANCE:|2|2|2|-1|-1|4|0
 
-2026-10-30 15:55:03,041 INFO Task worker status: 
+2026-12-02 18:13:02,418 INFO Task worker status: 
 naming_0%16, pending tasks: 0
 naming_1%16, pending tasks: 0
 naming_2%16, pending tasks: 0
@@ -817,11 +817,11 @@ naming_14%16, pending tasks: 0
 naming_15%16, pending tasks: 0
 
 
-2026-10-30 15:55:03,041 INFO DISTRO:|0|0|0|
+2026-12-02 18:13:02,418 INFO DISTRO:|0|0|0|
 
-2026-10-30 15:56:03,040 INFO PERFORMANCE:|2|2|2|-1|-1|7|0
+2026-12-02 18:14:02,416 INFO PERFORMANCE:|2|2|2|-1|-1|4|0
 
-2026-10-30 15:56:03,040 INFO Task worker status: 
+2026-12-02 18:14:02,417 INFO Task worker status: 
 naming_0%16, pending tasks: 0
 naming_1%16, pending tasks: 0
 naming_2%16, pending tasks: 0
@@ -840,11 +840,11 @@ naming_14%16, pending tasks: 0
 naming_15%16, pending tasks: 0
 
 
-2026-10-30 15:56:03,041 INFO DISTRO:|0|0|0|
+2026-12-02 18:14:02,417 INFO DISTRO:|0|0|0|
 
-2026-10-30 15:57:03,040 INFO PERFORMANCE:|2|2|2|-1|-1|7|0
+2026-12-02 18:15:02,414 INFO PERFORMANCE:|2|2|2|-1|-1|4|0
 
-2026-10-30 15:57:03,040 INFO Task worker status: 
+2026-12-02 18:15:02,415 INFO Task worker status: 
 naming_0%16, pending tasks: 0
 naming_1%16, pending tasks: 0
 naming_2%16, pending tasks: 0
@@ -863,11 +863,11 @@ naming_14%16, pending tasks: 0
 naming_15%16, pending tasks: 0
 
 
-2026-10-30 15:57:03,041 INFO DISTRO:|0|0|0|
+2026-12-02 18:15:02,416 INFO DISTRO:|0|0|0|
 
-2026-10-30 15:58:03,040 INFO PERFORMANCE:|2|2|2|-1|-1|7|0
+2026-12-02 18:16:02,413 INFO PERFORMANCE:|2|2|2|-1|-1|4|0
 
-2026-10-30 15:58:03,040 INFO Task worker status: 
+2026-12-02 18:16:02,413 INFO Task worker status: 
 naming_0%16, pending tasks: 0
 naming_1%16, pending tasks: 0
 naming_2%16, pending tasks: 0
@@ -886,11 +886,11 @@ naming_14%16, pending tasks: 0
 naming_15%16, pending tasks: 0
 
 
-2026-10-30 15:58:03,041 INFO DISTRO:|0|0|0|
+2026-12-02 18:16:02,414 INFO DISTRO:|0|0|0|
 
-2026-10-30 15:59:03,037 INFO PERFORMANCE:|2|2|2|-1|-1|7|0
+2026-12-02 18:17:02,411 INFO PERFORMANCE:|2|1|2|583|583|5|0
 
-2026-10-30 15:59:03,038 INFO Task worker status: 
+2026-12-02 18:17:02,413 INFO Task worker status: 
 naming_0%16, pending tasks: 0
 naming_1%16, pending tasks: 0
 naming_2%16, pending tasks: 0
@@ -909,11 +909,11 @@ naming_14%16, pending tasks: 0
 naming_15%16, pending tasks: 0
 
 
-2026-10-30 15:59:03,039 INFO DISTRO:|0|0|0|
+2026-12-02 18:17:02,413 INFO DISTRO:|0|0|0|
 
-2026-10-30 16:00:03,034 INFO PERFORMANCE:|2|2|2|-1|-1|7|0
+2026-12-02 18:18:02,411 INFO PERFORMANCE:|2|2|2|518|518|6|0
 
-2026-10-30 16:00:03,035 INFO Task worker status: 
+2026-12-02 18:18:02,412 INFO Task worker status: 
 naming_0%16, pending tasks: 0
 naming_1%16, pending tasks: 0
 naming_2%16, pending tasks: 0
@@ -932,15 +932,15 @@ naming_14%16, pending tasks: 0
 naming_15%16, pending tasks: 0
 
 
-2026-10-30 16:00:03,036 INFO DISTRO:|0|0|0|
+2026-12-02 18:18:02,412 INFO DISTRO:|0|0|0|
 
-2026-10-30 16:01:03,035 INFO PERFORMANCE:|serviceCount|ipCount|subscribeCount|maxPushCost|avgPushCost|totalPushCount|failPushCount
+2026-12-02 18:19:02,410 INFO PERFORMANCE:|serviceCount|ipCount|subscribeCount|maxPushCost|avgPushCost|totalPushCount|failPushCount
 
-2026-10-30 16:01:03,036 INFO DISTRO:|V1SyncDone|V1SyncFail|V2SyncDone|V2SyncFail|V2VerifyFail|
+2026-12-02 18:19:02,411 INFO DISTRO:|V1SyncDone|V1SyncFail|V2SyncDone|V2SyncFail|V2VerifyFail|
 
-2026-10-30 16:01:03,037 INFO PERFORMANCE:|2|2|2|-1|-1|7|0
+2026-12-02 18:19:02,412 INFO PERFORMANCE:|2|2|2|-1|-1|6|0
 
-2026-10-30 16:01:03,037 INFO Task worker status: 
+2026-12-02 18:19:02,412 INFO Task worker status: 
 naming_0%16, pending tasks: 0
 naming_1%16, pending tasks: 0
 naming_2%16, pending tasks: 0
@@ -959,11 +959,11 @@ naming_14%16, pending tasks: 0
 naming_15%16, pending tasks: 0
 
 
-2026-10-30 16:01:03,038 INFO DISTRO:|0|0|0|
+2026-12-02 18:19:02,412 INFO DISTRO:|0|0|0|
 
-2026-10-30 16:02:03,035 INFO PERFORMANCE:|2|2|2|-1|-1|7|0
+2026-12-02 18:20:02,407 INFO PERFORMANCE:|2|2|2|-1|-1|6|0
 
-2026-10-30 16:02:03,035 INFO Task worker status: 
+2026-12-02 18:20:02,408 INFO Task worker status: 
 naming_0%16, pending tasks: 0
 naming_1%16, pending tasks: 0
 naming_2%16, pending tasks: 0
@@ -982,11 +982,11 @@ naming_14%16, pending tasks: 0
 naming_15%16, pending tasks: 0
 
 
-2026-10-30 16:02:03,036 INFO DISTRO:|0|0|0|
+2026-12-02 18:20:02,409 INFO DISTRO:|0|0|0|
 
-2026-10-30 16:03:03,033 INFO PERFORMANCE:|2|2|2|-1|-1|7|0
+2026-12-02 18:21:02,408 INFO PERFORMANCE:|2|2|2|-1|-1|6|0
 
-2026-10-30 16:03:03,034 INFO Task worker status: 
+2026-12-02 18:21:02,409 INFO Task worker status: 
 naming_0%16, pending tasks: 0
 naming_1%16, pending tasks: 0
 naming_2%16, pending tasks: 0
@@ -1005,11 +1005,11 @@ naming_14%16, pending tasks: 0
 naming_15%16, pending tasks: 0
 
 
-2026-10-30 16:03:03,035 INFO DISTRO:|0|0|0|
+2026-12-02 18:21:02,410 INFO DISTRO:|0|0|0|
 
-2026-10-30 16:04:03,032 INFO PERFORMANCE:|2|2|2|-1|-1|7|0
+2026-12-02 18:22:02,408 INFO PERFORMANCE:|2|2|2|-1|-1|6|0
 
-2026-10-30 16:04:03,035 INFO Task worker status: 
+2026-12-02 18:22:02,409 INFO Task worker status: 
 naming_0%16, pending tasks: 0
 naming_1%16, pending tasks: 0
 naming_2%16, pending tasks: 0
@@ -1028,5 +1028,2767 @@ naming_14%16, pending tasks: 0
 naming_15%16, pending tasks: 0
 
 
-2026-10-30 16:04:03,037 INFO DISTRO:|0|0|0|
+2026-12-02 18:22:02,409 INFO DISTRO:|0|0|0|
+
+2026-12-02 18:23:02,407 INFO PERFORMANCE:|2|2|2|-1|-1|6|0
+
+2026-12-02 18:23:02,408 INFO Task worker status: 
+naming_0%16, pending tasks: 0
+naming_1%16, pending tasks: 0
+naming_2%16, pending tasks: 0
+naming_3%16, pending tasks: 0
+naming_4%16, pending tasks: 0
+naming_5%16, pending tasks: 0
+naming_6%16, pending tasks: 0
+naming_7%16, pending tasks: 0
+naming_8%16, pending tasks: 0
+naming_9%16, pending tasks: 0
+naming_10%16, pending tasks: 0
+naming_11%16, pending tasks: 0
+naming_12%16, pending tasks: 0
+naming_13%16, pending tasks: 0
+naming_14%16, pending tasks: 0
+naming_15%16, pending tasks: 0
+
+
+2026-12-02 18:23:02,409 INFO DISTRO:|0|0|0|
+
+2026-12-02 18:24:02,406 INFO PERFORMANCE:|2|2|2|-1|-1|6|0
+
+2026-12-02 18:24:02,409 INFO Task worker status: 
+naming_0%16, pending tasks: 0
+naming_1%16, pending tasks: 0
+naming_2%16, pending tasks: 0
+naming_3%16, pending tasks: 0
+naming_4%16, pending tasks: 0
+naming_5%16, pending tasks: 0
+naming_6%16, pending tasks: 0
+naming_7%16, pending tasks: 0
+naming_8%16, pending tasks: 0
+naming_9%16, pending tasks: 0
+naming_10%16, pending tasks: 0
+naming_11%16, pending tasks: 0
+naming_12%16, pending tasks: 0
+naming_13%16, pending tasks: 0
+naming_14%16, pending tasks: 0
+naming_15%16, pending tasks: 0
+
+
+2026-12-02 18:24:02,411 INFO DISTRO:|0|0|0|
+
+2026-12-02 18:25:02,410 INFO PERFORMANCE:|2|1|2|-1|-1|6|0
+
+2026-12-02 18:25:02,410 INFO Task worker status: 
+naming_0%16, pending tasks: 0
+naming_1%16, pending tasks: 0
+naming_2%16, pending tasks: 0
+naming_3%16, pending tasks: 0
+naming_4%16, pending tasks: 0
+naming_5%16, pending tasks: 0
+naming_6%16, pending tasks: 0
+naming_7%16, pending tasks: 0
+naming_8%16, pending tasks: 0
+naming_9%16, pending tasks: 0
+naming_10%16, pending tasks: 0
+naming_11%16, pending tasks: 0
+naming_12%16, pending tasks: 0
+naming_13%16, pending tasks: 0
+naming_14%16, pending tasks: 0
+naming_15%16, pending tasks: 0
+
+
+2026-12-02 18:25:02,411 INFO DISTRO:|0|0|0|
+
+2026-12-02 18:26:02,408 INFO PERFORMANCE:|2|2|2|545|533|10|0
+
+2026-12-02 18:26:02,409 INFO Task worker status: 
+naming_0%16, pending tasks: 0
+naming_1%16, pending tasks: 0
+naming_2%16, pending tasks: 0
+naming_3%16, pending tasks: 0
+naming_4%16, pending tasks: 0
+naming_5%16, pending tasks: 0
+naming_6%16, pending tasks: 0
+naming_7%16, pending tasks: 0
+naming_8%16, pending tasks: 0
+naming_9%16, pending tasks: 0
+naming_10%16, pending tasks: 0
+naming_11%16, pending tasks: 0
+naming_12%16, pending tasks: 0
+naming_13%16, pending tasks: 0
+naming_14%16, pending tasks: 0
+naming_15%16, pending tasks: 0
+
+
+2026-12-02 18:26:02,409 INFO DISTRO:|0|0|0|
+
+2026-12-02 18:27:02,407 INFO PERFORMANCE:|2|2|2|556|546|12|0
+
+2026-12-02 18:27:02,408 INFO Task worker status: 
+naming_0%16, pending tasks: 0
+naming_1%16, pending tasks: 0
+naming_2%16, pending tasks: 0
+naming_3%16, pending tasks: 0
+naming_4%16, pending tasks: 0
+naming_5%16, pending tasks: 0
+naming_6%16, pending tasks: 0
+naming_7%16, pending tasks: 0
+naming_8%16, pending tasks: 0
+naming_9%16, pending tasks: 0
+naming_10%16, pending tasks: 0
+naming_11%16, pending tasks: 0
+naming_12%16, pending tasks: 0
+naming_13%16, pending tasks: 0
+naming_14%16, pending tasks: 0
+naming_15%16, pending tasks: 0
+
+
+2026-12-02 18:27:02,409 INFO DISTRO:|0|0|0|
+
+2026-12-02 18:28:02,406 INFO PERFORMANCE:|2|2|2|-1|-1|12|0
+
+2026-12-02 18:28:02,407 INFO Task worker status: 
+naming_0%16, pending tasks: 0
+naming_1%16, pending tasks: 0
+naming_2%16, pending tasks: 0
+naming_3%16, pending tasks: 0
+naming_4%16, pending tasks: 0
+naming_5%16, pending tasks: 0
+naming_6%16, pending tasks: 0
+naming_7%16, pending tasks: 0
+naming_8%16, pending tasks: 0
+naming_9%16, pending tasks: 0
+naming_10%16, pending tasks: 0
+naming_11%16, pending tasks: 0
+naming_12%16, pending tasks: 0
+naming_13%16, pending tasks: 0
+naming_14%16, pending tasks: 0
+naming_15%16, pending tasks: 0
+
+
+2026-12-02 18:28:02,408 INFO DISTRO:|0|0|0|
+
+2026-12-02 18:29:02,405 INFO PERFORMANCE:|serviceCount|ipCount|subscribeCount|maxPushCost|avgPushCost|totalPushCount|failPushCount
+
+2026-12-02 18:29:02,408 INFO DISTRO:|V1SyncDone|V1SyncFail|V2SyncDone|V2SyncFail|V2VerifyFail|
+
+2026-12-02 18:29:02,410 INFO PERFORMANCE:|2|2|2|-1|-1|12|0
+
+2026-12-02 18:29:02,413 INFO Task worker status: 
+naming_0%16, pending tasks: 0
+naming_1%16, pending tasks: 0
+naming_2%16, pending tasks: 0
+naming_3%16, pending tasks: 0
+naming_4%16, pending tasks: 0
+naming_5%16, pending tasks: 0
+naming_6%16, pending tasks: 0
+naming_7%16, pending tasks: 0
+naming_8%16, pending tasks: 0
+naming_9%16, pending tasks: 0
+naming_10%16, pending tasks: 0
+naming_11%16, pending tasks: 0
+naming_12%16, pending tasks: 0
+naming_13%16, pending tasks: 0
+naming_14%16, pending tasks: 0
+naming_15%16, pending tasks: 0
+
+
+2026-12-02 18:29:02,415 INFO DISTRO:|0|0|0|
+
+2026-12-02 18:30:02,412 INFO PERFORMANCE:|2|2|2|-1|-1|12|0
+
+2026-12-02 18:30:02,413 INFO Task worker status: 
+naming_0%16, pending tasks: 0
+naming_1%16, pending tasks: 0
+naming_2%16, pending tasks: 0
+naming_3%16, pending tasks: 0
+naming_4%16, pending tasks: 0
+naming_5%16, pending tasks: 0
+naming_6%16, pending tasks: 0
+naming_7%16, pending tasks: 0
+naming_8%16, pending tasks: 0
+naming_9%16, pending tasks: 0
+naming_10%16, pending tasks: 0
+naming_11%16, pending tasks: 0
+naming_12%16, pending tasks: 0
+naming_13%16, pending tasks: 0
+naming_14%16, pending tasks: 0
+naming_15%16, pending tasks: 0
+
+
+2026-12-02 18:30:02,413 INFO DISTRO:|0|0|0|
+
+2026-12-02 18:31:02,411 INFO PERFORMANCE:|2|2|2|-1|-1|12|0
+
+2026-12-02 18:31:02,414 INFO Task worker status: 
+naming_0%16, pending tasks: 0
+naming_1%16, pending tasks: 0
+naming_2%16, pending tasks: 0
+naming_3%16, pending tasks: 0
+naming_4%16, pending tasks: 0
+naming_5%16, pending tasks: 0
+naming_6%16, pending tasks: 0
+naming_7%16, pending tasks: 0
+naming_8%16, pending tasks: 0
+naming_9%16, pending tasks: 0
+naming_10%16, pending tasks: 0
+naming_11%16, pending tasks: 0
+naming_12%16, pending tasks: 0
+naming_13%16, pending tasks: 0
+naming_14%16, pending tasks: 0
+naming_15%16, pending tasks: 0
+
+
+2026-12-02 18:31:02,416 INFO DISTRO:|0|0|0|
+
+2026-12-02 18:32:02,415 INFO PERFORMANCE:|2|2|2|-1|-1|12|0
+
+2026-12-02 18:32:02,418 INFO Task worker status: 
+naming_0%16, pending tasks: 0
+naming_1%16, pending tasks: 0
+naming_2%16, pending tasks: 0
+naming_3%16, pending tasks: 0
+naming_4%16, pending tasks: 0
+naming_5%16, pending tasks: 0
+naming_6%16, pending tasks: 0
+naming_7%16, pending tasks: 0
+naming_8%16, pending tasks: 0
+naming_9%16, pending tasks: 0
+naming_10%16, pending tasks: 0
+naming_11%16, pending tasks: 0
+naming_12%16, pending tasks: 0
+naming_13%16, pending tasks: 0
+naming_14%16, pending tasks: 0
+naming_15%16, pending tasks: 0
+
+
+2026-12-02 18:32:02,419 INFO DISTRO:|0|0|0|
+
+2026-12-02 18:33:02,417 INFO PERFORMANCE:|2|2|2|-1|-1|12|0
+
+2026-12-02 18:33:02,418 INFO Task worker status: 
+naming_0%16, pending tasks: 0
+naming_1%16, pending tasks: 0
+naming_2%16, pending tasks: 0
+naming_3%16, pending tasks: 0
+naming_4%16, pending tasks: 0
+naming_5%16, pending tasks: 0
+naming_6%16, pending tasks: 0
+naming_7%16, pending tasks: 0
+naming_8%16, pending tasks: 0
+naming_9%16, pending tasks: 0
+naming_10%16, pending tasks: 0
+naming_11%16, pending tasks: 0
+naming_12%16, pending tasks: 0
+naming_13%16, pending tasks: 0
+naming_14%16, pending tasks: 0
+naming_15%16, pending tasks: 0
+
+
+2026-12-02 18:33:02,418 INFO DISTRO:|0|0|0|
+
+2026-12-02 18:34:02,416 INFO PERFORMANCE:|2|2|2|-1|-1|12|0
+
+2026-12-02 18:34:02,416 INFO Task worker status: 
+naming_0%16, pending tasks: 0
+naming_1%16, pending tasks: 0
+naming_2%16, pending tasks: 0
+naming_3%16, pending tasks: 0
+naming_4%16, pending tasks: 0
+naming_5%16, pending tasks: 0
+naming_6%16, pending tasks: 0
+naming_7%16, pending tasks: 0
+naming_8%16, pending tasks: 0
+naming_9%16, pending tasks: 0
+naming_10%16, pending tasks: 0
+naming_11%16, pending tasks: 0
+naming_12%16, pending tasks: 0
+naming_13%16, pending tasks: 0
+naming_14%16, pending tasks: 0
+naming_15%16, pending tasks: 0
+
+
+2026-12-02 18:34:02,416 INFO DISTRO:|0|0|0|
+
+2026-12-02 18:35:02,414 INFO PERFORMANCE:|2|2|2|-1|-1|12|0
+
+2026-12-02 18:35:02,414 INFO Task worker status: 
+naming_0%16, pending tasks: 0
+naming_1%16, pending tasks: 0
+naming_2%16, pending tasks: 0
+naming_3%16, pending tasks: 0
+naming_4%16, pending tasks: 0
+naming_5%16, pending tasks: 0
+naming_6%16, pending tasks: 0
+naming_7%16, pending tasks: 0
+naming_8%16, pending tasks: 0
+naming_9%16, pending tasks: 0
+naming_10%16, pending tasks: 0
+naming_11%16, pending tasks: 0
+naming_12%16, pending tasks: 0
+naming_13%16, pending tasks: 0
+naming_14%16, pending tasks: 0
+naming_15%16, pending tasks: 0
+
+
+2026-12-02 18:35:02,415 INFO DISTRO:|0|0|0|
+
+2026-12-02 18:36:02,412 INFO PERFORMANCE:|2|2|2|-1|-1|12|0
+
+2026-12-02 18:36:02,413 INFO Task worker status: 
+naming_0%16, pending tasks: 0
+naming_1%16, pending tasks: 0
+naming_2%16, pending tasks: 0
+naming_3%16, pending tasks: 0
+naming_4%16, pending tasks: 0
+naming_5%16, pending tasks: 0
+naming_6%16, pending tasks: 0
+naming_7%16, pending tasks: 0
+naming_8%16, pending tasks: 0
+naming_9%16, pending tasks: 0
+naming_10%16, pending tasks: 0
+naming_11%16, pending tasks: 0
+naming_12%16, pending tasks: 0
+naming_13%16, pending tasks: 0
+naming_14%16, pending tasks: 0
+naming_15%16, pending tasks: 0
+
+
+2026-12-02 18:36:02,414 INFO DISTRO:|0|0|0|
+
+2026-12-02 18:37:02,411 INFO PERFORMANCE:|2|2|2|-1|-1|12|0
+
+2026-12-02 18:37:02,412 INFO Task worker status: 
+naming_0%16, pending tasks: 0
+naming_1%16, pending tasks: 0
+naming_2%16, pending tasks: 0
+naming_3%16, pending tasks: 0
+naming_4%16, pending tasks: 0
+naming_5%16, pending tasks: 0
+naming_6%16, pending tasks: 0
+naming_7%16, pending tasks: 0
+naming_8%16, pending tasks: 0
+naming_9%16, pending tasks: 0
+naming_10%16, pending tasks: 0
+naming_11%16, pending tasks: 0
+naming_12%16, pending tasks: 0
+naming_13%16, pending tasks: 0
+naming_14%16, pending tasks: 0
+naming_15%16, pending tasks: 0
+
+
+2026-12-02 18:37:02,412 INFO DISTRO:|0|0|0|
+
+2026-12-02 18:38:02,409 INFO PERFORMANCE:|2|2|2|-1|-1|12|0
+
+2026-12-02 18:38:02,410 INFO Task worker status: 
+naming_0%16, pending tasks: 0
+naming_1%16, pending tasks: 0
+naming_2%16, pending tasks: 0
+naming_3%16, pending tasks: 0
+naming_4%16, pending tasks: 0
+naming_5%16, pending tasks: 0
+naming_6%16, pending tasks: 0
+naming_7%16, pending tasks: 0
+naming_8%16, pending tasks: 0
+naming_9%16, pending tasks: 0
+naming_10%16, pending tasks: 0
+naming_11%16, pending tasks: 0
+naming_12%16, pending tasks: 0
+naming_13%16, pending tasks: 0
+naming_14%16, pending tasks: 0
+naming_15%16, pending tasks: 0
+
+
+2026-12-02 18:38:02,410 INFO DISTRO:|0|0|0|
+
+2026-12-02 18:39:02,407 INFO PERFORMANCE:|serviceCount|ipCount|subscribeCount|maxPushCost|avgPushCost|totalPushCount|failPushCount
+
+2026-12-02 18:39:02,408 INFO DISTRO:|V1SyncDone|V1SyncFail|V2SyncDone|V2SyncFail|V2VerifyFail|
+
+2026-12-02 18:39:02,409 INFO PERFORMANCE:|2|2|2|-1|-1|12|0
+
+2026-12-02 18:39:02,410 INFO Task worker status: 
+naming_0%16, pending tasks: 0
+naming_1%16, pending tasks: 0
+naming_2%16, pending tasks: 0
+naming_3%16, pending tasks: 0
+naming_4%16, pending tasks: 0
+naming_5%16, pending tasks: 0
+naming_6%16, pending tasks: 0
+naming_7%16, pending tasks: 0
+naming_8%16, pending tasks: 0
+naming_9%16, pending tasks: 0
+naming_10%16, pending tasks: 0
+naming_11%16, pending tasks: 0
+naming_12%16, pending tasks: 0
+naming_13%16, pending tasks: 0
+naming_14%16, pending tasks: 0
+naming_15%16, pending tasks: 0
+
+
+2026-12-02 18:39:02,410 INFO DISTRO:|0|0|0|
+
+2026-12-02 18:40:02,408 INFO PERFORMANCE:|2|2|2|-1|-1|12|0
+
+2026-12-02 18:40:02,408 INFO Task worker status: 
+naming_0%16, pending tasks: 0
+naming_1%16, pending tasks: 0
+naming_2%16, pending tasks: 0
+naming_3%16, pending tasks: 0
+naming_4%16, pending tasks: 0
+naming_5%16, pending tasks: 0
+naming_6%16, pending tasks: 0
+naming_7%16, pending tasks: 0
+naming_8%16, pending tasks: 0
+naming_9%16, pending tasks: 0
+naming_10%16, pending tasks: 0
+naming_11%16, pending tasks: 0
+naming_12%16, pending tasks: 0
+naming_13%16, pending tasks: 0
+naming_14%16, pending tasks: 0
+naming_15%16, pending tasks: 0
+
+
+2026-12-02 18:40:02,409 INFO DISTRO:|0|0|0|
+
+2026-12-02 18:41:02,407 INFO PERFORMANCE:|2|2|2|-1|-1|12|0
+
+2026-12-02 18:41:02,407 INFO Task worker status: 
+naming_0%16, pending tasks: 0
+naming_1%16, pending tasks: 0
+naming_2%16, pending tasks: 0
+naming_3%16, pending tasks: 0
+naming_4%16, pending tasks: 0
+naming_5%16, pending tasks: 0
+naming_6%16, pending tasks: 0
+naming_7%16, pending tasks: 0
+naming_8%16, pending tasks: 0
+naming_9%16, pending tasks: 0
+naming_10%16, pending tasks: 0
+naming_11%16, pending tasks: 0
+naming_12%16, pending tasks: 0
+naming_13%16, pending tasks: 0
+naming_14%16, pending tasks: 0
+naming_15%16, pending tasks: 0
+
+
+2026-12-02 18:41:02,408 INFO DISTRO:|0|0|0|
+
+2026-12-02 18:42:02,406 INFO PERFORMANCE:|2|2|2|-1|-1|12|0
+
+2026-12-02 18:42:02,406 INFO Task worker status: 
+naming_0%16, pending tasks: 0
+naming_1%16, pending tasks: 0
+naming_2%16, pending tasks: 0
+naming_3%16, pending tasks: 0
+naming_4%16, pending tasks: 0
+naming_5%16, pending tasks: 0
+naming_6%16, pending tasks: 0
+naming_7%16, pending tasks: 0
+naming_8%16, pending tasks: 0
+naming_9%16, pending tasks: 0
+naming_10%16, pending tasks: 0
+naming_11%16, pending tasks: 0
+naming_12%16, pending tasks: 0
+naming_13%16, pending tasks: 0
+naming_14%16, pending tasks: 0
+naming_15%16, pending tasks: 0
+
+
+2026-12-02 18:42:02,407 INFO DISTRO:|0|0|0|
+
+2026-12-02 18:43:02,403 INFO PERFORMANCE:|2|2|2|-1|-1|12|0
+
+2026-12-02 18:43:02,404 INFO Task worker status: 
+naming_0%16, pending tasks: 0
+naming_1%16, pending tasks: 0
+naming_2%16, pending tasks: 0
+naming_3%16, pending tasks: 0
+naming_4%16, pending tasks: 0
+naming_5%16, pending tasks: 0
+naming_6%16, pending tasks: 0
+naming_7%16, pending tasks: 0
+naming_8%16, pending tasks: 0
+naming_9%16, pending tasks: 0
+naming_10%16, pending tasks: 0
+naming_11%16, pending tasks: 0
+naming_12%16, pending tasks: 0
+naming_13%16, pending tasks: 0
+naming_14%16, pending tasks: 0
+naming_15%16, pending tasks: 0
+
+
+2026-12-02 18:43:02,405 INFO DISTRO:|0|0|0|
+
+2026-12-02 18:44:02,402 INFO PERFORMANCE:|2|2|2|-1|-1|12|0
+
+2026-12-02 18:44:02,415 INFO Task worker status: 
+naming_0%16, pending tasks: 0
+naming_1%16, pending tasks: 0
+naming_2%16, pending tasks: 0
+naming_3%16, pending tasks: 0
+naming_4%16, pending tasks: 0
+naming_5%16, pending tasks: 0
+naming_6%16, pending tasks: 0
+naming_7%16, pending tasks: 0
+naming_8%16, pending tasks: 0
+naming_9%16, pending tasks: 0
+naming_10%16, pending tasks: 0
+naming_11%16, pending tasks: 0
+naming_12%16, pending tasks: 0
+naming_13%16, pending tasks: 0
+naming_14%16, pending tasks: 0
+naming_15%16, pending tasks: 0
+
+
+2026-12-02 18:44:02,416 INFO DISTRO:|0|0|0|
+
+2026-12-02 18:45:02,414 INFO PERFORMANCE:|2|2|2|-1|-1|12|0
+
+2026-12-02 18:45:02,415 INFO Task worker status: 
+naming_0%16, pending tasks: 0
+naming_1%16, pending tasks: 0
+naming_2%16, pending tasks: 0
+naming_3%16, pending tasks: 0
+naming_4%16, pending tasks: 0
+naming_5%16, pending tasks: 0
+naming_6%16, pending tasks: 0
+naming_7%16, pending tasks: 0
+naming_8%16, pending tasks: 0
+naming_9%16, pending tasks: 0
+naming_10%16, pending tasks: 0
+naming_11%16, pending tasks: 0
+naming_12%16, pending tasks: 0
+naming_13%16, pending tasks: 0
+naming_14%16, pending tasks: 0
+naming_15%16, pending tasks: 0
+
+
+2026-12-02 18:45:02,415 INFO DISTRO:|0|0|0|
+
+2026-12-02 18:46:02,413 INFO PERFORMANCE:|2|2|2|-1|-1|12|0
+
+2026-12-02 18:46:02,414 INFO Task worker status: 
+naming_0%16, pending tasks: 0
+naming_1%16, pending tasks: 0
+naming_2%16, pending tasks: 0
+naming_3%16, pending tasks: 0
+naming_4%16, pending tasks: 0
+naming_5%16, pending tasks: 0
+naming_6%16, pending tasks: 0
+naming_7%16, pending tasks: 0
+naming_8%16, pending tasks: 0
+naming_9%16, pending tasks: 0
+naming_10%16, pending tasks: 0
+naming_11%16, pending tasks: 0
+naming_12%16, pending tasks: 0
+naming_13%16, pending tasks: 0
+naming_14%16, pending tasks: 0
+naming_15%16, pending tasks: 0
+
+
+2026-12-02 18:46:02,414 INFO DISTRO:|0|0|0|
+
+2026-12-02 18:47:02,412 INFO PERFORMANCE:|2|2|2|-1|-1|12|0
+
+2026-12-02 18:47:02,415 INFO Task worker status: 
+naming_0%16, pending tasks: 0
+naming_1%16, pending tasks: 0
+naming_2%16, pending tasks: 0
+naming_3%16, pending tasks: 0
+naming_4%16, pending tasks: 0
+naming_5%16, pending tasks: 0
+naming_6%16, pending tasks: 0
+naming_7%16, pending tasks: 0
+naming_8%16, pending tasks: 0
+naming_9%16, pending tasks: 0
+naming_10%16, pending tasks: 0
+naming_11%16, pending tasks: 0
+naming_12%16, pending tasks: 0
+naming_13%16, pending tasks: 0
+naming_14%16, pending tasks: 0
+naming_15%16, pending tasks: 0
+
+
+2026-12-02 18:47:02,417 INFO DISTRO:|0|0|0|
+
+2026-12-02 18:48:02,414 INFO PERFORMANCE:|2|2|2|-1|-1|12|0
+
+2026-12-02 18:48:02,415 INFO Task worker status: 
+naming_0%16, pending tasks: 0
+naming_1%16, pending tasks: 0
+naming_2%16, pending tasks: 0
+naming_3%16, pending tasks: 0
+naming_4%16, pending tasks: 0
+naming_5%16, pending tasks: 0
+naming_6%16, pending tasks: 0
+naming_7%16, pending tasks: 0
+naming_8%16, pending tasks: 0
+naming_9%16, pending tasks: 0
+naming_10%16, pending tasks: 0
+naming_11%16, pending tasks: 0
+naming_12%16, pending tasks: 0
+naming_13%16, pending tasks: 0
+naming_14%16, pending tasks: 0
+naming_15%16, pending tasks: 0
+
+
+2026-12-02 18:48:02,416 INFO DISTRO:|0|0|0|
+
+2026-12-02 18:49:02,413 INFO PERFORMANCE:|serviceCount|ipCount|subscribeCount|maxPushCost|avgPushCost|totalPushCount|failPushCount
+
+2026-12-02 18:49:02,414 INFO DISTRO:|V1SyncDone|V1SyncFail|V2SyncDone|V2SyncFail|V2VerifyFail|
+
+2026-12-02 18:49:02,415 INFO PERFORMANCE:|2|2|2|-1|-1|12|0
+
+2026-12-02 18:49:02,416 INFO Task worker status: 
+naming_0%16, pending tasks: 0
+naming_1%16, pending tasks: 0
+naming_2%16, pending tasks: 0
+naming_3%16, pending tasks: 0
+naming_4%16, pending tasks: 0
+naming_5%16, pending tasks: 0
+naming_6%16, pending tasks: 0
+naming_7%16, pending tasks: 0
+naming_8%16, pending tasks: 0
+naming_9%16, pending tasks: 0
+naming_10%16, pending tasks: 0
+naming_11%16, pending tasks: 0
+naming_12%16, pending tasks: 0
+naming_13%16, pending tasks: 0
+naming_14%16, pending tasks: 0
+naming_15%16, pending tasks: 0
+
+
+2026-12-02 18:49:02,416 INFO DISTRO:|0|0|0|
+
+2026-12-02 18:50:02,412 INFO PERFORMANCE:|2|2|2|-1|-1|12|0
+
+2026-12-02 18:50:02,413 INFO Task worker status: 
+naming_0%16, pending tasks: 0
+naming_1%16, pending tasks: 0
+naming_2%16, pending tasks: 0
+naming_3%16, pending tasks: 0
+naming_4%16, pending tasks: 0
+naming_5%16, pending tasks: 0
+naming_6%16, pending tasks: 0
+naming_7%16, pending tasks: 0
+naming_8%16, pending tasks: 0
+naming_9%16, pending tasks: 0
+naming_10%16, pending tasks: 0
+naming_11%16, pending tasks: 0
+naming_12%16, pending tasks: 0
+naming_13%16, pending tasks: 0
+naming_14%16, pending tasks: 0
+naming_15%16, pending tasks: 0
+
+
+2026-12-02 18:50:02,414 INFO DISTRO:|0|0|0|
+
+2026-12-02 18:51:02,413 INFO PERFORMANCE:|2|2|2|-1|-1|12|0
+
+2026-12-02 18:51:02,414 INFO Task worker status: 
+naming_0%16, pending tasks: 0
+naming_1%16, pending tasks: 0
+naming_2%16, pending tasks: 0
+naming_3%16, pending tasks: 0
+naming_4%16, pending tasks: 0
+naming_5%16, pending tasks: 0
+naming_6%16, pending tasks: 0
+naming_7%16, pending tasks: 0
+naming_8%16, pending tasks: 0
+naming_9%16, pending tasks: 0
+naming_10%16, pending tasks: 0
+naming_11%16, pending tasks: 0
+naming_12%16, pending tasks: 0
+naming_13%16, pending tasks: 0
+naming_14%16, pending tasks: 0
+naming_15%16, pending tasks: 0
+
+
+2026-12-02 18:51:02,415 INFO DISTRO:|0|0|0|
+
+2026-12-02 18:52:02,413 INFO PERFORMANCE:|2|2|2|-1|-1|12|0
+
+2026-12-02 18:52:02,414 INFO Task worker status: 
+naming_0%16, pending tasks: 0
+naming_1%16, pending tasks: 0
+naming_2%16, pending tasks: 0
+naming_3%16, pending tasks: 0
+naming_4%16, pending tasks: 0
+naming_5%16, pending tasks: 0
+naming_6%16, pending tasks: 0
+naming_7%16, pending tasks: 0
+naming_8%16, pending tasks: 0
+naming_9%16, pending tasks: 0
+naming_10%16, pending tasks: 0
+naming_11%16, pending tasks: 0
+naming_12%16, pending tasks: 0
+naming_13%16, pending tasks: 0
+naming_14%16, pending tasks: 0
+naming_15%16, pending tasks: 0
+
+
+2026-12-02 18:52:02,414 INFO DISTRO:|0|0|0|
+
+2026-12-02 18:53:02,412 INFO PERFORMANCE:|2|1|2|565|546|15|0
+
+2026-12-02 18:53:02,413 INFO Task worker status: 
+naming_0%16, pending tasks: 0
+naming_1%16, pending tasks: 0
+naming_2%16, pending tasks: 0
+naming_3%16, pending tasks: 0
+naming_4%16, pending tasks: 0
+naming_5%16, pending tasks: 0
+naming_6%16, pending tasks: 0
+naming_7%16, pending tasks: 0
+naming_8%16, pending tasks: 0
+naming_9%16, pending tasks: 0
+naming_10%16, pending tasks: 0
+naming_11%16, pending tasks: 0
+naming_12%16, pending tasks: 0
+naming_13%16, pending tasks: 0
+naming_14%16, pending tasks: 0
+naming_15%16, pending tasks: 0
+
+
+2026-12-02 18:53:02,413 INFO DISTRO:|0|0|0|
+
+2026-12-02 18:54:02,410 INFO PERFORMANCE:|2|2|2|575|575|17|0
+
+2026-12-02 18:54:02,411 INFO Task worker status: 
+naming_0%16, pending tasks: 0
+naming_1%16, pending tasks: 0
+naming_2%16, pending tasks: 0
+naming_3%16, pending tasks: 0
+naming_4%16, pending tasks: 0
+naming_5%16, pending tasks: 0
+naming_6%16, pending tasks: 0
+naming_7%16, pending tasks: 0
+naming_8%16, pending tasks: 0
+naming_9%16, pending tasks: 0
+naming_10%16, pending tasks: 0
+naming_11%16, pending tasks: 0
+naming_12%16, pending tasks: 0
+naming_13%16, pending tasks: 0
+naming_14%16, pending tasks: 0
+naming_15%16, pending tasks: 0
+
+
+2026-12-02 18:54:02,411 INFO DISTRO:|0|0|0|
+
+2026-12-02 18:55:02,410 INFO PERFORMANCE:|2|2|2|-1|-1|17|0
+
+2026-12-02 18:55:02,411 INFO Task worker status: 
+naming_0%16, pending tasks: 0
+naming_1%16, pending tasks: 0
+naming_2%16, pending tasks: 0
+naming_3%16, pending tasks: 0
+naming_4%16, pending tasks: 0
+naming_5%16, pending tasks: 0
+naming_6%16, pending tasks: 0
+naming_7%16, pending tasks: 0
+naming_8%16, pending tasks: 0
+naming_9%16, pending tasks: 0
+naming_10%16, pending tasks: 0
+naming_11%16, pending tasks: 0
+naming_12%16, pending tasks: 0
+naming_13%16, pending tasks: 0
+naming_14%16, pending tasks: 0
+naming_15%16, pending tasks: 0
+
+
+2026-12-02 18:55:02,412 INFO DISTRO:|0|0|0|
+
+2026-12-02 18:56:02,409 INFO PERFORMANCE:|2|2|2|-1|-1|17|0
+
+2026-12-02 18:56:02,410 INFO Task worker status: 
+naming_0%16, pending tasks: 0
+naming_1%16, pending tasks: 0
+naming_2%16, pending tasks: 0
+naming_3%16, pending tasks: 0
+naming_4%16, pending tasks: 0
+naming_5%16, pending tasks: 0
+naming_6%16, pending tasks: 0
+naming_7%16, pending tasks: 0
+naming_8%16, pending tasks: 0
+naming_9%16, pending tasks: 0
+naming_10%16, pending tasks: 0
+naming_11%16, pending tasks: 0
+naming_12%16, pending tasks: 0
+naming_13%16, pending tasks: 0
+naming_14%16, pending tasks: 0
+naming_15%16, pending tasks: 0
+
+
+2026-12-02 18:56:02,411 INFO DISTRO:|0|0|0|
+
+2026-12-02 18:57:02,409 INFO PERFORMANCE:|2|2|2|-1|-1|17|0
+
+2026-12-02 18:57:02,409 INFO Task worker status: 
+naming_0%16, pending tasks: 0
+naming_1%16, pending tasks: 0
+naming_2%16, pending tasks: 0
+naming_3%16, pending tasks: 0
+naming_4%16, pending tasks: 0
+naming_5%16, pending tasks: 0
+naming_6%16, pending tasks: 0
+naming_7%16, pending tasks: 0
+naming_8%16, pending tasks: 0
+naming_9%16, pending tasks: 0
+naming_10%16, pending tasks: 0
+naming_11%16, pending tasks: 0
+naming_12%16, pending tasks: 0
+naming_13%16, pending tasks: 0
+naming_14%16, pending tasks: 0
+naming_15%16, pending tasks: 0
+
+
+2026-12-02 18:57:02,410 INFO DISTRO:|0|0|0|
+
+2026-12-02 18:58:02,407 INFO PERFORMANCE:|2|2|2|-1|-1|17|0
+
+2026-12-02 18:58:02,408 INFO Task worker status: 
+naming_0%16, pending tasks: 0
+naming_1%16, pending tasks: 0
+naming_2%16, pending tasks: 0
+naming_3%16, pending tasks: 0
+naming_4%16, pending tasks: 0
+naming_5%16, pending tasks: 0
+naming_6%16, pending tasks: 0
+naming_7%16, pending tasks: 0
+naming_8%16, pending tasks: 0
+naming_9%16, pending tasks: 0
+naming_10%16, pending tasks: 0
+naming_11%16, pending tasks: 0
+naming_12%16, pending tasks: 0
+naming_13%16, pending tasks: 0
+naming_14%16, pending tasks: 0
+naming_15%16, pending tasks: 0
+
+
+2026-12-02 18:58:02,409 INFO DISTRO:|0|0|0|
+
+2026-12-02 18:59:02,406 INFO PERFORMANCE:|serviceCount|ipCount|subscribeCount|maxPushCost|avgPushCost|totalPushCount|failPushCount
+
+2026-12-02 18:59:02,407 INFO DISTRO:|V1SyncDone|V1SyncFail|V2SyncDone|V2SyncFail|V2VerifyFail|
+
+2026-12-02 18:59:02,408 INFO PERFORMANCE:|2|2|2|-1|-1|17|0
+
+2026-12-02 18:59:02,408 INFO Task worker status: 
+naming_0%16, pending tasks: 0
+naming_1%16, pending tasks: 0
+naming_2%16, pending tasks: 0
+naming_3%16, pending tasks: 0
+naming_4%16, pending tasks: 0
+naming_5%16, pending tasks: 0
+naming_6%16, pending tasks: 0
+naming_7%16, pending tasks: 0
+naming_8%16, pending tasks: 0
+naming_9%16, pending tasks: 0
+naming_10%16, pending tasks: 0
+naming_11%16, pending tasks: 0
+naming_12%16, pending tasks: 0
+naming_13%16, pending tasks: 0
+naming_14%16, pending tasks: 0
+naming_15%16, pending tasks: 0
+
+
+2026-12-02 18:59:02,409 INFO DISTRO:|0|0|0|
+
+2026-12-02 19:00:02,406 INFO PERFORMANCE:|2|2|2|-1|-1|17|0
+
+2026-12-02 19:00:02,407 INFO Task worker status: 
+naming_0%16, pending tasks: 0
+naming_1%16, pending tasks: 0
+naming_2%16, pending tasks: 0
+naming_3%16, pending tasks: 0
+naming_4%16, pending tasks: 0
+naming_5%16, pending tasks: 0
+naming_6%16, pending tasks: 0
+naming_7%16, pending tasks: 0
+naming_8%16, pending tasks: 0
+naming_9%16, pending tasks: 0
+naming_10%16, pending tasks: 0
+naming_11%16, pending tasks: 0
+naming_12%16, pending tasks: 0
+naming_13%16, pending tasks: 0
+naming_14%16, pending tasks: 0
+naming_15%16, pending tasks: 0
+
+
+2026-12-02 19:00:02,407 INFO DISTRO:|0|0|0|
+
+2026-12-02 19:01:02,405 INFO PERFORMANCE:|2|2|2|-1|-1|17|0
+
+2026-12-02 19:01:02,406 INFO Task worker status: 
+naming_0%16, pending tasks: 0
+naming_1%16, pending tasks: 0
+naming_2%16, pending tasks: 0
+naming_3%16, pending tasks: 0
+naming_4%16, pending tasks: 0
+naming_5%16, pending tasks: 0
+naming_6%16, pending tasks: 0
+naming_7%16, pending tasks: 0
+naming_8%16, pending tasks: 0
+naming_9%16, pending tasks: 0
+naming_10%16, pending tasks: 0
+naming_11%16, pending tasks: 0
+naming_12%16, pending tasks: 0
+naming_13%16, pending tasks: 0
+naming_14%16, pending tasks: 0
+naming_15%16, pending tasks: 0
+
+
+2026-12-02 19:01:02,406 INFO DISTRO:|0|0|0|
+
+2026-12-02 19:02:02,404 INFO PERFORMANCE:|2|2|2|-1|-1|17|0
+
+2026-12-02 19:02:02,405 INFO Task worker status: 
+naming_0%16, pending tasks: 0
+naming_1%16, pending tasks: 0
+naming_2%16, pending tasks: 0
+naming_3%16, pending tasks: 0
+naming_4%16, pending tasks: 0
+naming_5%16, pending tasks: 0
+naming_6%16, pending tasks: 0
+naming_7%16, pending tasks: 0
+naming_8%16, pending tasks: 0
+naming_9%16, pending tasks: 0
+naming_10%16, pending tasks: 0
+naming_11%16, pending tasks: 0
+naming_12%16, pending tasks: 0
+naming_13%16, pending tasks: 0
+naming_14%16, pending tasks: 0
+naming_15%16, pending tasks: 0
+
+
+2026-12-02 19:02:02,405 INFO DISTRO:|0|0|0|
+
+2026-12-02 19:03:02,402 INFO PERFORMANCE:|2|2|2|-1|-1|17|0
+
+2026-12-02 19:03:02,403 INFO Task worker status: 
+naming_0%16, pending tasks: 0
+naming_1%16, pending tasks: 0
+naming_2%16, pending tasks: 0
+naming_3%16, pending tasks: 0
+naming_4%16, pending tasks: 0
+naming_5%16, pending tasks: 0
+naming_6%16, pending tasks: 0
+naming_7%16, pending tasks: 0
+naming_8%16, pending tasks: 0
+naming_9%16, pending tasks: 0
+naming_10%16, pending tasks: 0
+naming_11%16, pending tasks: 0
+naming_12%16, pending tasks: 0
+naming_13%16, pending tasks: 0
+naming_14%16, pending tasks: 0
+naming_15%16, pending tasks: 0
+
+
+2026-12-02 19:03:02,404 INFO DISTRO:|0|0|0|
+
+2026-12-02 19:04:02,401 INFO PERFORMANCE:|2|2|2|-1|-1|17|0
+
+2026-12-02 19:04:02,402 INFO Task worker status: 
+naming_0%16, pending tasks: 0
+naming_1%16, pending tasks: 0
+naming_2%16, pending tasks: 0
+naming_3%16, pending tasks: 0
+naming_4%16, pending tasks: 0
+naming_5%16, pending tasks: 0
+naming_6%16, pending tasks: 0
+naming_7%16, pending tasks: 0
+naming_8%16, pending tasks: 0
+naming_9%16, pending tasks: 0
+naming_10%16, pending tasks: 0
+naming_11%16, pending tasks: 0
+naming_12%16, pending tasks: 0
+naming_13%16, pending tasks: 0
+naming_14%16, pending tasks: 0
+naming_15%16, pending tasks: 0
+
+
+2026-12-02 19:04:02,402 INFO DISTRO:|0|0|0|
+
+2026-12-02 19:05:02,400 INFO PERFORMANCE:|2|2|2|-1|-1|17|0
+
+2026-12-02 19:05:02,401 INFO Task worker status: 
+naming_0%16, pending tasks: 0
+naming_1%16, pending tasks: 0
+naming_2%16, pending tasks: 0
+naming_3%16, pending tasks: 0
+naming_4%16, pending tasks: 0
+naming_5%16, pending tasks: 0
+naming_6%16, pending tasks: 0
+naming_7%16, pending tasks: 0
+naming_8%16, pending tasks: 0
+naming_9%16, pending tasks: 0
+naming_10%16, pending tasks: 0
+naming_11%16, pending tasks: 0
+naming_12%16, pending tasks: 0
+naming_13%16, pending tasks: 0
+naming_14%16, pending tasks: 0
+naming_15%16, pending tasks: 0
+
+
+2026-12-02 19:05:02,402 INFO DISTRO:|0|0|0|
+
+2026-12-02 19:06:02,400 INFO PERFORMANCE:|2|2|2|-1|-1|17|0
+
+2026-12-02 19:06:02,400 INFO Task worker status: 
+naming_0%16, pending tasks: 0
+naming_1%16, pending tasks: 0
+naming_2%16, pending tasks: 0
+naming_3%16, pending tasks: 0
+naming_4%16, pending tasks: 0
+naming_5%16, pending tasks: 0
+naming_6%16, pending tasks: 0
+naming_7%16, pending tasks: 0
+naming_8%16, pending tasks: 0
+naming_9%16, pending tasks: 0
+naming_10%16, pending tasks: 0
+naming_11%16, pending tasks: 0
+naming_12%16, pending tasks: 0
+naming_13%16, pending tasks: 0
+naming_14%16, pending tasks: 0
+naming_15%16, pending tasks: 0
+
+
+2026-12-02 19:06:02,401 INFO DISTRO:|0|0|0|
+
+2026-12-02 19:07:02,398 INFO PERFORMANCE:|2|2|2|-1|-1|17|0
+
+2026-12-02 19:07:02,399 INFO Task worker status: 
+naming_0%16, pending tasks: 0
+naming_1%16, pending tasks: 0
+naming_2%16, pending tasks: 0
+naming_3%16, pending tasks: 0
+naming_4%16, pending tasks: 0
+naming_5%16, pending tasks: 0
+naming_6%16, pending tasks: 0
+naming_7%16, pending tasks: 0
+naming_8%16, pending tasks: 0
+naming_9%16, pending tasks: 0
+naming_10%16, pending tasks: 0
+naming_11%16, pending tasks: 0
+naming_12%16, pending tasks: 0
+naming_13%16, pending tasks: 0
+naming_14%16, pending tasks: 0
+naming_15%16, pending tasks: 0
+
+
+2026-12-02 19:07:02,400 INFO DISTRO:|0|0|0|
+
+2026-12-02 19:08:02,397 INFO PERFORMANCE:|2|2|2|-1|-1|17|0
+
+2026-12-02 19:08:02,398 INFO Task worker status: 
+naming_0%16, pending tasks: 0
+naming_1%16, pending tasks: 0
+naming_2%16, pending tasks: 0
+naming_3%16, pending tasks: 0
+naming_4%16, pending tasks: 0
+naming_5%16, pending tasks: 0
+naming_6%16, pending tasks: 0
+naming_7%16, pending tasks: 0
+naming_8%16, pending tasks: 0
+naming_9%16, pending tasks: 0
+naming_10%16, pending tasks: 0
+naming_11%16, pending tasks: 0
+naming_12%16, pending tasks: 0
+naming_13%16, pending tasks: 0
+naming_14%16, pending tasks: 0
+naming_15%16, pending tasks: 0
+
+
+2026-12-02 19:08:02,399 INFO DISTRO:|0|0|0|
+
+2026-12-02 19:09:02,397 INFO PERFORMANCE:|serviceCount|ipCount|subscribeCount|maxPushCost|avgPushCost|totalPushCount|failPushCount
+
+2026-12-02 19:09:02,397 INFO DISTRO:|V1SyncDone|V1SyncFail|V2SyncDone|V2SyncFail|V2VerifyFail|
+
+2026-12-02 19:09:02,398 INFO PERFORMANCE:|2|2|2|-1|-1|17|0
+
+2026-12-02 19:09:02,398 INFO Task worker status: 
+naming_0%16, pending tasks: 0
+naming_1%16, pending tasks: 0
+naming_2%16, pending tasks: 0
+naming_3%16, pending tasks: 0
+naming_4%16, pending tasks: 0
+naming_5%16, pending tasks: 0
+naming_6%16, pending tasks: 0
+naming_7%16, pending tasks: 0
+naming_8%16, pending tasks: 0
+naming_9%16, pending tasks: 0
+naming_10%16, pending tasks: 0
+naming_11%16, pending tasks: 0
+naming_12%16, pending tasks: 0
+naming_13%16, pending tasks: 0
+naming_14%16, pending tasks: 0
+naming_15%16, pending tasks: 0
+
+
+2026-12-02 19:09:02,399 INFO DISTRO:|0|0|0|
+
+2026-12-02 19:10:02,396 INFO PERFORMANCE:|2|2|2|-1|-1|17|0
+
+2026-12-02 19:10:02,397 INFO Task worker status: 
+naming_0%16, pending tasks: 0
+naming_1%16, pending tasks: 0
+naming_2%16, pending tasks: 0
+naming_3%16, pending tasks: 0
+naming_4%16, pending tasks: 0
+naming_5%16, pending tasks: 0
+naming_6%16, pending tasks: 0
+naming_7%16, pending tasks: 0
+naming_8%16, pending tasks: 0
+naming_9%16, pending tasks: 0
+naming_10%16, pending tasks: 0
+naming_11%16, pending tasks: 0
+naming_12%16, pending tasks: 0
+naming_13%16, pending tasks: 0
+naming_14%16, pending tasks: 0
+naming_15%16, pending tasks: 0
+
+
+2026-12-02 19:10:02,398 INFO DISTRO:|0|0|0|
+
+2026-12-02 19:11:02,395 INFO PERFORMANCE:|2|2|2|-1|-1|17|0
+
+2026-12-02 19:11:02,418 INFO Task worker status: 
+naming_0%16, pending tasks: 0
+naming_1%16, pending tasks: 0
+naming_2%16, pending tasks: 0
+naming_3%16, pending tasks: 0
+naming_4%16, pending tasks: 0
+naming_5%16, pending tasks: 0
+naming_6%16, pending tasks: 0
+naming_7%16, pending tasks: 0
+naming_8%16, pending tasks: 0
+naming_9%16, pending tasks: 0
+naming_10%16, pending tasks: 0
+naming_11%16, pending tasks: 0
+naming_12%16, pending tasks: 0
+naming_13%16, pending tasks: 0
+naming_14%16, pending tasks: 0
+naming_15%16, pending tasks: 0
+
+
+2026-12-02 19:11:02,422 INFO DISTRO:|0|0|0|
+
+2026-12-02 19:12:02,425 INFO PERFORMANCE:|2|2|2|-1|-1|17|0
+
+2026-12-02 19:12:02,426 INFO Task worker status: 
+naming_0%16, pending tasks: 0
+naming_1%16, pending tasks: 0
+naming_2%16, pending tasks: 0
+naming_3%16, pending tasks: 0
+naming_4%16, pending tasks: 0
+naming_5%16, pending tasks: 0
+naming_6%16, pending tasks: 0
+naming_7%16, pending tasks: 0
+naming_8%16, pending tasks: 0
+naming_9%16, pending tasks: 0
+naming_10%16, pending tasks: 0
+naming_11%16, pending tasks: 0
+naming_12%16, pending tasks: 0
+naming_13%16, pending tasks: 0
+naming_14%16, pending tasks: 0
+naming_15%16, pending tasks: 0
+
+
+2026-12-02 19:12:02,427 INFO DISTRO:|0|0|0|
+
+2026-12-02 19:13:02,424 INFO PERFORMANCE:|2|2|2|-1|-1|17|0
+
+2026-12-02 19:13:02,425 INFO Task worker status: 
+naming_0%16, pending tasks: 0
+naming_1%16, pending tasks: 0
+naming_2%16, pending tasks: 0
+naming_3%16, pending tasks: 0
+naming_4%16, pending tasks: 0
+naming_5%16, pending tasks: 0
+naming_6%16, pending tasks: 0
+naming_7%16, pending tasks: 0
+naming_8%16, pending tasks: 0
+naming_9%16, pending tasks: 0
+naming_10%16, pending tasks: 0
+naming_11%16, pending tasks: 0
+naming_12%16, pending tasks: 0
+naming_13%16, pending tasks: 0
+naming_14%16, pending tasks: 0
+naming_15%16, pending tasks: 0
+
+
+2026-12-02 19:13:02,426 INFO DISTRO:|0|0|0|
+
+2026-12-02 19:14:02,422 INFO PERFORMANCE:|2|2|2|-1|-1|17|0
+
+2026-12-02 19:14:02,423 INFO Task worker status: 
+naming_0%16, pending tasks: 0
+naming_1%16, pending tasks: 0
+naming_2%16, pending tasks: 0
+naming_3%16, pending tasks: 0
+naming_4%16, pending tasks: 0
+naming_5%16, pending tasks: 0
+naming_6%16, pending tasks: 0
+naming_7%16, pending tasks: 0
+naming_8%16, pending tasks: 0
+naming_9%16, pending tasks: 0
+naming_10%16, pending tasks: 0
+naming_11%16, pending tasks: 0
+naming_12%16, pending tasks: 0
+naming_13%16, pending tasks: 0
+naming_14%16, pending tasks: 0
+naming_15%16, pending tasks: 0
+
+
+2026-12-02 19:14:02,423 INFO DISTRO:|0|0|0|
+
+2026-12-02 19:15:02,422 INFO PERFORMANCE:|2|2|2|-1|-1|17|0
+
+2026-12-02 19:15:02,423 INFO Task worker status: 
+naming_0%16, pending tasks: 0
+naming_1%16, pending tasks: 0
+naming_2%16, pending tasks: 0
+naming_3%16, pending tasks: 0
+naming_4%16, pending tasks: 0
+naming_5%16, pending tasks: 0
+naming_6%16, pending tasks: 0
+naming_7%16, pending tasks: 0
+naming_8%16, pending tasks: 0
+naming_9%16, pending tasks: 0
+naming_10%16, pending tasks: 0
+naming_11%16, pending tasks: 0
+naming_12%16, pending tasks: 0
+naming_13%16, pending tasks: 0
+naming_14%16, pending tasks: 0
+naming_15%16, pending tasks: 0
+
+
+2026-12-02 19:15:02,424 INFO DISTRO:|0|0|0|
+
+2026-12-02 19:16:02,421 INFO PERFORMANCE:|2|2|2|-1|-1|17|0
+
+2026-12-02 19:16:02,422 INFO Task worker status: 
+naming_0%16, pending tasks: 0
+naming_1%16, pending tasks: 0
+naming_2%16, pending tasks: 0
+naming_3%16, pending tasks: 0
+naming_4%16, pending tasks: 0
+naming_5%16, pending tasks: 0
+naming_6%16, pending tasks: 0
+naming_7%16, pending tasks: 0
+naming_8%16, pending tasks: 0
+naming_9%16, pending tasks: 0
+naming_10%16, pending tasks: 0
+naming_11%16, pending tasks: 0
+naming_12%16, pending tasks: 0
+naming_13%16, pending tasks: 0
+naming_14%16, pending tasks: 0
+naming_15%16, pending tasks: 0
+
+
+2026-12-02 19:16:02,422 INFO DISTRO:|0|0|0|
+
+2026-12-02 19:17:02,420 INFO PERFORMANCE:|2|2|2|-1|-1|17|0
+
+2026-12-02 19:17:02,422 INFO Task worker status: 
+naming_0%16, pending tasks: 0
+naming_1%16, pending tasks: 0
+naming_2%16, pending tasks: 0
+naming_3%16, pending tasks: 0
+naming_4%16, pending tasks: 0
+naming_5%16, pending tasks: 0
+naming_6%16, pending tasks: 0
+naming_7%16, pending tasks: 0
+naming_8%16, pending tasks: 0
+naming_9%16, pending tasks: 0
+naming_10%16, pending tasks: 0
+naming_11%16, pending tasks: 0
+naming_12%16, pending tasks: 0
+naming_13%16, pending tasks: 0
+naming_14%16, pending tasks: 0
+naming_15%16, pending tasks: 0
+
+
+2026-12-02 19:17:02,423 INFO DISTRO:|0|0|0|
+
+2026-12-02 19:18:02,421 INFO PERFORMANCE:|2|2|2|-1|-1|17|0
+
+2026-12-02 19:18:02,422 INFO Task worker status: 
+naming_0%16, pending tasks: 0
+naming_1%16, pending tasks: 0
+naming_2%16, pending tasks: 0
+naming_3%16, pending tasks: 0
+naming_4%16, pending tasks: 0
+naming_5%16, pending tasks: 0
+naming_6%16, pending tasks: 0
+naming_7%16, pending tasks: 0
+naming_8%16, pending tasks: 0
+naming_9%16, pending tasks: 0
+naming_10%16, pending tasks: 0
+naming_11%16, pending tasks: 0
+naming_12%16, pending tasks: 0
+naming_13%16, pending tasks: 0
+naming_14%16, pending tasks: 0
+naming_15%16, pending tasks: 0
+
+
+2026-12-02 19:18:02,422 INFO DISTRO:|0|0|0|
+
+2026-12-02 19:19:02,420 INFO PERFORMANCE:|serviceCount|ipCount|subscribeCount|maxPushCost|avgPushCost|totalPushCount|failPushCount
+
+2026-12-02 19:19:02,421 INFO DISTRO:|V1SyncDone|V1SyncFail|V2SyncDone|V2SyncFail|V2VerifyFail|
+
+2026-12-02 19:19:02,421 INFO PERFORMANCE:|2|2|2|-1|-1|17|0
+
+2026-12-02 19:19:02,422 INFO Task worker status: 
+naming_0%16, pending tasks: 0
+naming_1%16, pending tasks: 0
+naming_2%16, pending tasks: 0
+naming_3%16, pending tasks: 0
+naming_4%16, pending tasks: 0
+naming_5%16, pending tasks: 0
+naming_6%16, pending tasks: 0
+naming_7%16, pending tasks: 0
+naming_8%16, pending tasks: 0
+naming_9%16, pending tasks: 0
+naming_10%16, pending tasks: 0
+naming_11%16, pending tasks: 0
+naming_12%16, pending tasks: 0
+naming_13%16, pending tasks: 0
+naming_14%16, pending tasks: 0
+naming_15%16, pending tasks: 0
+
+
+2026-12-02 19:19:02,422 INFO DISTRO:|0|0|0|
+
+2026-12-02 19:20:02,419 INFO PERFORMANCE:|2|2|2|-1|-1|17|0
+
+2026-12-02 19:20:02,420 INFO Task worker status: 
+naming_0%16, pending tasks: 0
+naming_1%16, pending tasks: 0
+naming_2%16, pending tasks: 0
+naming_3%16, pending tasks: 0
+naming_4%16, pending tasks: 0
+naming_5%16, pending tasks: 0
+naming_6%16, pending tasks: 0
+naming_7%16, pending tasks: 0
+naming_8%16, pending tasks: 0
+naming_9%16, pending tasks: 0
+naming_10%16, pending tasks: 0
+naming_11%16, pending tasks: 0
+naming_12%16, pending tasks: 0
+naming_13%16, pending tasks: 0
+naming_14%16, pending tasks: 0
+naming_15%16, pending tasks: 0
+
+
+2026-12-02 19:20:02,421 INFO DISTRO:|0|0|0|
+
+2026-12-02 19:21:02,419 INFO PERFORMANCE:|2|2|2|-1|-1|17|0
+
+2026-12-02 19:21:02,420 INFO Task worker status: 
+naming_0%16, pending tasks: 0
+naming_1%16, pending tasks: 0
+naming_2%16, pending tasks: 0
+naming_3%16, pending tasks: 0
+naming_4%16, pending tasks: 0
+naming_5%16, pending tasks: 0
+naming_6%16, pending tasks: 0
+naming_7%16, pending tasks: 0
+naming_8%16, pending tasks: 0
+naming_9%16, pending tasks: 0
+naming_10%16, pending tasks: 0
+naming_11%16, pending tasks: 0
+naming_12%16, pending tasks: 0
+naming_13%16, pending tasks: 0
+naming_14%16, pending tasks: 0
+naming_15%16, pending tasks: 0
+
+
+2026-12-02 19:21:02,420 INFO DISTRO:|0|0|0|
+
+2026-12-02 19:22:02,418 INFO PERFORMANCE:|2|2|2|-1|-1|17|0
+
+2026-12-02 19:22:02,419 INFO Task worker status: 
+naming_0%16, pending tasks: 0
+naming_1%16, pending tasks: 0
+naming_2%16, pending tasks: 0
+naming_3%16, pending tasks: 0
+naming_4%16, pending tasks: 0
+naming_5%16, pending tasks: 0
+naming_6%16, pending tasks: 0
+naming_7%16, pending tasks: 0
+naming_8%16, pending tasks: 0
+naming_9%16, pending tasks: 0
+naming_10%16, pending tasks: 0
+naming_11%16, pending tasks: 0
+naming_12%16, pending tasks: 0
+naming_13%16, pending tasks: 0
+naming_14%16, pending tasks: 0
+naming_15%16, pending tasks: 0
+
+
+2026-12-02 19:22:02,419 INFO DISTRO:|0|0|0|
+
+2026-12-02 19:23:02,417 INFO PERFORMANCE:|2|2|2|-1|-1|17|0
+
+2026-12-02 19:23:02,417 INFO Task worker status: 
+naming_0%16, pending tasks: 0
+naming_1%16, pending tasks: 0
+naming_2%16, pending tasks: 0
+naming_3%16, pending tasks: 0
+naming_4%16, pending tasks: 0
+naming_5%16, pending tasks: 0
+naming_6%16, pending tasks: 0
+naming_7%16, pending tasks: 0
+naming_8%16, pending tasks: 0
+naming_9%16, pending tasks: 0
+naming_10%16, pending tasks: 0
+naming_11%16, pending tasks: 0
+naming_12%16, pending tasks: 0
+naming_13%16, pending tasks: 0
+naming_14%16, pending tasks: 0
+naming_15%16, pending tasks: 0
+
+
+2026-12-02 19:23:02,418 INFO DISTRO:|0|0|0|
+
+2026-12-02 19:24:02,415 INFO PERFORMANCE:|2|2|2|-1|-1|17|0
+
+2026-12-02 19:24:02,416 INFO Task worker status: 
+naming_0%16, pending tasks: 0
+naming_1%16, pending tasks: 0
+naming_2%16, pending tasks: 0
+naming_3%16, pending tasks: 0
+naming_4%16, pending tasks: 0
+naming_5%16, pending tasks: 0
+naming_6%16, pending tasks: 0
+naming_7%16, pending tasks: 0
+naming_8%16, pending tasks: 0
+naming_9%16, pending tasks: 0
+naming_10%16, pending tasks: 0
+naming_11%16, pending tasks: 0
+naming_12%16, pending tasks: 0
+naming_13%16, pending tasks: 0
+naming_14%16, pending tasks: 0
+naming_15%16, pending tasks: 0
+
+
+2026-12-02 19:24:02,416 INFO DISTRO:|0|0|0|
+
+2026-12-02 19:25:02,414 INFO PERFORMANCE:|2|2|2|-1|-1|17|0
+
+2026-12-02 19:25:02,415 INFO Task worker status: 
+naming_0%16, pending tasks: 0
+naming_1%16, pending tasks: 0
+naming_2%16, pending tasks: 0
+naming_3%16, pending tasks: 0
+naming_4%16, pending tasks: 0
+naming_5%16, pending tasks: 0
+naming_6%16, pending tasks: 0
+naming_7%16, pending tasks: 0
+naming_8%16, pending tasks: 0
+naming_9%16, pending tasks: 0
+naming_10%16, pending tasks: 0
+naming_11%16, pending tasks: 0
+naming_12%16, pending tasks: 0
+naming_13%16, pending tasks: 0
+naming_14%16, pending tasks: 0
+naming_15%16, pending tasks: 0
+
+
+2026-12-02 19:25:02,415 INFO DISTRO:|0|0|0|
+
+2026-12-02 19:26:02,413 INFO PERFORMANCE:|2|2|2|-1|-1|17|0
+
+2026-12-02 19:26:02,413 INFO Task worker status: 
+naming_0%16, pending tasks: 0
+naming_1%16, pending tasks: 0
+naming_2%16, pending tasks: 0
+naming_3%16, pending tasks: 0
+naming_4%16, pending tasks: 0
+naming_5%16, pending tasks: 0
+naming_6%16, pending tasks: 0
+naming_7%16, pending tasks: 0
+naming_8%16, pending tasks: 0
+naming_9%16, pending tasks: 0
+naming_10%16, pending tasks: 0
+naming_11%16, pending tasks: 0
+naming_12%16, pending tasks: 0
+naming_13%16, pending tasks: 0
+naming_14%16, pending tasks: 0
+naming_15%16, pending tasks: 0
+
+
+2026-12-02 19:26:02,453 INFO DISTRO:|0|0|0|
+
+2026-12-02 19:27:02,451 INFO PERFORMANCE:|2|2|2|-1|-1|17|0
+
+2026-12-02 19:27:02,452 INFO Task worker status: 
+naming_0%16, pending tasks: 0
+naming_1%16, pending tasks: 0
+naming_2%16, pending tasks: 0
+naming_3%16, pending tasks: 0
+naming_4%16, pending tasks: 0
+naming_5%16, pending tasks: 0
+naming_6%16, pending tasks: 0
+naming_7%16, pending tasks: 0
+naming_8%16, pending tasks: 0
+naming_9%16, pending tasks: 0
+naming_10%16, pending tasks: 0
+naming_11%16, pending tasks: 0
+naming_12%16, pending tasks: 0
+naming_13%16, pending tasks: 0
+naming_14%16, pending tasks: 0
+naming_15%16, pending tasks: 0
+
+
+2026-12-02 19:27:02,452 INFO DISTRO:|0|0|0|
+
+2026-12-02 19:28:02,449 INFO PERFORMANCE:|2|2|2|-1|-1|17|0
+
+2026-12-02 19:28:02,450 INFO Task worker status: 
+naming_0%16, pending tasks: 0
+naming_1%16, pending tasks: 0
+naming_2%16, pending tasks: 0
+naming_3%16, pending tasks: 0
+naming_4%16, pending tasks: 0
+naming_5%16, pending tasks: 0
+naming_6%16, pending tasks: 0
+naming_7%16, pending tasks: 0
+naming_8%16, pending tasks: 0
+naming_9%16, pending tasks: 0
+naming_10%16, pending tasks: 0
+naming_11%16, pending tasks: 0
+naming_12%16, pending tasks: 0
+naming_13%16, pending tasks: 0
+naming_14%16, pending tasks: 0
+naming_15%16, pending tasks: 0
+
+
+2026-12-02 19:28:02,450 INFO DISTRO:|0|0|0|
+
+2026-12-02 19:29:02,448 INFO PERFORMANCE:|serviceCount|ipCount|subscribeCount|maxPushCost|avgPushCost|totalPushCount|failPushCount
+
+2026-12-02 19:29:02,449 INFO DISTRO:|V1SyncDone|V1SyncFail|V2SyncDone|V2SyncFail|V2VerifyFail|
+
+2026-12-02 19:29:02,450 INFO PERFORMANCE:|2|2|2|-1|-1|17|0
+
+2026-12-02 19:29:02,451 INFO Task worker status: 
+naming_0%16, pending tasks: 0
+naming_1%16, pending tasks: 0
+naming_2%16, pending tasks: 0
+naming_3%16, pending tasks: 0
+naming_4%16, pending tasks: 0
+naming_5%16, pending tasks: 0
+naming_6%16, pending tasks: 0
+naming_7%16, pending tasks: 0
+naming_8%16, pending tasks: 0
+naming_9%16, pending tasks: 0
+naming_10%16, pending tasks: 0
+naming_11%16, pending tasks: 0
+naming_12%16, pending tasks: 0
+naming_13%16, pending tasks: 0
+naming_14%16, pending tasks: 0
+naming_15%16, pending tasks: 0
+
+
+2026-12-02 19:29:02,451 INFO DISTRO:|0|0|0|
+
+2026-12-02 19:30:02,448 INFO PERFORMANCE:|2|2|2|-1|-1|17|0
+
+2026-12-02 19:30:02,449 INFO Task worker status: 
+naming_0%16, pending tasks: 0
+naming_1%16, pending tasks: 0
+naming_2%16, pending tasks: 0
+naming_3%16, pending tasks: 0
+naming_4%16, pending tasks: 0
+naming_5%16, pending tasks: 0
+naming_6%16, pending tasks: 0
+naming_7%16, pending tasks: 0
+naming_8%16, pending tasks: 0
+naming_9%16, pending tasks: 0
+naming_10%16, pending tasks: 0
+naming_11%16, pending tasks: 0
+naming_12%16, pending tasks: 0
+naming_13%16, pending tasks: 0
+naming_14%16, pending tasks: 0
+naming_15%16, pending tasks: 0
+
+
+2026-12-02 19:30:02,450 INFO DISTRO:|0|0|0|
+
+2026-12-02 19:31:02,448 INFO PERFORMANCE:|2|2|2|-1|-1|17|0
+
+2026-12-02 19:31:02,449 INFO Task worker status: 
+naming_0%16, pending tasks: 0
+naming_1%16, pending tasks: 0
+naming_2%16, pending tasks: 0
+naming_3%16, pending tasks: 0
+naming_4%16, pending tasks: 0
+naming_5%16, pending tasks: 0
+naming_6%16, pending tasks: 0
+naming_7%16, pending tasks: 0
+naming_8%16, pending tasks: 0
+naming_9%16, pending tasks: 0
+naming_10%16, pending tasks: 0
+naming_11%16, pending tasks: 0
+naming_12%16, pending tasks: 0
+naming_13%16, pending tasks: 0
+naming_14%16, pending tasks: 0
+naming_15%16, pending tasks: 0
+
+
+2026-12-02 19:31:02,450 INFO DISTRO:|0|0|0|
+
+2026-12-02 19:32:02,447 INFO PERFORMANCE:|2|2|2|-1|-1|17|0
+
+2026-12-02 19:32:02,448 INFO Task worker status: 
+naming_0%16, pending tasks: 0
+naming_1%16, pending tasks: 0
+naming_2%16, pending tasks: 0
+naming_3%16, pending tasks: 0
+naming_4%16, pending tasks: 0
+naming_5%16, pending tasks: 0
+naming_6%16, pending tasks: 0
+naming_7%16, pending tasks: 0
+naming_8%16, pending tasks: 0
+naming_9%16, pending tasks: 0
+naming_10%16, pending tasks: 0
+naming_11%16, pending tasks: 0
+naming_12%16, pending tasks: 0
+naming_13%16, pending tasks: 0
+naming_14%16, pending tasks: 0
+naming_15%16, pending tasks: 0
+
+
+2026-12-02 19:32:02,448 INFO DISTRO:|0|0|0|
+
+2026-12-02 19:33:02,446 INFO PERFORMANCE:|2|2|2|-1|-1|17|0
+
+2026-12-02 19:33:02,446 INFO Task worker status: 
+naming_0%16, pending tasks: 0
+naming_1%16, pending tasks: 0
+naming_2%16, pending tasks: 0
+naming_3%16, pending tasks: 0
+naming_4%16, pending tasks: 0
+naming_5%16, pending tasks: 0
+naming_6%16, pending tasks: 0
+naming_7%16, pending tasks: 0
+naming_8%16, pending tasks: 0
+naming_9%16, pending tasks: 0
+naming_10%16, pending tasks: 0
+naming_11%16, pending tasks: 0
+naming_12%16, pending tasks: 0
+naming_13%16, pending tasks: 0
+naming_14%16, pending tasks: 0
+naming_15%16, pending tasks: 0
+
+
+2026-12-02 19:33:02,447 INFO DISTRO:|0|0|0|
+
+2026-12-02 19:34:02,444 INFO PERFORMANCE:|2|2|2|-1|-1|17|0
+
+2026-12-02 19:34:02,445 INFO Task worker status: 
+naming_0%16, pending tasks: 0
+naming_1%16, pending tasks: 0
+naming_2%16, pending tasks: 0
+naming_3%16, pending tasks: 0
+naming_4%16, pending tasks: 0
+naming_5%16, pending tasks: 0
+naming_6%16, pending tasks: 0
+naming_7%16, pending tasks: 0
+naming_8%16, pending tasks: 0
+naming_9%16, pending tasks: 0
+naming_10%16, pending tasks: 0
+naming_11%16, pending tasks: 0
+naming_12%16, pending tasks: 0
+naming_13%16, pending tasks: 0
+naming_14%16, pending tasks: 0
+naming_15%16, pending tasks: 0
+
+
+2026-12-02 19:34:02,446 INFO DISTRO:|0|0|0|
+
+2026-12-02 19:35:02,444 INFO PERFORMANCE:|2|2|2|-1|-1|17|0
+
+2026-12-02 19:35:02,445 INFO Task worker status: 
+naming_0%16, pending tasks: 0
+naming_1%16, pending tasks: 0
+naming_2%16, pending tasks: 0
+naming_3%16, pending tasks: 0
+naming_4%16, pending tasks: 0
+naming_5%16, pending tasks: 0
+naming_6%16, pending tasks: 0
+naming_7%16, pending tasks: 0
+naming_8%16, pending tasks: 0
+naming_9%16, pending tasks: 0
+naming_10%16, pending tasks: 0
+naming_11%16, pending tasks: 0
+naming_12%16, pending tasks: 0
+naming_13%16, pending tasks: 0
+naming_14%16, pending tasks: 0
+naming_15%16, pending tasks: 0
+
+
+2026-12-02 19:35:02,446 INFO DISTRO:|0|0|0|
+
+2026-12-02 19:36:02,444 INFO PERFORMANCE:|2|2|2|-1|-1|17|0
+
+2026-12-02 19:36:02,445 INFO Task worker status: 
+naming_0%16, pending tasks: 0
+naming_1%16, pending tasks: 0
+naming_2%16, pending tasks: 0
+naming_3%16, pending tasks: 0
+naming_4%16, pending tasks: 0
+naming_5%16, pending tasks: 0
+naming_6%16, pending tasks: 0
+naming_7%16, pending tasks: 0
+naming_8%16, pending tasks: 0
+naming_9%16, pending tasks: 0
+naming_10%16, pending tasks: 0
+naming_11%16, pending tasks: 0
+naming_12%16, pending tasks: 0
+naming_13%16, pending tasks: 0
+naming_14%16, pending tasks: 0
+naming_15%16, pending tasks: 0
+
+
+2026-12-02 19:36:02,445 INFO DISTRO:|0|0|0|
+
+2026-12-02 19:37:02,443 INFO PERFORMANCE:|2|2|2|-1|-1|17|0
+
+2026-12-02 19:37:02,444 INFO Task worker status: 
+naming_0%16, pending tasks: 0
+naming_1%16, pending tasks: 0
+naming_2%16, pending tasks: 0
+naming_3%16, pending tasks: 0
+naming_4%16, pending tasks: 0
+naming_5%16, pending tasks: 0
+naming_6%16, pending tasks: 0
+naming_7%16, pending tasks: 0
+naming_8%16, pending tasks: 0
+naming_9%16, pending tasks: 0
+naming_10%16, pending tasks: 0
+naming_11%16, pending tasks: 0
+naming_12%16, pending tasks: 0
+naming_13%16, pending tasks: 0
+naming_14%16, pending tasks: 0
+naming_15%16, pending tasks: 0
+
+
+2026-12-02 19:37:02,445 INFO DISTRO:|0|0|0|
+
+2026-12-02 19:38:02,443 INFO PERFORMANCE:|2|2|2|-1|-1|17|0
+
+2026-12-02 19:38:02,443 INFO Task worker status: 
+naming_0%16, pending tasks: 0
+naming_1%16, pending tasks: 0
+naming_2%16, pending tasks: 0
+naming_3%16, pending tasks: 0
+naming_4%16, pending tasks: 0
+naming_5%16, pending tasks: 0
+naming_6%16, pending tasks: 0
+naming_7%16, pending tasks: 0
+naming_8%16, pending tasks: 0
+naming_9%16, pending tasks: 0
+naming_10%16, pending tasks: 0
+naming_11%16, pending tasks: 0
+naming_12%16, pending tasks: 0
+naming_13%16, pending tasks: 0
+naming_14%16, pending tasks: 0
+naming_15%16, pending tasks: 0
+
+
+2026-12-02 19:38:02,444 INFO DISTRO:|0|0|0|
+
+2026-12-02 19:39:02,442 INFO PERFORMANCE:|serviceCount|ipCount|subscribeCount|maxPushCost|avgPushCost|totalPushCount|failPushCount
+
+2026-12-02 19:39:02,442 INFO DISTRO:|V1SyncDone|V1SyncFail|V2SyncDone|V2SyncFail|V2VerifyFail|
+
+2026-12-02 19:39:02,443 INFO PERFORMANCE:|2|2|2|-1|-1|17|0
+
+2026-12-02 19:39:02,443 INFO Task worker status: 
+naming_0%16, pending tasks: 0
+naming_1%16, pending tasks: 0
+naming_2%16, pending tasks: 0
+naming_3%16, pending tasks: 0
+naming_4%16, pending tasks: 0
+naming_5%16, pending tasks: 0
+naming_6%16, pending tasks: 0
+naming_7%16, pending tasks: 0
+naming_8%16, pending tasks: 0
+naming_9%16, pending tasks: 0
+naming_10%16, pending tasks: 0
+naming_11%16, pending tasks: 0
+naming_12%16, pending tasks: 0
+naming_13%16, pending tasks: 0
+naming_14%16, pending tasks: 0
+naming_15%16, pending tasks: 0
+
+
+2026-12-02 19:39:02,444 INFO DISTRO:|0|0|0|
+
+2026-12-02 19:40:02,442 INFO PERFORMANCE:|2|2|2|-1|-1|17|0
+
+2026-12-02 19:40:02,443 INFO Task worker status: 
+naming_0%16, pending tasks: 0
+naming_1%16, pending tasks: 0
+naming_2%16, pending tasks: 0
+naming_3%16, pending tasks: 0
+naming_4%16, pending tasks: 0
+naming_5%16, pending tasks: 0
+naming_6%16, pending tasks: 0
+naming_7%16, pending tasks: 0
+naming_8%16, pending tasks: 0
+naming_9%16, pending tasks: 0
+naming_10%16, pending tasks: 0
+naming_11%16, pending tasks: 0
+naming_12%16, pending tasks: 0
+naming_13%16, pending tasks: 0
+naming_14%16, pending tasks: 0
+naming_15%16, pending tasks: 0
+
+
+2026-12-02 19:40:02,444 INFO DISTRO:|0|0|0|
+
+2026-12-02 19:41:02,442 INFO PERFORMANCE:|2|2|2|-1|-1|17|0
+
+2026-12-02 19:41:02,442 INFO Task worker status: 
+naming_0%16, pending tasks: 0
+naming_1%16, pending tasks: 0
+naming_2%16, pending tasks: 0
+naming_3%16, pending tasks: 0
+naming_4%16, pending tasks: 0
+naming_5%16, pending tasks: 0
+naming_6%16, pending tasks: 0
+naming_7%16, pending tasks: 0
+naming_8%16, pending tasks: 0
+naming_9%16, pending tasks: 0
+naming_10%16, pending tasks: 0
+naming_11%16, pending tasks: 0
+naming_12%16, pending tasks: 0
+naming_13%16, pending tasks: 0
+naming_14%16, pending tasks: 0
+naming_15%16, pending tasks: 0
+
+
+2026-12-02 19:41:02,443 INFO DISTRO:|0|0|0|
+
+2026-12-02 19:42:02,441 INFO PERFORMANCE:|2|2|2|-1|-1|17|0
+
+2026-12-02 19:42:02,442 INFO Task worker status: 
+naming_0%16, pending tasks: 0
+naming_1%16, pending tasks: 0
+naming_2%16, pending tasks: 0
+naming_3%16, pending tasks: 0
+naming_4%16, pending tasks: 0
+naming_5%16, pending tasks: 0
+naming_6%16, pending tasks: 0
+naming_7%16, pending tasks: 0
+naming_8%16, pending tasks: 0
+naming_9%16, pending tasks: 0
+naming_10%16, pending tasks: 0
+naming_11%16, pending tasks: 0
+naming_12%16, pending tasks: 0
+naming_13%16, pending tasks: 0
+naming_14%16, pending tasks: 0
+naming_15%16, pending tasks: 0
+
+
+2026-12-02 19:42:02,443 INFO DISTRO:|0|0|0|
+
+2026-12-02 19:43:02,440 INFO PERFORMANCE:|2|2|2|-1|-1|17|0
+
+2026-12-02 19:43:02,442 INFO Task worker status: 
+naming_0%16, pending tasks: 0
+naming_1%16, pending tasks: 0
+naming_2%16, pending tasks: 0
+naming_3%16, pending tasks: 0
+naming_4%16, pending tasks: 0
+naming_5%16, pending tasks: 0
+naming_6%16, pending tasks: 0
+naming_7%16, pending tasks: 0
+naming_8%16, pending tasks: 0
+naming_9%16, pending tasks: 0
+naming_10%16, pending tasks: 0
+naming_11%16, pending tasks: 0
+naming_12%16, pending tasks: 0
+naming_13%16, pending tasks: 0
+naming_14%16, pending tasks: 0
+naming_15%16, pending tasks: 0
+
+
+2026-12-02 19:43:02,442 INFO DISTRO:|0|0|0|
+
+2026-12-02 19:44:02,440 INFO PERFORMANCE:|2|2|2|-1|-1|17|0
+
+2026-12-02 19:44:02,441 INFO Task worker status: 
+naming_0%16, pending tasks: 0
+naming_1%16, pending tasks: 0
+naming_2%16, pending tasks: 0
+naming_3%16, pending tasks: 0
+naming_4%16, pending tasks: 0
+naming_5%16, pending tasks: 0
+naming_6%16, pending tasks: 0
+naming_7%16, pending tasks: 0
+naming_8%16, pending tasks: 0
+naming_9%16, pending tasks: 0
+naming_10%16, pending tasks: 0
+naming_11%16, pending tasks: 0
+naming_12%16, pending tasks: 0
+naming_13%16, pending tasks: 0
+naming_14%16, pending tasks: 0
+naming_15%16, pending tasks: 0
+
+
+2026-12-02 19:44:02,441 INFO DISTRO:|0|0|0|
+
+2026-12-02 19:45:02,439 INFO PERFORMANCE:|2|2|2|-1|-1|17|0
+
+2026-12-02 19:45:02,440 INFO Task worker status: 
+naming_0%16, pending tasks: 0
+naming_1%16, pending tasks: 0
+naming_2%16, pending tasks: 0
+naming_3%16, pending tasks: 0
+naming_4%16, pending tasks: 0
+naming_5%16, pending tasks: 0
+naming_6%16, pending tasks: 0
+naming_7%16, pending tasks: 0
+naming_8%16, pending tasks: 0
+naming_9%16, pending tasks: 0
+naming_10%16, pending tasks: 0
+naming_11%16, pending tasks: 0
+naming_12%16, pending tasks: 0
+naming_13%16, pending tasks: 0
+naming_14%16, pending tasks: 0
+naming_15%16, pending tasks: 0
+
+
+2026-12-02 19:45:02,441 INFO DISTRO:|0|0|0|
+
+2026-12-02 19:46:02,437 INFO PERFORMANCE:|2|2|2|-1|-1|17|0
+
+2026-12-02 19:46:02,438 INFO Task worker status: 
+naming_0%16, pending tasks: 0
+naming_1%16, pending tasks: 0
+naming_2%16, pending tasks: 0
+naming_3%16, pending tasks: 0
+naming_4%16, pending tasks: 0
+naming_5%16, pending tasks: 0
+naming_6%16, pending tasks: 0
+naming_7%16, pending tasks: 0
+naming_8%16, pending tasks: 0
+naming_9%16, pending tasks: 0
+naming_10%16, pending tasks: 0
+naming_11%16, pending tasks: 0
+naming_12%16, pending tasks: 0
+naming_13%16, pending tasks: 0
+naming_14%16, pending tasks: 0
+naming_15%16, pending tasks: 0
+
+
+2026-12-02 19:46:02,439 INFO DISTRO:|0|0|0|
+
+2026-12-02 19:47:02,438 INFO PERFORMANCE:|2|2|2|-1|-1|17|0
+
+2026-12-02 19:47:02,439 INFO Task worker status: 
+naming_0%16, pending tasks: 0
+naming_1%16, pending tasks: 0
+naming_2%16, pending tasks: 0
+naming_3%16, pending tasks: 0
+naming_4%16, pending tasks: 0
+naming_5%16, pending tasks: 0
+naming_6%16, pending tasks: 0
+naming_7%16, pending tasks: 0
+naming_8%16, pending tasks: 0
+naming_9%16, pending tasks: 0
+naming_10%16, pending tasks: 0
+naming_11%16, pending tasks: 0
+naming_12%16, pending tasks: 0
+naming_13%16, pending tasks: 0
+naming_14%16, pending tasks: 0
+naming_15%16, pending tasks: 0
+
+
+2026-12-02 19:47:02,439 INFO DISTRO:|0|0|0|
+
+2026-12-02 19:48:02,438 INFO PERFORMANCE:|2|2|2|-1|-1|17|0
+
+2026-12-02 19:48:02,439 INFO Task worker status: 
+naming_0%16, pending tasks: 0
+naming_1%16, pending tasks: 0
+naming_2%16, pending tasks: 0
+naming_3%16, pending tasks: 0
+naming_4%16, pending tasks: 0
+naming_5%16, pending tasks: 0
+naming_6%16, pending tasks: 0
+naming_7%16, pending tasks: 0
+naming_8%16, pending tasks: 0
+naming_9%16, pending tasks: 0
+naming_10%16, pending tasks: 0
+naming_11%16, pending tasks: 0
+naming_12%16, pending tasks: 0
+naming_13%16, pending tasks: 0
+naming_14%16, pending tasks: 0
+naming_15%16, pending tasks: 0
+
+
+2026-12-02 19:48:02,440 INFO DISTRO:|0|0|0|
+
+2026-12-02 19:49:02,438 INFO PERFORMANCE:|serviceCount|ipCount|subscribeCount|maxPushCost|avgPushCost|totalPushCount|failPushCount
+
+2026-12-02 19:49:02,439 INFO DISTRO:|V1SyncDone|V1SyncFail|V2SyncDone|V2SyncFail|V2VerifyFail|
+
+2026-12-02 19:49:02,439 INFO PERFORMANCE:|2|2|2|-1|-1|17|0
+
+2026-12-02 19:49:02,440 INFO Task worker status: 
+naming_0%16, pending tasks: 0
+naming_1%16, pending tasks: 0
+naming_2%16, pending tasks: 0
+naming_3%16, pending tasks: 0
+naming_4%16, pending tasks: 0
+naming_5%16, pending tasks: 0
+naming_6%16, pending tasks: 0
+naming_7%16, pending tasks: 0
+naming_8%16, pending tasks: 0
+naming_9%16, pending tasks: 0
+naming_10%16, pending tasks: 0
+naming_11%16, pending tasks: 0
+naming_12%16, pending tasks: 0
+naming_13%16, pending tasks: 0
+naming_14%16, pending tasks: 0
+naming_15%16, pending tasks: 0
+
+
+2026-12-02 19:49:02,440 INFO DISTRO:|0|0|0|
+
+2026-12-02 19:50:02,438 INFO PERFORMANCE:|2|2|2|-1|-1|17|0
+
+2026-12-02 19:50:02,439 INFO Task worker status: 
+naming_0%16, pending tasks: 0
+naming_1%16, pending tasks: 0
+naming_2%16, pending tasks: 0
+naming_3%16, pending tasks: 0
+naming_4%16, pending tasks: 0
+naming_5%16, pending tasks: 0
+naming_6%16, pending tasks: 0
+naming_7%16, pending tasks: 0
+naming_8%16, pending tasks: 0
+naming_9%16, pending tasks: 0
+naming_10%16, pending tasks: 0
+naming_11%16, pending tasks: 0
+naming_12%16, pending tasks: 0
+naming_13%16, pending tasks: 0
+naming_14%16, pending tasks: 0
+naming_15%16, pending tasks: 0
+
+
+2026-12-02 19:50:02,440 INFO DISTRO:|0|0|0|
+
+2026-12-02 19:51:02,438 INFO PERFORMANCE:|2|2|2|-1|-1|17|0
+
+2026-12-02 19:51:02,440 INFO Task worker status: 
+naming_0%16, pending tasks: 0
+naming_1%16, pending tasks: 0
+naming_2%16, pending tasks: 0
+naming_3%16, pending tasks: 0
+naming_4%16, pending tasks: 0
+naming_5%16, pending tasks: 0
+naming_6%16, pending tasks: 0
+naming_7%16, pending tasks: 0
+naming_8%16, pending tasks: 0
+naming_9%16, pending tasks: 0
+naming_10%16, pending tasks: 0
+naming_11%16, pending tasks: 0
+naming_12%16, pending tasks: 0
+naming_13%16, pending tasks: 0
+naming_14%16, pending tasks: 0
+naming_15%16, pending tasks: 0
+
+
+2026-12-02 19:51:02,440 INFO DISTRO:|0|0|0|
+
+2026-12-02 19:52:02,438 INFO PERFORMANCE:|2|2|2|-1|-1|17|0
+
+2026-12-02 19:52:02,439 INFO Task worker status: 
+naming_0%16, pending tasks: 0
+naming_1%16, pending tasks: 0
+naming_2%16, pending tasks: 0
+naming_3%16, pending tasks: 0
+naming_4%16, pending tasks: 0
+naming_5%16, pending tasks: 0
+naming_6%16, pending tasks: 0
+naming_7%16, pending tasks: 0
+naming_8%16, pending tasks: 0
+naming_9%16, pending tasks: 0
+naming_10%16, pending tasks: 0
+naming_11%16, pending tasks: 0
+naming_12%16, pending tasks: 0
+naming_13%16, pending tasks: 0
+naming_14%16, pending tasks: 0
+naming_15%16, pending tasks: 0
+
+
+2026-12-02 19:52:02,439 INFO DISTRO:|0|0|0|
+
+2026-12-02 19:53:02,437 INFO PERFORMANCE:|2|1|2|574|574|18|0
+
+2026-12-02 19:53:02,438 INFO Task worker status: 
+naming_0%16, pending tasks: 0
+naming_1%16, pending tasks: 0
+naming_2%16, pending tasks: 0
+naming_3%16, pending tasks: 0
+naming_4%16, pending tasks: 0
+naming_5%16, pending tasks: 0
+naming_6%16, pending tasks: 0
+naming_7%16, pending tasks: 0
+naming_8%16, pending tasks: 0
+naming_9%16, pending tasks: 0
+naming_10%16, pending tasks: 0
+naming_11%16, pending tasks: 0
+naming_12%16, pending tasks: 0
+naming_13%16, pending tasks: 0
+naming_14%16, pending tasks: 0
+naming_15%16, pending tasks: 0
+
+
+2026-12-02 19:53:02,438 INFO DISTRO:|0|0|0|
+
+2026-12-02 19:54:02,437 INFO PERFORMANCE:|1|0|0|559|537|20|0
+
+2026-12-02 19:54:02,438 INFO Task worker status: 
+naming_0%16, pending tasks: 0
+naming_1%16, pending tasks: 0
+naming_2%16, pending tasks: 0
+naming_3%16, pending tasks: 0
+naming_4%16, pending tasks: 0
+naming_5%16, pending tasks: 0
+naming_6%16, pending tasks: 0
+naming_7%16, pending tasks: 0
+naming_8%16, pending tasks: 0
+naming_9%16, pending tasks: 0
+naming_10%16, pending tasks: 0
+naming_11%16, pending tasks: 0
+naming_12%16, pending tasks: 0
+naming_13%16, pending tasks: 0
+naming_14%16, pending tasks: 0
+naming_15%16, pending tasks: 0
+
+
+2026-12-02 19:54:02,438 INFO DISTRO:|0|0|0|
+
+2026-12-02 19:55:02,436 INFO PERFORMANCE:|0|0|0|-1|-1|20|0
+
+2026-12-02 19:55:02,437 INFO Task worker status: 
+naming_0%16, pending tasks: 0
+naming_1%16, pending tasks: 0
+naming_2%16, pending tasks: 0
+naming_3%16, pending tasks: 0
+naming_4%16, pending tasks: 0
+naming_5%16, pending tasks: 0
+naming_6%16, pending tasks: 0
+naming_7%16, pending tasks: 0
+naming_8%16, pending tasks: 0
+naming_9%16, pending tasks: 0
+naming_10%16, pending tasks: 0
+naming_11%16, pending tasks: 0
+naming_12%16, pending tasks: 0
+naming_13%16, pending tasks: 0
+naming_14%16, pending tasks: 0
+naming_15%16, pending tasks: 0
+
+
+2026-12-02 19:55:02,438 INFO DISTRO:|0|0|0|
+
+2026-12-02 19:56:02,436 INFO PERFORMANCE:|0|0|0|-1|-1|20|0
+
+2026-12-02 19:56:02,436 INFO Task worker status: 
+naming_0%16, pending tasks: 0
+naming_1%16, pending tasks: 0
+naming_2%16, pending tasks: 0
+naming_3%16, pending tasks: 0
+naming_4%16, pending tasks: 0
+naming_5%16, pending tasks: 0
+naming_6%16, pending tasks: 0
+naming_7%16, pending tasks: 0
+naming_8%16, pending tasks: 0
+naming_9%16, pending tasks: 0
+naming_10%16, pending tasks: 0
+naming_11%16, pending tasks: 0
+naming_12%16, pending tasks: 0
+naming_13%16, pending tasks: 0
+naming_14%16, pending tasks: 0
+naming_15%16, pending tasks: 0
+
+
+2026-12-02 19:56:02,437 INFO DISTRO:|0|0|0|
+
+2026-12-02 19:57:02,434 INFO PERFORMANCE:|0|0|0|-1|-1|20|0
+
+2026-12-02 19:57:02,435 INFO Task worker status: 
+naming_0%16, pending tasks: 0
+naming_1%16, pending tasks: 0
+naming_2%16, pending tasks: 0
+naming_3%16, pending tasks: 0
+naming_4%16, pending tasks: 0
+naming_5%16, pending tasks: 0
+naming_6%16, pending tasks: 0
+naming_7%16, pending tasks: 0
+naming_8%16, pending tasks: 0
+naming_9%16, pending tasks: 0
+naming_10%16, pending tasks: 0
+naming_11%16, pending tasks: 0
+naming_12%16, pending tasks: 0
+naming_13%16, pending tasks: 0
+naming_14%16, pending tasks: 0
+naming_15%16, pending tasks: 0
+
+
+2026-12-02 19:57:02,435 INFO DISTRO:|0|0|0|
+
+2026-12-02 19:58:02,434 INFO PERFORMANCE:|0|0|0|-1|-1|20|0
+
+2026-12-02 19:58:02,434 INFO Task worker status: 
+naming_0%16, pending tasks: 0
+naming_1%16, pending tasks: 0
+naming_2%16, pending tasks: 0
+naming_3%16, pending tasks: 0
+naming_4%16, pending tasks: 0
+naming_5%16, pending tasks: 0
+naming_6%16, pending tasks: 0
+naming_7%16, pending tasks: 0
+naming_8%16, pending tasks: 0
+naming_9%16, pending tasks: 0
+naming_10%16, pending tasks: 0
+naming_11%16, pending tasks: 0
+naming_12%16, pending tasks: 0
+naming_13%16, pending tasks: 0
+naming_14%16, pending tasks: 0
+naming_15%16, pending tasks: 0
+
+
+2026-12-02 19:58:02,435 INFO DISTRO:|0|0|0|
+
+2026-12-02 19:59:02,432 INFO PERFORMANCE:|serviceCount|ipCount|subscribeCount|maxPushCost|avgPushCost|totalPushCount|failPushCount
+
+2026-12-02 19:59:02,433 INFO DISTRO:|V1SyncDone|V1SyncFail|V2SyncDone|V2SyncFail|V2VerifyFail|
+
+2026-12-02 19:59:02,433 INFO PERFORMANCE:|0|0|0|-1|-1|20|0
+
+2026-12-02 19:59:02,434 INFO Task worker status: 
+naming_0%16, pending tasks: 0
+naming_1%16, pending tasks: 0
+naming_2%16, pending tasks: 0
+naming_3%16, pending tasks: 0
+naming_4%16, pending tasks: 0
+naming_5%16, pending tasks: 0
+naming_6%16, pending tasks: 0
+naming_7%16, pending tasks: 0
+naming_8%16, pending tasks: 0
+naming_9%16, pending tasks: 0
+naming_10%16, pending tasks: 0
+naming_11%16, pending tasks: 0
+naming_12%16, pending tasks: 0
+naming_13%16, pending tasks: 0
+naming_14%16, pending tasks: 0
+naming_15%16, pending tasks: 0
+
+
+2026-12-02 19:59:02,434 INFO DISTRO:|0|0|0|
+
+2026-12-02 20:00:02,432 INFO PERFORMANCE:|0|0|0|-1|-1|20|0
+
+2026-12-02 20:00:02,433 INFO Task worker status: 
+naming_0%16, pending tasks: 0
+naming_1%16, pending tasks: 0
+naming_2%16, pending tasks: 0
+naming_3%16, pending tasks: 0
+naming_4%16, pending tasks: 0
+naming_5%16, pending tasks: 0
+naming_6%16, pending tasks: 0
+naming_7%16, pending tasks: 0
+naming_8%16, pending tasks: 0
+naming_9%16, pending tasks: 0
+naming_10%16, pending tasks: 0
+naming_11%16, pending tasks: 0
+naming_12%16, pending tasks: 0
+naming_13%16, pending tasks: 0
+naming_14%16, pending tasks: 0
+naming_15%16, pending tasks: 0
+
+
+2026-12-02 20:00:02,434 INFO DISTRO:|0|0|0|
+
+2026-12-02 20:01:02,431 INFO PERFORMANCE:|0|0|0|-1|-1|20|0
+
+2026-12-02 20:01:02,432 INFO Task worker status: 
+naming_0%16, pending tasks: 0
+naming_1%16, pending tasks: 0
+naming_2%16, pending tasks: 0
+naming_3%16, pending tasks: 0
+naming_4%16, pending tasks: 0
+naming_5%16, pending tasks: 0
+naming_6%16, pending tasks: 0
+naming_7%16, pending tasks: 0
+naming_8%16, pending tasks: 0
+naming_9%16, pending tasks: 0
+naming_10%16, pending tasks: 0
+naming_11%16, pending tasks: 0
+naming_12%16, pending tasks: 0
+naming_13%16, pending tasks: 0
+naming_14%16, pending tasks: 0
+naming_15%16, pending tasks: 0
+
+
+2026-12-02 20:01:02,433 INFO DISTRO:|0|0|0|
+
+2026-12-02 20:02:02,430 INFO PERFORMANCE:|0|0|0|-1|-1|20|0
+
+2026-12-02 20:02:02,432 INFO Task worker status: 
+naming_0%16, pending tasks: 0
+naming_1%16, pending tasks: 0
+naming_2%16, pending tasks: 0
+naming_3%16, pending tasks: 0
+naming_4%16, pending tasks: 0
+naming_5%16, pending tasks: 0
+naming_6%16, pending tasks: 0
+naming_7%16, pending tasks: 0
+naming_8%16, pending tasks: 0
+naming_9%16, pending tasks: 0
+naming_10%16, pending tasks: 0
+naming_11%16, pending tasks: 0
+naming_12%16, pending tasks: 0
+naming_13%16, pending tasks: 0
+naming_14%16, pending tasks: 0
+naming_15%16, pending tasks: 0
+
+
+2026-12-02 20:02:02,432 INFO DISTRO:|0|0|0|
+
+2026-12-02 20:03:02,431 INFO PERFORMANCE:|0|0|0|-1|-1|20|0
+
+2026-12-02 20:03:02,434 INFO Task worker status: 
+naming_0%16, pending tasks: 0
+naming_1%16, pending tasks: 0
+naming_2%16, pending tasks: 0
+naming_3%16, pending tasks: 0
+naming_4%16, pending tasks: 0
+naming_5%16, pending tasks: 0
+naming_6%16, pending tasks: 0
+naming_7%16, pending tasks: 0
+naming_8%16, pending tasks: 0
+naming_9%16, pending tasks: 0
+naming_10%16, pending tasks: 0
+naming_11%16, pending tasks: 0
+naming_12%16, pending tasks: 0
+naming_13%16, pending tasks: 0
+naming_14%16, pending tasks: 0
+naming_15%16, pending tasks: 0
+
+
+2026-12-02 20:03:02,436 INFO DISTRO:|0|0|0|
+
+2026-12-02 20:04:02,434 INFO PERFORMANCE:|0|0|0|-1|-1|20|0
+
+2026-12-02 20:04:02,437 INFO Task worker status: 
+naming_0%16, pending tasks: 0
+naming_1%16, pending tasks: 0
+naming_2%16, pending tasks: 0
+naming_3%16, pending tasks: 0
+naming_4%16, pending tasks: 0
+naming_5%16, pending tasks: 0
+naming_6%16, pending tasks: 0
+naming_7%16, pending tasks: 0
+naming_8%16, pending tasks: 0
+naming_9%16, pending tasks: 0
+naming_10%16, pending tasks: 0
+naming_11%16, pending tasks: 0
+naming_12%16, pending tasks: 0
+naming_13%16, pending tasks: 0
+naming_14%16, pending tasks: 0
+naming_15%16, pending tasks: 0
+
+
+2026-12-02 20:04:02,440 INFO DISTRO:|0|0|0|
+
+2026-12-02 20:05:02,441 INFO PERFORMANCE:|0|0|0|-1|-1|20|0
+
+2026-12-02 20:05:02,441 INFO Task worker status: 
+naming_0%16, pending tasks: 0
+naming_1%16, pending tasks: 0
+naming_2%16, pending tasks: 0
+naming_3%16, pending tasks: 0
+naming_4%16, pending tasks: 0
+naming_5%16, pending tasks: 0
+naming_6%16, pending tasks: 0
+naming_7%16, pending tasks: 0
+naming_8%16, pending tasks: 0
+naming_9%16, pending tasks: 0
+naming_10%16, pending tasks: 0
+naming_11%16, pending tasks: 0
+naming_12%16, pending tasks: 0
+naming_13%16, pending tasks: 0
+naming_14%16, pending tasks: 0
+naming_15%16, pending tasks: 0
+
+
+2026-12-02 20:05:02,442 INFO DISTRO:|0|0|0|
+
+2026-12-02 20:06:02,440 INFO PERFORMANCE:|0|0|0|-1|-1|20|0
+
+2026-12-02 20:06:02,441 INFO Task worker status: 
+naming_0%16, pending tasks: 0
+naming_1%16, pending tasks: 0
+naming_2%16, pending tasks: 0
+naming_3%16, pending tasks: 0
+naming_4%16, pending tasks: 0
+naming_5%16, pending tasks: 0
+naming_6%16, pending tasks: 0
+naming_7%16, pending tasks: 0
+naming_8%16, pending tasks: 0
+naming_9%16, pending tasks: 0
+naming_10%16, pending tasks: 0
+naming_11%16, pending tasks: 0
+naming_12%16, pending tasks: 0
+naming_13%16, pending tasks: 0
+naming_14%16, pending tasks: 0
+naming_15%16, pending tasks: 0
+
+
+2026-12-02 20:06:02,441 INFO DISTRO:|0|0|0|
+
+2026-12-02 20:07:02,438 INFO PERFORMANCE:|0|0|0|-1|-1|20|0
+
+2026-12-02 20:07:02,439 INFO Task worker status: 
+naming_0%16, pending tasks: 0
+naming_1%16, pending tasks: 0
+naming_2%16, pending tasks: 0
+naming_3%16, pending tasks: 0
+naming_4%16, pending tasks: 0
+naming_5%16, pending tasks: 0
+naming_6%16, pending tasks: 0
+naming_7%16, pending tasks: 0
+naming_8%16, pending tasks: 0
+naming_9%16, pending tasks: 0
+naming_10%16, pending tasks: 0
+naming_11%16, pending tasks: 0
+naming_12%16, pending tasks: 0
+naming_13%16, pending tasks: 0
+naming_14%16, pending tasks: 0
+naming_15%16, pending tasks: 0
+
+
+2026-12-02 20:07:02,440 INFO DISTRO:|0|0|0|
+
+2026-12-02 20:08:02,438 INFO PERFORMANCE:|0|0|0|-1|-1|20|0
+
+2026-12-02 20:08:02,438 INFO Task worker status: 
+naming_0%16, pending tasks: 0
+naming_1%16, pending tasks: 0
+naming_2%16, pending tasks: 0
+naming_3%16, pending tasks: 0
+naming_4%16, pending tasks: 0
+naming_5%16, pending tasks: 0
+naming_6%16, pending tasks: 0
+naming_7%16, pending tasks: 0
+naming_8%16, pending tasks: 0
+naming_9%16, pending tasks: 0
+naming_10%16, pending tasks: 0
+naming_11%16, pending tasks: 0
+naming_12%16, pending tasks: 0
+naming_13%16, pending tasks: 0
+naming_14%16, pending tasks: 0
+naming_15%16, pending tasks: 0
+
+
+2026-12-02 20:08:02,439 INFO DISTRO:|0|0|0|
+
+2026-12-02 20:09:02,436 INFO PERFORMANCE:|serviceCount|ipCount|subscribeCount|maxPushCost|avgPushCost|totalPushCount|failPushCount
+
+2026-12-02 20:09:02,438 INFO DISTRO:|V1SyncDone|V1SyncFail|V2SyncDone|V2SyncFail|V2VerifyFail|
+
+2026-12-02 20:09:02,439 INFO PERFORMANCE:|0|0|0|-1|-1|20|0
+
+2026-12-02 20:09:02,439 INFO Task worker status: 
+naming_0%16, pending tasks: 0
+naming_1%16, pending tasks: 0
+naming_2%16, pending tasks: 0
+naming_3%16, pending tasks: 0
+naming_4%16, pending tasks: 0
+naming_5%16, pending tasks: 0
+naming_6%16, pending tasks: 0
+naming_7%16, pending tasks: 0
+naming_8%16, pending tasks: 0
+naming_9%16, pending tasks: 0
+naming_10%16, pending tasks: 0
+naming_11%16, pending tasks: 0
+naming_12%16, pending tasks: 0
+naming_13%16, pending tasks: 0
+naming_14%16, pending tasks: 0
+naming_15%16, pending tasks: 0
+
+
+2026-12-02 20:09:02,440 INFO DISTRO:|0|0|0|
+
+2026-12-02 20:10:02,437 INFO PERFORMANCE:|0|0|0|-1|-1|20|0
+
+2026-12-02 20:10:02,439 INFO Task worker status: 
+naming_0%16, pending tasks: 0
+naming_1%16, pending tasks: 0
+naming_2%16, pending tasks: 0
+naming_3%16, pending tasks: 0
+naming_4%16, pending tasks: 0
+naming_5%16, pending tasks: 0
+naming_6%16, pending tasks: 0
+naming_7%16, pending tasks: 0
+naming_8%16, pending tasks: 0
+naming_9%16, pending tasks: 0
+naming_10%16, pending tasks: 0
+naming_11%16, pending tasks: 0
+naming_12%16, pending tasks: 0
+naming_13%16, pending tasks: 0
+naming_14%16, pending tasks: 0
+naming_15%16, pending tasks: 0
+
+
+2026-12-02 20:10:02,442 INFO DISTRO:|0|0|0|
+
+2026-12-02 20:11:02,443 INFO PERFORMANCE:|0|0|0|-1|-1|20|0
+
+2026-12-02 20:11:02,444 INFO Task worker status: 
+naming_0%16, pending tasks: 0
+naming_1%16, pending tasks: 0
+naming_2%16, pending tasks: 0
+naming_3%16, pending tasks: 0
+naming_4%16, pending tasks: 0
+naming_5%16, pending tasks: 0
+naming_6%16, pending tasks: 0
+naming_7%16, pending tasks: 0
+naming_8%16, pending tasks: 0
+naming_9%16, pending tasks: 0
+naming_10%16, pending tasks: 0
+naming_11%16, pending tasks: 0
+naming_12%16, pending tasks: 0
+naming_13%16, pending tasks: 0
+naming_14%16, pending tasks: 0
+naming_15%16, pending tasks: 0
+
+
+2026-12-02 20:11:02,445 INFO DISTRO:|0|0|0|
+
+2026-12-02 20:12:02,442 INFO PERFORMANCE:|0|0|0|-1|-1|20|0
+
+2026-12-02 20:12:02,463 INFO Task worker status: 
+naming_0%16, pending tasks: 0
+naming_1%16, pending tasks: 0
+naming_2%16, pending tasks: 0
+naming_3%16, pending tasks: 0
+naming_4%16, pending tasks: 0
+naming_5%16, pending tasks: 0
+naming_6%16, pending tasks: 0
+naming_7%16, pending tasks: 0
+naming_8%16, pending tasks: 0
+naming_9%16, pending tasks: 0
+naming_10%16, pending tasks: 0
+naming_11%16, pending tasks: 0
+naming_12%16, pending tasks: 0
+naming_13%16, pending tasks: 0
+naming_14%16, pending tasks: 0
+naming_15%16, pending tasks: 0
+
+
+2026-12-02 20:12:02,474 INFO DISTRO:|0|0|0|
+
+2026-12-02 20:13:02,472 INFO PERFORMANCE:|0|0|0|-1|-1|20|0
+
+2026-12-02 20:13:02,472 INFO Task worker status: 
+naming_0%16, pending tasks: 0
+naming_1%16, pending tasks: 0
+naming_2%16, pending tasks: 0
+naming_3%16, pending tasks: 0
+naming_4%16, pending tasks: 0
+naming_5%16, pending tasks: 0
+naming_6%16, pending tasks: 0
+naming_7%16, pending tasks: 0
+naming_8%16, pending tasks: 0
+naming_9%16, pending tasks: 0
+naming_10%16, pending tasks: 0
+naming_11%16, pending tasks: 0
+naming_12%16, pending tasks: 0
+naming_13%16, pending tasks: 0
+naming_14%16, pending tasks: 0
+naming_15%16, pending tasks: 0
+
+
+2026-12-02 20:13:02,473 INFO DISTRO:|0|0|0|
+
+2026-12-02 20:14:02,470 INFO PERFORMANCE:|0|0|0|-1|-1|20|0
+
+2026-12-02 20:14:02,471 INFO Task worker status: 
+naming_0%16, pending tasks: 0
+naming_1%16, pending tasks: 0
+naming_2%16, pending tasks: 0
+naming_3%16, pending tasks: 0
+naming_4%16, pending tasks: 0
+naming_5%16, pending tasks: 0
+naming_6%16, pending tasks: 0
+naming_7%16, pending tasks: 0
+naming_8%16, pending tasks: 0
+naming_9%16, pending tasks: 0
+naming_10%16, pending tasks: 0
+naming_11%16, pending tasks: 0
+naming_12%16, pending tasks: 0
+naming_13%16, pending tasks: 0
+naming_14%16, pending tasks: 0
+naming_15%16, pending tasks: 0
+
+
+2026-12-02 20:14:02,471 INFO DISTRO:|0|0|0|
+
+2026-12-02 20:15:02,467 INFO PERFORMANCE:|0|0|0|-1|-1|20|0
+
+2026-12-02 20:15:02,470 INFO Task worker status: 
+naming_0%16, pending tasks: 0
+naming_1%16, pending tasks: 0
+naming_2%16, pending tasks: 0
+naming_3%16, pending tasks: 0
+naming_4%16, pending tasks: 0
+naming_5%16, pending tasks: 0
+naming_6%16, pending tasks: 0
+naming_7%16, pending tasks: 0
+naming_8%16, pending tasks: 0
+naming_9%16, pending tasks: 0
+naming_10%16, pending tasks: 0
+naming_11%16, pending tasks: 0
+naming_12%16, pending tasks: 0
+naming_13%16, pending tasks: 0
+naming_14%16, pending tasks: 0
+naming_15%16, pending tasks: 0
+
+
+2026-12-02 20:15:02,474 INFO DISTRO:|0|0|0|
+
+2026-12-02 20:16:02,473 INFO PERFORMANCE:|0|0|0|-1|-1|20|0
+
+2026-12-02 20:16:02,474 INFO Task worker status: 
+naming_0%16, pending tasks: 0
+naming_1%16, pending tasks: 0
+naming_2%16, pending tasks: 0
+naming_3%16, pending tasks: 0
+naming_4%16, pending tasks: 0
+naming_5%16, pending tasks: 0
+naming_6%16, pending tasks: 0
+naming_7%16, pending tasks: 0
+naming_8%16, pending tasks: 0
+naming_9%16, pending tasks: 0
+naming_10%16, pending tasks: 0
+naming_11%16, pending tasks: 0
+naming_12%16, pending tasks: 0
+naming_13%16, pending tasks: 0
+naming_14%16, pending tasks: 0
+naming_15%16, pending tasks: 0
+
+
+2026-12-02 20:16:02,474 INFO DISTRO:|0|0|0|
+
+2026-12-02 20:17:02,471 INFO PERFORMANCE:|0|0|0|-1|-1|20|0
+
+2026-12-02 20:17:02,471 INFO Task worker status: 
+naming_0%16, pending tasks: 0
+naming_1%16, pending tasks: 0
+naming_2%16, pending tasks: 0
+naming_3%16, pending tasks: 0
+naming_4%16, pending tasks: 0
+naming_5%16, pending tasks: 0
+naming_6%16, pending tasks: 0
+naming_7%16, pending tasks: 0
+naming_8%16, pending tasks: 0
+naming_9%16, pending tasks: 0
+naming_10%16, pending tasks: 0
+naming_11%16, pending tasks: 0
+naming_12%16, pending tasks: 0
+naming_13%16, pending tasks: 0
+naming_14%16, pending tasks: 0
+naming_15%16, pending tasks: 0
+
+
+2026-12-02 20:17:02,472 INFO DISTRO:|0|0|0|
+
+2026-12-02 20:18:02,468 INFO PERFORMANCE:|0|0|0|-1|-1|20|0
+
+2026-12-02 20:18:02,469 INFO Task worker status: 
+naming_0%16, pending tasks: 0
+naming_1%16, pending tasks: 0
+naming_2%16, pending tasks: 0
+naming_3%16, pending tasks: 0
+naming_4%16, pending tasks: 0
+naming_5%16, pending tasks: 0
+naming_6%16, pending tasks: 0
+naming_7%16, pending tasks: 0
+naming_8%16, pending tasks: 0
+naming_9%16, pending tasks: 0
+naming_10%16, pending tasks: 0
+naming_11%16, pending tasks: 0
+naming_12%16, pending tasks: 0
+naming_13%16, pending tasks: 0
+naming_14%16, pending tasks: 0
+naming_15%16, pending tasks: 0
+
+
+2026-12-02 20:18:02,470 INFO DISTRO:|0|0|0|
+
+2026-12-02 20:19:02,466 INFO PERFORMANCE:|serviceCount|ipCount|subscribeCount|maxPushCost|avgPushCost|totalPushCount|failPushCount
+
+2026-12-02 20:19:02,467 INFO DISTRO:|V1SyncDone|V1SyncFail|V2SyncDone|V2SyncFail|V2VerifyFail|
+
+2026-12-02 20:19:02,467 INFO PERFORMANCE:|0|0|0|-1|-1|20|0
+
+2026-12-02 20:19:02,467 INFO Task worker status: 
+naming_0%16, pending tasks: 0
+naming_1%16, pending tasks: 0
+naming_2%16, pending tasks: 0
+naming_3%16, pending tasks: 0
+naming_4%16, pending tasks: 0
+naming_5%16, pending tasks: 0
+naming_6%16, pending tasks: 0
+naming_7%16, pending tasks: 0
+naming_8%16, pending tasks: 0
+naming_9%16, pending tasks: 0
+naming_10%16, pending tasks: 0
+naming_11%16, pending tasks: 0
+naming_12%16, pending tasks: 0
+naming_13%16, pending tasks: 0
+naming_14%16, pending tasks: 0
+naming_15%16, pending tasks: 0
+
+
+2026-12-02 20:19:02,468 INFO DISTRO:|0|0|0|
+
+2026-12-02 20:20:02,464 INFO PERFORMANCE:|0|0|0|-1|-1|20|0
+
+2026-12-02 20:20:02,465 INFO Task worker status: 
+naming_0%16, pending tasks: 0
+naming_1%16, pending tasks: 0
+naming_2%16, pending tasks: 0
+naming_3%16, pending tasks: 0
+naming_4%16, pending tasks: 0
+naming_5%16, pending tasks: 0
+naming_6%16, pending tasks: 0
+naming_7%16, pending tasks: 0
+naming_8%16, pending tasks: 0
+naming_9%16, pending tasks: 0
+naming_10%16, pending tasks: 0
+naming_11%16, pending tasks: 0
+naming_12%16, pending tasks: 0
+naming_13%16, pending tasks: 0
+naming_14%16, pending tasks: 0
+naming_15%16, pending tasks: 0
+
+
+2026-12-02 20:20:02,466 INFO DISTRO:|0|0|0|
 
