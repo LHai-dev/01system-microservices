@@ -25,6 +25,7 @@
         <module>common/common-core</module>
         <module>notification-service</module>
         <module>common/common-rocketmq</module>
+        <module>payment-service/payment-service-messaging</module>
     </modules>
 
     <properties>

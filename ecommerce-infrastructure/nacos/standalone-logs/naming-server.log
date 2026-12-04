@@ -126,3 +126,47 @@
 
 2026-12-02 19:55:01,761 WARN namespace : dev, [DEFAULT_GROUP@@gateway-service] services are automatically cleaned
 
+2026-12-04 17:18:28,351 INFO [SelectorManager] Load SelectorContextBuilder(class com.alibaba.nacos.naming.selector.context.CmdbSelectorContextBuilder) contextType(CMDB) successfully.
+
+2026-12-04 17:18:28,352 INFO [SelectorManager] Load SelectorContextBuilder(class com.alibaba.nacos.naming.selector.context.NoneSelectorContextBuilder) contextType(NONE) successfully.
+
+2026-12-04 17:18:28,353 INFO [SelectorManager] Load Selector(class com.alibaba.nacos.naming.selector.LabelSelector) type(label) contextType(CMDB) successfully.
+
+2026-12-04 17:18:28,353 INFO [SelectorManager] Load Selector(class com.alibaba.nacos.naming.selector.NoneSelector) type(none) contextType(NONE) successfully.
+
+2026-12-04 17:19:12,885 INFO Client connection 1796375952832_172.18.0.1_46154 connect
+
+2026-12-04 17:19:12,909 INFO Client change for service Service{namespace='dev', group='DEFAULT_GROUP', name='gateway-service', ephemeral=true, revision=0}, 1796375952832_172.18.0.1_46154
+
+2026-12-04 17:19:12,916 WARN [fuzzy-watch] service change matched,service key dev@@DEFAULT_GROUP@@gateway-service,changed type ADD_SERVICE 
+
+2026-12-04 17:19:14,157 INFO Client connection 1796375954106_172.18.0.1_46164 connect
+
+2026-12-04 17:19:14,172 INFO Client change for service Service{namespace='dev', group='DEFAULT_GROUP', name='order-service', ephemeral=true, revision=0}, 1796375954106_172.18.0.1_46164
+
+2026-12-04 17:19:14,173 WARN [fuzzy-watch] service change matched,service key dev@@DEFAULT_GROUP@@order-service,changed type ADD_SERVICE 
+
+2026-12-04 17:19:39,347 INFO Client connection 1796375979192_172.18.0.1_51072 connect
+
+2026-12-04 17:19:39,376 INFO Client change for service Service{namespace='dev', group='DEFAULT_GROUP', name='payment-service', ephemeral=true, revision=0}, 1796375979192_172.18.0.1_51072
+
+2026-12-04 17:19:39,376 WARN [fuzzy-watch] service change matched,service key dev@@DEFAULT_GROUP@@payment-service,changed type ADD_SERVICE 
+
+2026-12-04 17:23:31,582 INFO Client remove for service Service{namespace='dev', group='DEFAULT_GROUP', name='payment-service', ephemeral=true, revision=1}, 1796375979192_172.18.0.1_51072
+
+2026-12-04 17:23:31,583 WARN [fuzzy-watch] service change matched,service key dev@@DEFAULT_GROUP@@payment-service,changed type DELETE_SERVICE 
+
+2026-12-04 17:23:31,600 INFO Client connection 1796375979192_172.18.0.1_51072 disconnect, remove instances and subscribers
+
+2026-12-04 17:24:58,054 WARN namespace : dev, [DEFAULT_GROUP@@payment-service] services are automatically cleaned
+
+2026-12-04 17:26:56,232 INFO Client connection 1796376416117_172.18.0.1_52194 connect
+
+2026-12-04 17:26:56,259 INFO Client change for service Service{namespace='public', group='DEFAULT_GROUP', name='notification-service', ephemeral=true, revision=0}, 1796376416117_172.18.0.1_52194
+
+2026-12-04 17:26:56,260 WARN [fuzzy-watch] service change matched,service key public@@DEFAULT_GROUP@@notification-service,changed type ADD_SERVICE 
+
+2026-12-04 17:53:34,123 INFO Client connection 1796378014006_172.18.0.1_49154 connect
+
+2026-12-04 17:53:34,151 INFO Client change for service Service{namespace='dev', group='DEFAULT_GROUP', name='payment-service', ephemeral=true, revision=0}, 1796378014006_172.18.0.1_49154
+

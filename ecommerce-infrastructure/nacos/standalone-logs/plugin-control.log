@@ -162,3 +162,165 @@
 
 2026-12-02 17:47:02,231 WARN Tps point for NAMING_DISTRO_VERIFY_FAIL registered, But tps control manager is no limit implementation.
 
+2026-12-04 17:18:26,881 INFO Not configure type of control plugin, no limit control for current node.
+
+2026-12-04 17:18:26,885 INFO Load connection metrics collector,size=2,[com.alibaba.nacos.config.server.service.LongPollingConnectionMetricsCollector@71ae1cb, com.alibaba.nacos.core.remote.LongConnectionMetricsCollector@29ec5005]
+
+2026-12-04 17:18:26,887 INFO No connection rule content found ,use default empty rule 
+
+2026-12-04 17:18:26,896 INFO No tps control rule of CONFIG_PUSH_COUNT found,content =null  
+
+2026-12-04 17:18:26,897 WARN Tps point for CONFIG_PUSH_COUNT registered, But tps control manager is no limit implementation.
+
+2026-12-04 17:18:26,897 INFO No tps control rule of CONFIG_PUSH_SUCCESS found,content =null  
+
+2026-12-04 17:18:26,898 WARN Tps point for CONFIG_PUSH_SUCCESS registered, But tps control manager is no limit implementation.
+
+2026-12-04 17:18:26,898 INFO No tps control rule of CONFIG_PUSH_FAIL found,content =null  
+
+2026-12-04 17:18:26,899 WARN Tps point for CONFIG_PUSH_FAIL registered, But tps control manager is no limit implementation.
+
+2026-12-04 17:18:30,531 INFO No tps control rule of ConfigListen found,content =null  
+
+2026-12-04 17:18:30,532 WARN Tps point for ConfigListen registered, But tps control manager is no limit implementation.
+
+2026-12-04 17:18:30,532 INFO No tps control rule of ClusterConfigChangeNotify found,content =null  
+
+2026-12-04 17:18:30,533 WARN Tps point for ClusterConfigChangeNotify registered, But tps control manager is no limit implementation.
+
+2026-12-04 17:18:30,542 INFO No tps control rule of ConfigFuzzyWatch found,content =null  
+
+2026-12-04 17:18:30,543 WARN Tps point for ConfigFuzzyWatch registered, But tps control manager is no limit implementation.
+
+2026-12-04 17:18:30,543 INFO No tps control rule of ConfigPublish found,content =null  
+
+2026-12-04 17:18:30,544 WARN Tps point for ConfigPublish registered, But tps control manager is no limit implementation.
+
+2026-12-04 17:18:30,544 INFO No tps control rule of ConfigQuery found,content =null  
+
+2026-12-04 17:18:30,545 WARN Tps point for ConfigQuery registered, But tps control manager is no limit implementation.
+
+2026-12-04 17:18:30,545 INFO No tps control rule of ConfigRemove found,content =null  
+
+2026-12-04 17:18:30,546 WARN Tps point for ConfigRemove registered, But tps control manager is no limit implementation.
+
+2026-12-04 17:18:30,546 INFO No tps control rule of RemoteNamingInstanceBatchRegister found,content =null  
+
+2026-12-04 17:18:30,547 WARN Tps point for RemoteNamingInstanceBatchRegister registered, But tps control manager is no limit implementation.
+
+2026-12-04 17:18:30,547 INFO No tps control rule of RemoteNamingInstanceRegisterDeregister found,content =null  
+
+2026-12-04 17:18:30,548 WARN Tps point for RemoteNamingInstanceRegisterDeregister registered, But tps control manager is no limit implementation.
+
+2026-12-04 17:18:30,548 WARN Tps point for RemoteNamingInstanceRegisterDeregister registered, But tps control manager is no limit implementation.
+
+2026-12-04 17:18:30,549 INFO No tps control rule of RemoteNamingServiceListQuery found,content =null  
+
+2026-12-04 17:18:30,549 WARN Tps point for RemoteNamingServiceListQuery registered, But tps control manager is no limit implementation.
+
+2026-12-04 17:18:30,550 INFO No tps control rule of RemoteNamingServiceQuery found,content =null  
+
+2026-12-04 17:18:30,550 WARN Tps point for RemoteNamingServiceQuery registered, But tps control manager is no limit implementation.
+
+2026-12-04 17:18:30,551 INFO No tps control rule of RemoteNamingServiceSubscribeUnSubscribe found,content =null  
+
+2026-12-04 17:18:30,551 WARN Tps point for RemoteNamingServiceSubscribeUnSubscribe registered, But tps control manager is no limit implementation.
+
+2026-12-04 17:18:30,552 INFO No tps control rule of HealthCheck found,content =null  
+
+2026-12-04 17:18:30,552 WARN Tps point for HealthCheck registered, But tps control manager is no limit implementation.
+
+2026-12-04 17:18:34,130 INFO No tps control rule of NamingInstanceUpdate found,content =null  
+
+2026-12-04 17:18:34,131 WARN Tps point for NamingInstanceUpdate registered, But tps control manager is no limit implementation.
+
+2026-12-04 17:18:34,131 INFO No tps control rule of NamingInstanceDeregister found,content =null  
+
+2026-12-04 17:18:34,132 WARN Tps point for NamingInstanceDeregister registered, But tps control manager is no limit implementation.
+
+2026-12-04 17:18:34,133 WARN Tps point for ConfigQuery registered, But tps control manager is no limit implementation.
+
+2026-12-04 17:18:34,133 WARN Tps point for ConfigPublish registered, But tps control manager is no limit implementation.
+
+2026-12-04 17:18:34,134 INFO No tps control rule of NamingInstanceQuery found,content =null  
+
+2026-12-04 17:18:34,134 WARN Tps point for NamingInstanceQuery registered, But tps control manager is no limit implementation.
+
+2026-12-04 17:18:34,135 INFO No tps control rule of NamingInstanceMetadataUpdate found,content =null  
+
+2026-12-04 17:18:34,135 WARN Tps point for NamingInstanceMetadataUpdate registered, But tps control manager is no limit implementation.
+
+2026-12-04 17:18:34,136 WARN Tps point for NamingInstanceMetadataUpdate registered, But tps control manager is no limit implementation.
+
+2026-12-04 17:18:34,136 WARN Tps point for ConfigQuery registered, But tps control manager is no limit implementation.
+
+2026-12-04 17:18:34,137 INFO No tps control rule of NamingServiceSubscribe found,content =null  
+
+2026-12-04 17:18:34,137 WARN Tps point for NamingServiceSubscribe registered, But tps control manager is no limit implementation.
+
+2026-12-04 17:18:34,137 WARN Tps point for NamingInstanceDeregister registered, But tps control manager is no limit implementation.
+
+2026-12-04 17:18:34,138 INFO No tps control rule of NamingInstanceRegister found,content =null  
+
+2026-12-04 17:18:34,138 WARN Tps point for NamingInstanceRegister registered, But tps control manager is no limit implementation.
+
+2026-12-04 17:18:34,139 WARN Tps point for NamingInstanceRegister registered, But tps control manager is no limit implementation.
+
+2026-12-04 17:18:34,139 INFO No tps control rule of NamingServiceUpdate found,content =null  
+
+2026-12-04 17:18:34,140 WARN Tps point for NamingServiceUpdate registered, But tps control manager is no limit implementation.
+
+2026-12-04 17:18:34,140 INFO No tps control rule of NamingServiceDeregister found,content =null  
+
+2026-12-04 17:18:34,141 WARN Tps point for NamingServiceDeregister registered, But tps control manager is no limit implementation.
+
+2026-12-04 17:18:34,141 WARN Tps point for ConfigPublish registered, But tps control manager is no limit implementation.
+
+2026-12-04 17:18:34,142 INFO No tps control rule of NamingServiceListQuery found,content =null  
+
+2026-12-04 17:18:34,142 WARN Tps point for NamingServiceListQuery registered, But tps control manager is no limit implementation.
+
+2026-12-04 17:18:34,143 INFO No tps control rule of NamingServiceQuery found,content =null  
+
+2026-12-04 17:18:34,143 WARN Tps point for NamingServiceQuery registered, But tps control manager is no limit implementation.
+
+2026-12-04 17:18:34,144 INFO No tps control rule of NamingServiceRegister found,content =null  
+
+2026-12-04 17:18:34,145 WARN Tps point for NamingServiceRegister registered, But tps control manager is no limit implementation.
+
+2026-12-04 17:18:34,145 WARN Tps point for NamingServiceSubscribe registered, But tps control manager is no limit implementation.
+
+2026-12-04 17:19:13,495 INFO No tps control rule of NAMING_RPC_PUSH found,content =null  
+
+2026-12-04 17:19:13,496 WARN Tps point for NAMING_RPC_PUSH registered, But tps control manager is no limit implementation.
+
+2026-12-04 17:19:13,497 INFO No tps control rule of NAMING_RPC_PUSH_SUCCESS found,content =null  
+
+2026-12-04 17:19:13,497 WARN Tps point for NAMING_RPC_PUSH_SUCCESS registered, But tps control manager is no limit implementation.
+
+2026-12-04 17:19:13,498 INFO No tps control rule of NAMING_RPC_PUSH_FAIL found,content =null  
+
+2026-12-04 17:19:13,498 WARN Tps point for NAMING_RPC_PUSH_FAIL registered, But tps control manager is no limit implementation.
+
+2026-12-04 17:19:13,499 INFO No tps control rule of NAMING_DISTRO_SYNC found,content =null  
+
+2026-12-04 17:19:13,499 WARN Tps point for NAMING_DISTRO_SYNC registered, But tps control manager is no limit implementation.
+
+2026-12-04 17:19:13,500 INFO No tps control rule of NAMING_DISTRO_SYNC_SUCCESS found,content =null  
+
+2026-12-04 17:19:13,500 WARN Tps point for NAMING_DISTRO_SYNC_SUCCESS registered, But tps control manager is no limit implementation.
+
+2026-12-04 17:19:13,501 INFO No tps control rule of NAMING_DISTRO_SYNC_FAIL found,content =null  
+
+2026-12-04 17:19:13,501 WARN Tps point for NAMING_DISTRO_SYNC_FAIL registered, But tps control manager is no limit implementation.
+
+2026-12-04 17:19:13,502 INFO No tps control rule of NAMING_DISTRO_VERIFY found,content =null  
+
+2026-12-04 17:19:13,502 WARN Tps point for NAMING_DISTRO_VERIFY registered, But tps control manager is no limit implementation.
+
+2026-12-04 17:19:13,503 INFO No tps control rule of NAMING_DISTRO_VERIFY_SUCCESS found,content =null  
+
+2026-12-04 17:19:13,503 WARN Tps point for NAMING_DISTRO_VERIFY_SUCCESS registered, But tps control manager is no limit implementation.
+
+2026-12-04 17:19:13,504 INFO No tps control rule of NAMING_DISTRO_VERIFY_FAIL found,content =null  
+

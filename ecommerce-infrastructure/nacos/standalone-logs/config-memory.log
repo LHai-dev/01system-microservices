@@ -7800,3 +7800,2067 @@
 
 2026-12-02 20:20:56,597 INFO toClientNotifyTaskSize = 0
 
+2026-12-04 17:18:20,984 INFO [long-pulling] client count 0
+
+2026-12-04 17:18:31,037 INFO [long-pulling] client count 0
+
+2026-12-04 17:18:31,519 INFO groupCount = 2270, subscriberClientCount = 0, subscriberCount = 0
+
+2026-12-04 17:18:31,519 INFO toNotifyTaskSize = 0
+
+2026-12-04 17:18:31,521 INFO toClientNotifyTaskSize = 0
+
+2026-12-04 17:18:41,038 INFO [long-pulling] client count 0
+
+2026-12-04 17:18:41,520 INFO groupCount = 2270, subscriberClientCount = 0, subscriberCount = 0
+
+2026-12-04 17:18:41,522 INFO toNotifyTaskSize = 0
+
+2026-12-04 17:18:41,522 INFO toClientNotifyTaskSize = 0
+
+2026-12-04 17:18:51,039 INFO [long-pulling] client count 0
+
+2026-12-04 17:18:51,521 INFO groupCount = 2270, subscriberClientCount = 0, subscriberCount = 0
+
+2026-12-04 17:18:51,523 INFO toNotifyTaskSize = 0
+
+2026-12-04 17:18:51,523 INFO toClientNotifyTaskSize = 0
+
+2026-12-04 17:19:01,038 INFO [long-pulling] client count 0
+
+2026-12-04 17:19:01,520 INFO groupCount = 2270, subscriberClientCount = 0, subscriberCount = 0
+
+2026-12-04 17:19:01,522 INFO toNotifyTaskSize = 0
+
+2026-12-04 17:19:01,522 INFO toClientNotifyTaskSize = 0
+
+2026-12-04 17:19:11,038 INFO [long-pulling] client count 0
+
+2026-12-04 17:19:11,521 INFO groupCount = 2270, subscriberClientCount = 0, subscriberCount = 0
+
+2026-12-04 17:19:11,523 INFO toNotifyTaskSize = 0
+
+2026-12-04 17:19:11,524 INFO toClientNotifyTaskSize = 0
+
+2026-12-04 17:19:21,039 INFO [long-pulling] client count 0
+
+2026-12-04 17:19:21,521 INFO groupCount = 2270, subscriberClientCount = 0, subscriberCount = 0
+
+2026-12-04 17:19:21,524 INFO toNotifyTaskSize = 0
+
+2026-12-04 17:19:21,525 INFO toClientNotifyTaskSize = 0
+
+2026-12-04 17:19:31,039 INFO [long-pulling] client count 0
+
+2026-12-04 17:19:31,521 INFO groupCount = 2270, subscriberClientCount = 0, subscriberCount = 0
+
+2026-12-04 17:19:31,524 INFO toNotifyTaskSize = 0
+
+2026-12-04 17:19:31,524 INFO toClientNotifyTaskSize = 0
+
+2026-12-04 17:19:41,040 INFO [long-pulling] client count 0
+
+2026-12-04 17:19:41,522 INFO groupCount = 2270, subscriberClientCount = 0, subscriberCount = 0
+
+2026-12-04 17:19:41,525 INFO toNotifyTaskSize = 0
+
+2026-12-04 17:19:41,525 INFO toClientNotifyTaskSize = 0
+
+2026-12-04 17:19:51,041 INFO [long-pulling] client count 0
+
+2026-12-04 17:19:51,522 INFO groupCount = 2270, subscriberClientCount = 0, subscriberCount = 0
+
+2026-12-04 17:19:51,526 INFO toNotifyTaskSize = 0
+
+2026-12-04 17:19:51,527 INFO toClientNotifyTaskSize = 0
+
+2026-12-04 17:20:01,040 INFO [long-pulling] client count 0
+
+2026-12-04 17:20:01,522 INFO groupCount = 2270, subscriberClientCount = 0, subscriberCount = 0
+
+2026-12-04 17:20:01,526 INFO toNotifyTaskSize = 0
+
+2026-12-04 17:20:01,526 INFO toClientNotifyTaskSize = 0
+
+2026-12-04 17:20:11,041 INFO [long-pulling] client count 0
+
+2026-12-04 17:20:11,523 INFO groupCount = 2270, subscriberClientCount = 0, subscriberCount = 0
+
+2026-12-04 17:20:11,527 INFO toNotifyTaskSize = 0
+
+2026-12-04 17:20:11,527 INFO toClientNotifyTaskSize = 0
+
+2026-12-04 17:20:21,042 INFO [long-pulling] client count 0
+
+2026-12-04 17:20:21,523 INFO groupCount = 2270, subscriberClientCount = 0, subscriberCount = 0
+
+2026-12-04 17:20:21,528 INFO toNotifyTaskSize = 0
+
+2026-12-04 17:20:21,530 INFO toClientNotifyTaskSize = 0
+
+2026-12-04 17:20:31,041 INFO [long-pulling] client count 0
+
+2026-12-04 17:20:31,522 INFO groupCount = 2270, subscriberClientCount = 0, subscriberCount = 0
+
+2026-12-04 17:20:31,529 INFO toNotifyTaskSize = 0
+
+2026-12-04 17:20:31,530 INFO toClientNotifyTaskSize = 0
+
+2026-12-04 17:20:41,042 INFO [long-pulling] client count 0
+
+2026-12-04 17:20:41,523 INFO groupCount = 2270, subscriberClientCount = 0, subscriberCount = 0
+
+2026-12-04 17:20:41,530 INFO toNotifyTaskSize = 0
+
+2026-12-04 17:20:41,531 INFO toClientNotifyTaskSize = 0
+
+2026-12-04 17:20:51,043 INFO [long-pulling] client count 0
+
+2026-12-04 17:20:51,524 INFO groupCount = 2270, subscriberClientCount = 0, subscriberCount = 0
+
+2026-12-04 17:20:51,532 INFO toNotifyTaskSize = 0
+
+2026-12-04 17:20:51,532 INFO toClientNotifyTaskSize = 0
+
+2026-12-04 17:21:01,042 INFO [long-pulling] client count 0
+
+2026-12-04 17:21:01,523 INFO groupCount = 2270, subscriberClientCount = 0, subscriberCount = 0
+
+2026-12-04 17:21:01,531 INFO toNotifyTaskSize = 0
+
+2026-12-04 17:21:01,531 INFO toClientNotifyTaskSize = 0
+
+2026-12-04 17:21:11,043 INFO [long-pulling] client count 0
+
+2026-12-04 17:21:11,524 INFO groupCount = 2270, subscriberClientCount = 0, subscriberCount = 0
+
+2026-12-04 17:21:11,532 INFO toNotifyTaskSize = 0
+
+2026-12-04 17:21:11,532 INFO toClientNotifyTaskSize = 0
+
+2026-12-04 17:21:21,044 INFO [long-pulling] client count 0
+
+2026-12-04 17:21:21,524 INFO groupCount = 2270, subscriberClientCount = 0, subscriberCount = 0
+
+2026-12-04 17:21:21,533 INFO toNotifyTaskSize = 0
+
+2026-12-04 17:21:21,533 INFO toClientNotifyTaskSize = 0
+
+2026-12-04 17:21:31,043 INFO [long-pulling] client count 0
+
+2026-12-04 17:21:31,524 INFO groupCount = 2270, subscriberClientCount = 0, subscriberCount = 0
+
+2026-12-04 17:21:31,532 INFO toNotifyTaskSize = 0
+
+2026-12-04 17:21:31,533 INFO toClientNotifyTaskSize = 0
+
+2026-12-04 17:21:41,044 INFO [long-pulling] client count 0
+
+2026-12-04 17:21:41,524 INFO groupCount = 2270, subscriberClientCount = 0, subscriberCount = 0
+
+2026-12-04 17:21:41,534 INFO toNotifyTaskSize = 0
+
+2026-12-04 17:21:41,534 INFO toClientNotifyTaskSize = 0
+
+2026-12-04 17:21:51,044 INFO [long-pulling] client count 0
+
+2026-12-04 17:21:51,525 INFO groupCount = 2270, subscriberClientCount = 0, subscriberCount = 0
+
+2026-12-04 17:21:51,535 INFO toNotifyTaskSize = 0
+
+2026-12-04 17:21:51,535 INFO toClientNotifyTaskSize = 0
+
+2026-12-04 17:22:01,043 INFO [long-pulling] client count 0
+
+2026-12-04 17:22:01,524 INFO groupCount = 2270, subscriberClientCount = 0, subscriberCount = 0
+
+2026-12-04 17:22:01,534 INFO toNotifyTaskSize = 0
+
+2026-12-04 17:22:01,535 INFO toClientNotifyTaskSize = 0
+
+2026-12-04 17:22:11,044 INFO [long-pulling] client count 0
+
+2026-12-04 17:22:11,525 INFO groupCount = 2270, subscriberClientCount = 0, subscriberCount = 0
+
+2026-12-04 17:22:11,535 INFO toNotifyTaskSize = 0
+
+2026-12-04 17:22:11,536 INFO toClientNotifyTaskSize = 0
+
+2026-12-04 17:22:21,045 INFO [long-pulling] client count 0
+
+2026-12-04 17:22:21,526 INFO groupCount = 2270, subscriberClientCount = 0, subscriberCount = 0
+
+2026-12-04 17:22:21,536 INFO toNotifyTaskSize = 0
+
+2026-12-04 17:22:21,537 INFO toClientNotifyTaskSize = 0
+
+2026-12-04 17:22:31,044 INFO [long-pulling] client count 0
+
+2026-12-04 17:22:31,525 INFO groupCount = 2270, subscriberClientCount = 0, subscriberCount = 0
+
+2026-12-04 17:22:31,536 INFO toNotifyTaskSize = 0
+
+2026-12-04 17:22:31,537 INFO toClientNotifyTaskSize = 0
+
+2026-12-04 17:22:41,045 INFO [long-pulling] client count 0
+
+2026-12-04 17:22:41,526 INFO groupCount = 2270, subscriberClientCount = 0, subscriberCount = 0
+
+2026-12-04 17:22:41,537 INFO toNotifyTaskSize = 0
+
+2026-12-04 17:22:41,538 INFO toClientNotifyTaskSize = 0
+
+2026-12-04 17:22:51,046 INFO [long-pulling] client count 0
+
+2026-12-04 17:22:51,526 INFO groupCount = 2270, subscriberClientCount = 0, subscriberCount = 0
+
+2026-12-04 17:22:51,538 INFO toNotifyTaskSize = 0
+
+2026-12-04 17:22:51,539 INFO toClientNotifyTaskSize = 0
+
+2026-12-04 17:23:01,045 INFO [long-pulling] client count 0
+
+2026-12-04 17:23:01,526 INFO groupCount = 2270, subscriberClientCount = 0, subscriberCount = 0
+
+2026-12-04 17:23:01,538 INFO toNotifyTaskSize = 0
+
+2026-12-04 17:23:01,539 INFO toClientNotifyTaskSize = 0
+
+2026-12-04 17:23:11,046 INFO [long-pulling] client count 0
+
+2026-12-04 17:23:11,526 INFO groupCount = 2270, subscriberClientCount = 0, subscriberCount = 0
+
+2026-12-04 17:23:11,540 INFO toNotifyTaskSize = 0
+
+2026-12-04 17:23:11,540 INFO toClientNotifyTaskSize = 0
+
+2026-12-04 17:23:21,046 INFO [long-pulling] client count 0
+
+2026-12-04 17:23:21,527 INFO groupCount = 2270, subscriberClientCount = 0, subscriberCount = 0
+
+2026-12-04 17:23:21,541 INFO toNotifyTaskSize = 0
+
+2026-12-04 17:23:21,542 INFO toClientNotifyTaskSize = 0
+
+2026-12-04 17:23:31,046 INFO [long-pulling] client count 0
+
+2026-12-04 17:23:31,527 INFO groupCount = 2270, subscriberClientCount = 0, subscriberCount = 0
+
+2026-12-04 17:23:31,541 INFO toNotifyTaskSize = 0
+
+2026-12-04 17:23:31,542 INFO toClientNotifyTaskSize = 0
+
+2026-12-04 17:23:41,047 INFO [long-pulling] client count 0
+
+2026-12-04 17:23:41,527 INFO groupCount = 2270, subscriberClientCount = 0, subscriberCount = 0
+
+2026-12-04 17:23:41,543 INFO toNotifyTaskSize = 0
+
+2026-12-04 17:23:41,543 INFO toClientNotifyTaskSize = 0
+
+2026-12-04 17:23:51,048 INFO [long-pulling] client count 0
+
+2026-12-04 17:23:51,528 INFO groupCount = 2270, subscriberClientCount = 0, subscriberCount = 0
+
+2026-12-04 17:23:51,544 INFO toNotifyTaskSize = 0
+
+2026-12-04 17:23:51,544 INFO toClientNotifyTaskSize = 0
+
+2026-12-04 17:24:01,047 INFO [long-pulling] client count 0
+
+2026-12-04 17:24:01,527 INFO groupCount = 2270, subscriberClientCount = 0, subscriberCount = 0
+
+2026-12-04 17:24:01,543 INFO toNotifyTaskSize = 0
+
+2026-12-04 17:24:01,543 INFO toClientNotifyTaskSize = 0
+
+2026-12-04 17:24:11,048 INFO [long-pulling] client count 0
+
+2026-12-04 17:24:11,528 INFO groupCount = 2270, subscriberClientCount = 0, subscriberCount = 0
+
+2026-12-04 17:24:11,544 INFO toNotifyTaskSize = 0
+
+2026-12-04 17:24:11,545 INFO toClientNotifyTaskSize = 0
+
+2026-12-04 17:24:21,049 INFO [long-pulling] client count 0
+
+2026-12-04 17:24:21,529 INFO groupCount = 2270, subscriberClientCount = 0, subscriberCount = 0
+
+2026-12-04 17:24:21,545 INFO toNotifyTaskSize = 0
+
+2026-12-04 17:24:21,546 INFO toClientNotifyTaskSize = 0
+
+2026-12-04 17:24:31,048 INFO [long-pulling] client count 0
+
+2026-12-04 17:24:31,528 INFO groupCount = 2270, subscriberClientCount = 0, subscriberCount = 0
+
+2026-12-04 17:24:31,545 INFO toNotifyTaskSize = 0
+
+2026-12-04 17:24:31,546 INFO toClientNotifyTaskSize = 0
+
+2026-12-04 17:24:41,049 INFO [long-pulling] client count 0
+
+2026-12-04 17:24:41,529 INFO groupCount = 2270, subscriberClientCount = 0, subscriberCount = 0
+
+2026-12-04 17:24:41,546 INFO toNotifyTaskSize = 0
+
+2026-12-04 17:24:41,547 INFO toClientNotifyTaskSize = 0
+
+2026-12-04 17:24:51,050 INFO [long-pulling] client count 0
+
+2026-12-04 17:24:51,529 INFO groupCount = 2270, subscriberClientCount = 0, subscriberCount = 0
+
+2026-12-04 17:24:51,548 INFO toNotifyTaskSize = 0
+
+2026-12-04 17:24:51,548 INFO toClientNotifyTaskSize = 0
+
+2026-12-04 17:25:01,049 INFO [long-pulling] client count 0
+
+2026-12-04 17:25:01,529 INFO groupCount = 2270, subscriberClientCount = 0, subscriberCount = 0
+
+2026-12-04 17:25:01,548 INFO toNotifyTaskSize = 0
+
+2026-12-04 17:25:01,548 INFO toClientNotifyTaskSize = 0
+
+2026-12-04 17:25:11,050 INFO [long-pulling] client count 0
+
+2026-12-04 17:25:11,530 INFO groupCount = 2270, subscriberClientCount = 0, subscriberCount = 0
+
+2026-12-04 17:25:11,549 INFO toNotifyTaskSize = 0
+
+2026-12-04 17:25:11,550 INFO toClientNotifyTaskSize = 0
+
+2026-12-04 17:25:21,051 INFO [long-pulling] client count 0
+
+2026-12-04 17:25:21,531 INFO groupCount = 2270, subscriberClientCount = 0, subscriberCount = 0
+
+2026-12-04 17:25:21,550 INFO toNotifyTaskSize = 0
+
+2026-12-04 17:25:21,551 INFO toClientNotifyTaskSize = 0
+
+2026-12-04 17:25:31,051 INFO [long-pulling] client count 0
+
+2026-12-04 17:25:31,530 INFO groupCount = 2270, subscriberClientCount = 0, subscriberCount = 0
+
+2026-12-04 17:25:31,551 INFO toNotifyTaskSize = 0
+
+2026-12-04 17:25:31,551 INFO toClientNotifyTaskSize = 0
+
+2026-12-04 17:25:41,052 INFO [long-pulling] client count 0
+
+2026-12-04 17:25:41,531 INFO groupCount = 2270, subscriberClientCount = 0, subscriberCount = 0
+
+2026-12-04 17:25:41,552 INFO toNotifyTaskSize = 0
+
+2026-12-04 17:25:41,552 INFO toClientNotifyTaskSize = 0
+
+2026-12-04 17:25:51,053 INFO [long-pulling] client count 0
+
+2026-12-04 17:25:51,532 INFO groupCount = 2270, subscriberClientCount = 0, subscriberCount = 0
+
+2026-12-04 17:25:51,553 INFO toNotifyTaskSize = 0
+
+2026-12-04 17:25:51,553 INFO toClientNotifyTaskSize = 0
+
+2026-12-04 17:26:01,052 INFO [long-pulling] client count 0
+
+2026-12-04 17:26:01,531 INFO groupCount = 2270, subscriberClientCount = 0, subscriberCount = 0
+
+2026-12-04 17:26:01,552 INFO toNotifyTaskSize = 0
+
+2026-12-04 17:26:01,553 INFO toClientNotifyTaskSize = 0
+
+2026-12-04 17:26:11,053 INFO [long-pulling] client count 0
+
+2026-12-04 17:26:11,532 INFO groupCount = 2270, subscriberClientCount = 0, subscriberCount = 0
+
+2026-12-04 17:26:11,553 INFO toNotifyTaskSize = 0
+
+2026-12-04 17:26:11,554 INFO toClientNotifyTaskSize = 0
+
+2026-12-04 17:26:21,053 INFO [long-pulling] client count 0
+
+2026-12-04 17:26:21,532 INFO groupCount = 2270, subscriberClientCount = 0, subscriberCount = 0
+
+2026-12-04 17:26:21,554 INFO toNotifyTaskSize = 0
+
+2026-12-04 17:26:21,555 INFO toClientNotifyTaskSize = 0
+
+2026-12-04 17:26:31,053 INFO [long-pulling] client count 0
+
+2026-12-04 17:26:31,532 INFO groupCount = 2270, subscriberClientCount = 0, subscriberCount = 0
+
+2026-12-04 17:26:31,554 INFO toNotifyTaskSize = 0
+
+2026-12-04 17:26:31,555 INFO toClientNotifyTaskSize = 0
+
+2026-12-04 17:26:41,053 INFO [long-pulling] client count 0
+
+2026-12-04 17:26:41,533 INFO groupCount = 2270, subscriberClientCount = 0, subscriberCount = 0
+
+2026-12-04 17:26:41,556 INFO toNotifyTaskSize = 0
+
+2026-12-04 17:26:41,556 INFO toClientNotifyTaskSize = 0
+
+2026-12-04 17:26:51,054 INFO [long-pulling] client count 0
+
+2026-12-04 17:26:51,533 INFO groupCount = 2270, subscriberClientCount = 0, subscriberCount = 0
+
+2026-12-04 17:26:51,557 INFO toNotifyTaskSize = 0
+
+2026-12-04 17:26:51,558 INFO toClientNotifyTaskSize = 0
+
+2026-12-04 17:27:01,054 INFO [long-pulling] client count 0
+
+2026-12-04 17:27:01,533 INFO groupCount = 2270, subscriberClientCount = 0, subscriberCount = 0
+
+2026-12-04 17:27:01,557 INFO toNotifyTaskSize = 0
+
+2026-12-04 17:27:01,557 INFO toClientNotifyTaskSize = 0
+
+2026-12-04 17:27:11,055 INFO [long-pulling] client count 0
+
+2026-12-04 17:27:11,533 INFO groupCount = 2270, subscriberClientCount = 0, subscriberCount = 0
+
+2026-12-04 17:27:11,558 INFO toNotifyTaskSize = 0
+
+2026-12-04 17:27:11,559 INFO toClientNotifyTaskSize = 0
+
+2026-12-04 17:27:21,056 INFO [long-pulling] client count 0
+
+2026-12-04 17:27:21,535 INFO groupCount = 2270, subscriberClientCount = 0, subscriberCount = 0
+
+2026-12-04 17:27:21,559 INFO toNotifyTaskSize = 0
+
+2026-12-04 17:27:21,560 INFO toClientNotifyTaskSize = 0
+
+2026-12-04 17:27:31,055 INFO [long-pulling] client count 0
+
+2026-12-04 17:27:31,533 INFO groupCount = 2270, subscriberClientCount = 0, subscriberCount = 0
+
+2026-12-04 17:27:31,559 INFO toNotifyTaskSize = 0
+
+2026-12-04 17:27:31,560 INFO toClientNotifyTaskSize = 0
+
+2026-12-04 17:27:41,055 INFO [long-pulling] client count 0
+
+2026-12-04 17:27:41,534 INFO groupCount = 2270, subscriberClientCount = 0, subscriberCount = 0
+
+2026-12-04 17:27:41,560 INFO toNotifyTaskSize = 0
+
+2026-12-04 17:27:41,561 INFO toClientNotifyTaskSize = 0
+
+2026-12-04 17:27:51,056 INFO [long-pulling] client count 0
+
+2026-12-04 17:27:51,535 INFO groupCount = 2270, subscriberClientCount = 0, subscriberCount = 0
+
+2026-12-04 17:27:51,562 INFO toNotifyTaskSize = 0
+
+2026-12-04 17:27:51,562 INFO toClientNotifyTaskSize = 0
+
+2026-12-04 17:28:01,056 INFO [long-pulling] client count 0
+
+2026-12-04 17:28:01,535 INFO groupCount = 2270, subscriberClientCount = 0, subscriberCount = 0
+
+2026-12-04 17:28:01,562 INFO toNotifyTaskSize = 0
+
+2026-12-04 17:28:01,563 INFO toClientNotifyTaskSize = 0
+
+2026-12-04 17:28:11,057 INFO [long-pulling] client count 0
+
+2026-12-04 17:28:11,536 INFO groupCount = 2270, subscriberClientCount = 0, subscriberCount = 0
+
+2026-12-04 17:28:11,563 INFO toNotifyTaskSize = 0
+
+2026-12-04 17:28:11,564 INFO toClientNotifyTaskSize = 0
+
+2026-12-04 17:28:21,057 INFO [long-pulling] client count 0
+
+2026-12-04 17:28:21,537 INFO groupCount = 2270, subscriberClientCount = 0, subscriberCount = 0
+
+2026-12-04 17:28:21,564 INFO toNotifyTaskSize = 0
+
+2026-12-04 17:28:21,565 INFO toClientNotifyTaskSize = 0
+
+2026-12-04 17:28:31,056 INFO [long-pulling] client count 0
+
+2026-12-04 17:28:31,536 INFO groupCount = 2270, subscriberClientCount = 0, subscriberCount = 0
+
+2026-12-04 17:28:31,564 INFO toNotifyTaskSize = 0
+
+2026-12-04 17:28:31,564 INFO toClientNotifyTaskSize = 0
+
+2026-12-04 17:28:41,057 INFO [long-pulling] client count 0
+
+2026-12-04 17:28:41,536 INFO groupCount = 2270, subscriberClientCount = 0, subscriberCount = 0
+
+2026-12-04 17:28:41,565 INFO toNotifyTaskSize = 0
+
+2026-12-04 17:28:41,565 INFO toClientNotifyTaskSize = 0
+
+2026-12-04 17:28:51,058 INFO [long-pulling] client count 0
+
+2026-12-04 17:28:51,537 INFO groupCount = 2270, subscriberClientCount = 0, subscriberCount = 0
+
+2026-12-04 17:28:51,566 INFO toNotifyTaskSize = 0
+
+2026-12-04 17:28:51,566 INFO toClientNotifyTaskSize = 0
+
+2026-12-04 17:29:01,057 INFO [long-pulling] client count 0
+
+2026-12-04 17:29:01,537 INFO groupCount = 2270, subscriberClientCount = 0, subscriberCount = 0
+
+2026-12-04 17:29:01,565 INFO toNotifyTaskSize = 0
+
+2026-12-04 17:29:01,569 INFO toClientNotifyTaskSize = 0
+
+2026-12-04 17:29:11,058 INFO [long-pulling] client count 0
+
+2026-12-04 17:29:11,538 INFO groupCount = 2270, subscriberClientCount = 0, subscriberCount = 0
+
+2026-12-04 17:29:11,570 INFO toNotifyTaskSize = 0
+
+2026-12-04 17:29:11,572 INFO toClientNotifyTaskSize = 0
+
+2026-12-04 17:29:21,066 INFO [long-pulling] client count 0
+
+2026-12-04 17:29:21,539 INFO groupCount = 2270, subscriberClientCount = 0, subscriberCount = 0
+
+2026-12-04 17:29:21,573 INFO toNotifyTaskSize = 0
+
+2026-12-04 17:29:21,573 INFO toClientNotifyTaskSize = 0
+
+2026-12-04 17:29:31,065 INFO [long-pulling] client count 0
+
+2026-12-04 17:29:31,538 INFO groupCount = 2270, subscriberClientCount = 0, subscriberCount = 0
+
+2026-12-04 17:29:31,572 INFO toNotifyTaskSize = 0
+
+2026-12-04 17:29:31,573 INFO toClientNotifyTaskSize = 0
+
+2026-12-04 17:29:41,066 INFO [long-pulling] client count 0
+
+2026-12-04 17:29:41,539 INFO groupCount = 2270, subscriberClientCount = 0, subscriberCount = 0
+
+2026-12-04 17:29:41,573 INFO toNotifyTaskSize = 0
+
+2026-12-04 17:29:41,574 INFO toClientNotifyTaskSize = 0
+
+2026-12-04 17:29:51,067 INFO [long-pulling] client count 0
+
+2026-12-04 17:29:51,539 INFO groupCount = 2270, subscriberClientCount = 0, subscriberCount = 0
+
+2026-12-04 17:29:51,575 INFO toNotifyTaskSize = 0
+
+2026-12-04 17:29:51,575 INFO toClientNotifyTaskSize = 0
+
+2026-12-04 17:30:01,066 INFO [long-pulling] client count 0
+
+2026-12-04 17:30:01,538 INFO groupCount = 2270, subscriberClientCount = 0, subscriberCount = 0
+
+2026-12-04 17:30:01,574 INFO toNotifyTaskSize = 0
+
+2026-12-04 17:30:01,575 INFO toClientNotifyTaskSize = 0
+
+2026-12-04 17:30:11,066 INFO [long-pulling] client count 0
+
+2026-12-04 17:30:11,539 INFO groupCount = 2270, subscriberClientCount = 0, subscriberCount = 0
+
+2026-12-04 17:30:11,575 INFO toNotifyTaskSize = 0
+
+2026-12-04 17:30:11,576 INFO toClientNotifyTaskSize = 0
+
+2026-12-04 17:30:21,067 INFO [long-pulling] client count 0
+
+2026-12-04 17:30:21,540 INFO groupCount = 2270, subscriberClientCount = 0, subscriberCount = 0
+
+2026-12-04 17:30:21,576 INFO toNotifyTaskSize = 0
+
+2026-12-04 17:30:21,577 INFO toClientNotifyTaskSize = 0
+
+2026-12-04 17:30:31,066 INFO [long-pulling] client count 0
+
+2026-12-04 17:30:31,539 INFO groupCount = 2270, subscriberClientCount = 0, subscriberCount = 0
+
+2026-12-04 17:30:31,576 INFO toNotifyTaskSize = 0
+
+2026-12-04 17:30:31,577 INFO toClientNotifyTaskSize = 0
+
+2026-12-04 17:30:41,067 INFO [long-pulling] client count 0
+
+2026-12-04 17:30:41,540 INFO groupCount = 2270, subscriberClientCount = 0, subscriberCount = 0
+
+2026-12-04 17:30:41,577 INFO toNotifyTaskSize = 0
+
+2026-12-04 17:30:41,578 INFO toClientNotifyTaskSize = 0
+
+2026-12-04 17:30:51,068 INFO [long-pulling] client count 0
+
+2026-12-04 17:30:51,541 INFO groupCount = 2270, subscriberClientCount = 0, subscriberCount = 0
+
+2026-12-04 17:30:51,578 INFO toNotifyTaskSize = 0
+
+2026-12-04 17:30:51,579 INFO toClientNotifyTaskSize = 0
+
+2026-12-04 17:31:01,068 INFO [long-pulling] client count 0
+
+2026-12-04 17:31:01,540 INFO groupCount = 2270, subscriberClientCount = 0, subscriberCount = 0
+
+2026-12-04 17:31:01,578 INFO toNotifyTaskSize = 0
+
+2026-12-04 17:31:01,579 INFO toClientNotifyTaskSize = 0
+
+2026-12-04 17:31:11,068 INFO [long-pulling] client count 0
+
+2026-12-04 17:31:11,540 INFO groupCount = 2270, subscriberClientCount = 0, subscriberCount = 0
+
+2026-12-04 17:31:11,579 INFO toNotifyTaskSize = 0
+
+2026-12-04 17:31:11,580 INFO toClientNotifyTaskSize = 0
+
+2026-12-04 17:31:21,069 INFO [long-pulling] client count 0
+
+2026-12-04 17:31:21,541 INFO groupCount = 2270, subscriberClientCount = 0, subscriberCount = 0
+
+2026-12-04 17:31:21,580 INFO toNotifyTaskSize = 0
+
+2026-12-04 17:31:21,581 INFO toClientNotifyTaskSize = 0
+
+2026-12-04 17:31:31,068 INFO [long-pulling] client count 0
+
+2026-12-04 17:31:31,540 INFO groupCount = 2270, subscriberClientCount = 0, subscriberCount = 0
+
+2026-12-04 17:31:31,580 INFO toNotifyTaskSize = 0
+
+2026-12-04 17:31:31,581 INFO toClientNotifyTaskSize = 0
+
+2026-12-04 17:31:41,069 INFO [long-pulling] client count 0
+
+2026-12-04 17:31:41,541 INFO groupCount = 2270, subscriberClientCount = 0, subscriberCount = 0
+
+2026-12-04 17:31:41,582 INFO toNotifyTaskSize = 0
+
+2026-12-04 17:31:41,582 INFO toClientNotifyTaskSize = 0
+
+2026-12-04 17:31:51,070 INFO [long-pulling] client count 0
+
+2026-12-04 17:31:51,542 INFO groupCount = 2270, subscriberClientCount = 0, subscriberCount = 0
+
+2026-12-04 17:31:51,583 INFO toNotifyTaskSize = 0
+
+2026-12-04 17:31:51,584 INFO toClientNotifyTaskSize = 0
+
+2026-12-04 17:32:01,069 INFO [long-pulling] client count 0
+
+2026-12-04 17:32:01,541 INFO groupCount = 2270, subscriberClientCount = 0, subscriberCount = 0
+
+2026-12-04 17:32:01,583 INFO toNotifyTaskSize = 0
+
+2026-12-04 17:32:01,583 INFO toClientNotifyTaskSize = 0
+
+2026-12-04 17:32:11,070 INFO [long-pulling] client count 0
+
+2026-12-04 17:32:11,541 INFO groupCount = 2270, subscriberClientCount = 0, subscriberCount = 0
+
+2026-12-04 17:32:11,584 INFO toNotifyTaskSize = 0
+
+2026-12-04 17:32:11,584 INFO toClientNotifyTaskSize = 0
+
+2026-12-04 17:32:21,070 INFO [long-pulling] client count 0
+
+2026-12-04 17:32:21,542 INFO groupCount = 2270, subscriberClientCount = 0, subscriberCount = 0
+
+2026-12-04 17:32:21,585 INFO toNotifyTaskSize = 0
+
+2026-12-04 17:32:21,586 INFO toClientNotifyTaskSize = 0
+
+2026-12-04 17:32:31,070 INFO [long-pulling] client count 0
+
+2026-12-04 17:32:31,541 INFO groupCount = 2270, subscriberClientCount = 0, subscriberCount = 0
+
+2026-12-04 17:32:31,585 INFO toNotifyTaskSize = 0
+
+2026-12-04 17:32:31,586 INFO toClientNotifyTaskSize = 0
+
+2026-12-04 17:32:41,071 INFO [long-pulling] client count 0
+
+2026-12-04 17:32:41,542 INFO groupCount = 2270, subscriberClientCount = 0, subscriberCount = 0
+
+2026-12-04 17:32:41,586 INFO toNotifyTaskSize = 0
+
+2026-12-04 17:32:41,587 INFO toClientNotifyTaskSize = 0
+
+2026-12-04 17:32:51,071 INFO [long-pulling] client count 0
+
+2026-12-04 17:32:51,543 INFO groupCount = 2270, subscriberClientCount = 0, subscriberCount = 0
+
+2026-12-04 17:32:51,587 INFO toNotifyTaskSize = 0
+
+2026-12-04 17:32:51,588 INFO toClientNotifyTaskSize = 0
+
+2026-12-04 17:33:01,070 INFO [long-pulling] client count 0
+
+2026-12-04 17:33:01,542 INFO groupCount = 2270, subscriberClientCount = 0, subscriberCount = 0
+
+2026-12-04 17:33:01,587 INFO toNotifyTaskSize = 0
+
+2026-12-04 17:33:01,587 INFO toClientNotifyTaskSize = 0
+
+2026-12-04 17:33:11,071 INFO [long-pulling] client count 0
+
+2026-12-04 17:33:11,543 INFO groupCount = 2270, subscriberClientCount = 0, subscriberCount = 0
+
+2026-12-04 17:33:11,588 INFO toNotifyTaskSize = 0
+
+2026-12-04 17:33:11,588 INFO toClientNotifyTaskSize = 0
+
+2026-12-04 17:33:21,072 INFO [long-pulling] client count 0
+
+2026-12-04 17:33:21,544 INFO groupCount = 2270, subscriberClientCount = 0, subscriberCount = 0
+
+2026-12-04 17:33:21,589 INFO toNotifyTaskSize = 0
+
+2026-12-04 17:33:21,590 INFO toClientNotifyTaskSize = 0
+
+2026-12-04 17:33:31,071 INFO [long-pulling] client count 0
+
+2026-12-04 17:33:31,544 INFO groupCount = 2270, subscriberClientCount = 0, subscriberCount = 0
+
+2026-12-04 17:33:31,589 INFO toNotifyTaskSize = 0
+
+2026-12-04 17:33:31,590 INFO toClientNotifyTaskSize = 0
+
+2026-12-04 17:33:41,072 INFO [long-pulling] client count 0
+
+2026-12-04 17:33:41,544 INFO groupCount = 2270, subscriberClientCount = 0, subscriberCount = 0
+
+2026-12-04 17:33:41,591 INFO toNotifyTaskSize = 0
+
+2026-12-04 17:33:41,591 INFO toClientNotifyTaskSize = 0
+
+2026-12-04 17:33:51,073 INFO [long-pulling] client count 0
+
+2026-12-04 17:33:51,545 INFO groupCount = 2270, subscriberClientCount = 0, subscriberCount = 0
+
+2026-12-04 17:33:51,592 INFO toNotifyTaskSize = 0
+
+2026-12-04 17:33:51,592 INFO toClientNotifyTaskSize = 0
+
+2026-12-04 17:34:01,072 INFO [long-pulling] client count 0
+
+2026-12-04 17:34:01,544 INFO groupCount = 2270, subscriberClientCount = 0, subscriberCount = 0
+
+2026-12-04 17:34:01,591 INFO toNotifyTaskSize = 0
+
+2026-12-04 17:34:01,592 INFO toClientNotifyTaskSize = 0
+
+2026-12-04 17:34:11,073 INFO [long-pulling] client count 0
+
+2026-12-04 17:34:11,544 INFO groupCount = 2270, subscriberClientCount = 0, subscriberCount = 0
+
+2026-12-04 17:34:11,592 INFO toNotifyTaskSize = 0
+
+2026-12-04 17:34:11,593 INFO toClientNotifyTaskSize = 0
+
+2026-12-04 17:34:21,074 INFO [long-pulling] client count 0
+
+2026-12-04 17:34:21,545 INFO groupCount = 2270, subscriberClientCount = 0, subscriberCount = 0
+
+2026-12-04 17:34:21,593 INFO toNotifyTaskSize = 0
+
+2026-12-04 17:34:21,594 INFO toClientNotifyTaskSize = 0
+
+2026-12-04 17:34:31,073 INFO [long-pulling] client count 0
+
+2026-12-04 17:34:31,545 INFO groupCount = 2270, subscriberClientCount = 0, subscriberCount = 0
+
+2026-12-04 17:34:31,593 INFO toNotifyTaskSize = 0
+
+2026-12-04 17:34:31,594 INFO toClientNotifyTaskSize = 0
+
+2026-12-04 17:34:41,074 INFO [long-pulling] client count 0
+
+2026-12-04 17:34:41,545 INFO groupCount = 2270, subscriberClientCount = 0, subscriberCount = 0
+
+2026-12-04 17:34:41,595 INFO toNotifyTaskSize = 0
+
+2026-12-04 17:34:41,596 INFO toClientNotifyTaskSize = 0
+
+2026-12-04 17:34:51,075 INFO [long-pulling] client count 0
+
+2026-12-04 17:34:51,546 INFO groupCount = 2270, subscriberClientCount = 0, subscriberCount = 0
+
+2026-12-04 17:34:51,596 INFO toNotifyTaskSize = 0
+
+2026-12-04 17:34:51,597 INFO toClientNotifyTaskSize = 0
+
+2026-12-04 17:35:01,074 INFO [long-pulling] client count 0
+
+2026-12-04 17:35:01,545 INFO groupCount = 2270, subscriberClientCount = 0, subscriberCount = 0
+
+2026-12-04 17:35:01,596 INFO toNotifyTaskSize = 0
+
+2026-12-04 17:35:01,597 INFO toClientNotifyTaskSize = 0
+
+2026-12-04 17:35:11,075 INFO [long-pulling] client count 0
+
+2026-12-04 17:35:11,546 INFO groupCount = 2270, subscriberClientCount = 0, subscriberCount = 0
+
+2026-12-04 17:35:11,597 INFO toNotifyTaskSize = 0
+
+2026-12-04 17:35:11,598 INFO toClientNotifyTaskSize = 0
+
+2026-12-04 17:35:21,076 INFO [long-pulling] client count 0
+
+2026-12-04 17:35:21,547 INFO groupCount = 2270, subscriberClientCount = 0, subscriberCount = 0
+
+2026-12-04 17:35:21,598 INFO toNotifyTaskSize = 0
+
+2026-12-04 17:35:21,599 INFO toClientNotifyTaskSize = 0
+
+2026-12-04 17:35:31,075 INFO [long-pulling] client count 0
+
+2026-12-04 17:35:31,546 INFO groupCount = 2270, subscriberClientCount = 0, subscriberCount = 0
+
+2026-12-04 17:35:31,598 INFO toNotifyTaskSize = 0
+
+2026-12-04 17:35:31,599 INFO toClientNotifyTaskSize = 0
+
+2026-12-04 17:35:41,076 INFO [long-pulling] client count 0
+
+2026-12-04 17:35:41,547 INFO groupCount = 2270, subscriberClientCount = 0, subscriberCount = 0
+
+2026-12-04 17:35:41,600 INFO toNotifyTaskSize = 0
+
+2026-12-04 17:35:41,600 INFO toClientNotifyTaskSize = 0
+
+2026-12-04 17:35:51,077 INFO [long-pulling] client count 0
+
+2026-12-04 17:35:51,548 INFO groupCount = 2270, subscriberClientCount = 0, subscriberCount = 0
+
+2026-12-04 17:35:51,601 INFO toNotifyTaskSize = 0
+
+2026-12-04 17:35:51,602 INFO toClientNotifyTaskSize = 0
+
+2026-12-04 17:36:01,075 INFO [long-pulling] client count 0
+
+2026-12-04 17:36:01,546 INFO groupCount = 2270, subscriberClientCount = 0, subscriberCount = 0
+
+2026-12-04 17:36:01,600 INFO toNotifyTaskSize = 0
+
+2026-12-04 17:36:01,601 INFO toClientNotifyTaskSize = 0
+
+2026-12-04 17:36:11,076 INFO [long-pulling] client count 0
+
+2026-12-04 17:36:11,547 INFO groupCount = 2270, subscriberClientCount = 0, subscriberCount = 0
+
+2026-12-04 17:36:11,602 INFO toNotifyTaskSize = 0
+
+2026-12-04 17:36:11,602 INFO toClientNotifyTaskSize = 0
+
+2026-12-04 17:36:21,077 INFO [long-pulling] client count 0
+
+2026-12-04 17:36:21,548 INFO groupCount = 2270, subscriberClientCount = 0, subscriberCount = 0
+
+2026-12-04 17:36:21,603 INFO toNotifyTaskSize = 0
+
+2026-12-04 17:36:21,604 INFO toClientNotifyTaskSize = 0
+
+2026-12-04 17:36:31,077 INFO [long-pulling] client count 0
+
+2026-12-04 17:36:31,548 INFO groupCount = 2270, subscriberClientCount = 0, subscriberCount = 0
+
+2026-12-04 17:36:31,603 INFO toNotifyTaskSize = 0
+
+2026-12-04 17:36:31,604 INFO toClientNotifyTaskSize = 0
+
+2026-12-04 17:36:41,077 INFO [long-pulling] client count 0
+
+2026-12-04 17:36:41,548 INFO groupCount = 2270, subscriberClientCount = 0, subscriberCount = 0
+
+2026-12-04 17:36:41,604 INFO toNotifyTaskSize = 0
+
+2026-12-04 17:36:41,605 INFO toClientNotifyTaskSize = 0
+
+2026-12-04 17:36:51,078 INFO [long-pulling] client count 0
+
+2026-12-04 17:36:51,549 INFO groupCount = 2270, subscriberClientCount = 0, subscriberCount = 0
+
+2026-12-04 17:36:51,606 INFO toNotifyTaskSize = 0
+
+2026-12-04 17:36:51,607 INFO toClientNotifyTaskSize = 0
+
+2026-12-04 17:37:01,078 INFO [long-pulling] client count 0
+
+2026-12-04 17:37:01,549 INFO groupCount = 2270, subscriberClientCount = 0, subscriberCount = 0
+
+2026-12-04 17:37:01,606 INFO toNotifyTaskSize = 0
+
+2026-12-04 17:37:01,606 INFO toClientNotifyTaskSize = 0
+
+2026-12-04 17:37:11,078 INFO [long-pulling] client count 0
+
+2026-12-04 17:37:11,550 INFO groupCount = 2270, subscriberClientCount = 0, subscriberCount = 0
+
+2026-12-04 17:37:11,607 INFO toNotifyTaskSize = 0
+
+2026-12-04 17:37:11,608 INFO toClientNotifyTaskSize = 0
+
+2026-12-04 17:37:21,079 INFO [long-pulling] client count 0
+
+2026-12-04 17:37:21,550 INFO groupCount = 2270, subscriberClientCount = 0, subscriberCount = 0
+
+2026-12-04 17:37:21,608 INFO toNotifyTaskSize = 0
+
+2026-12-04 17:37:21,609 INFO toClientNotifyTaskSize = 0
+
+2026-12-04 17:37:31,079 INFO [long-pulling] client count 0
+
+2026-12-04 17:37:31,550 INFO groupCount = 2270, subscriberClientCount = 0, subscriberCount = 0
+
+2026-12-04 17:37:31,609 INFO toNotifyTaskSize = 0
+
+2026-12-04 17:37:31,609 INFO toClientNotifyTaskSize = 0
+
+2026-12-04 17:37:41,079 INFO [long-pulling] client count 0
+
+2026-12-04 17:37:41,550 INFO groupCount = 2270, subscriberClientCount = 0, subscriberCount = 0
+
+2026-12-04 17:37:41,610 INFO toNotifyTaskSize = 0
+
+2026-12-04 17:37:41,611 INFO toClientNotifyTaskSize = 0
+
+2026-12-04 17:37:51,080 INFO [long-pulling] client count 0
+
+2026-12-04 17:37:51,551 INFO groupCount = 2270, subscriberClientCount = 0, subscriberCount = 0
+
+2026-12-04 17:37:51,611 INFO toNotifyTaskSize = 0
+
+2026-12-04 17:37:51,612 INFO toClientNotifyTaskSize = 0
+
+2026-12-04 17:38:01,079 INFO [long-pulling] client count 0
+
+2026-12-04 17:38:01,551 INFO groupCount = 2270, subscriberClientCount = 0, subscriberCount = 0
+
+2026-12-04 17:38:01,611 INFO toNotifyTaskSize = 0
+
+2026-12-04 17:38:01,611 INFO toClientNotifyTaskSize = 0
+
+2026-12-04 17:38:11,080 INFO [long-pulling] client count 0
+
+2026-12-04 17:38:11,551 INFO groupCount = 2270, subscriberClientCount = 0, subscriberCount = 0
+
+2026-12-04 17:38:11,612 INFO toNotifyTaskSize = 0
+
+2026-12-04 17:38:11,613 INFO toClientNotifyTaskSize = 0
+
+2026-12-04 17:38:21,081 INFO [long-pulling] client count 0
+
+2026-12-04 17:38:21,552 INFO groupCount = 2270, subscriberClientCount = 0, subscriberCount = 0
+
+2026-12-04 17:38:21,613 INFO toNotifyTaskSize = 0
+
+2026-12-04 17:38:21,614 INFO toClientNotifyTaskSize = 0
+
+2026-12-04 17:38:31,081 INFO [long-pulling] client count 0
+
+2026-12-04 17:38:31,552 INFO groupCount = 2270, subscriberClientCount = 0, subscriberCount = 0
+
+2026-12-04 17:38:31,614 INFO toNotifyTaskSize = 0
+
+2026-12-04 17:38:31,614 INFO toClientNotifyTaskSize = 0
+
+2026-12-04 17:38:41,082 INFO [long-pulling] client count 0
+
+2026-12-04 17:38:41,553 INFO groupCount = 2270, subscriberClientCount = 0, subscriberCount = 0
+
+2026-12-04 17:38:41,615 INFO toNotifyTaskSize = 0
+
+2026-12-04 17:38:41,615 INFO toClientNotifyTaskSize = 0
+
+2026-12-04 17:38:51,083 INFO [long-pulling] client count 0
+
+2026-12-04 17:38:51,553 INFO groupCount = 2270, subscriberClientCount = 0, subscriberCount = 0
+
+2026-12-04 17:38:51,616 INFO toNotifyTaskSize = 0
+
+2026-12-04 17:38:51,624 INFO toClientNotifyTaskSize = 0
+
+2026-12-04 17:39:01,081 INFO [long-pulling] client count 0
+
+2026-12-04 17:39:01,553 INFO groupCount = 2270, subscriberClientCount = 0, subscriberCount = 0
+
+2026-12-04 17:39:01,623 INFO toNotifyTaskSize = 0
+
+2026-12-04 17:39:01,623 INFO toClientNotifyTaskSize = 0
+
+2026-12-04 17:39:11,082 INFO [long-pulling] client count 0
+
+2026-12-04 17:39:11,554 INFO groupCount = 2270, subscriberClientCount = 0, subscriberCount = 0
+
+2026-12-04 17:39:11,624 INFO toNotifyTaskSize = 0
+
+2026-12-04 17:39:11,625 INFO toClientNotifyTaskSize = 0
+
+2026-12-04 17:39:21,083 INFO [long-pulling] client count 0
+
+2026-12-04 17:39:21,555 INFO groupCount = 2270, subscriberClientCount = 0, subscriberCount = 0
+
+2026-12-04 17:39:21,625 INFO toNotifyTaskSize = 0
+
+2026-12-04 17:39:21,626 INFO toClientNotifyTaskSize = 0
+
+2026-12-04 17:39:31,083 INFO [long-pulling] client count 0
+
+2026-12-04 17:39:31,554 INFO groupCount = 2270, subscriberClientCount = 0, subscriberCount = 0
+
+2026-12-04 17:39:31,625 INFO toNotifyTaskSize = 0
+
+2026-12-04 17:39:31,626 INFO toClientNotifyTaskSize = 0
+
+2026-12-04 17:39:41,083 INFO [long-pulling] client count 0
+
+2026-12-04 17:39:41,555 INFO groupCount = 2270, subscriberClientCount = 0, subscriberCount = 0
+
+2026-12-04 17:39:41,627 INFO toNotifyTaskSize = 0
+
+2026-12-04 17:39:41,628 INFO toClientNotifyTaskSize = 0
+
+2026-12-04 17:39:51,084 INFO [long-pulling] client count 0
+
+2026-12-04 17:39:51,556 INFO groupCount = 2270, subscriberClientCount = 0, subscriberCount = 0
+
+2026-12-04 17:39:51,628 INFO toNotifyTaskSize = 0
+
+2026-12-04 17:39:51,629 INFO toClientNotifyTaskSize = 0
+
+2026-12-04 17:40:01,083 INFO [long-pulling] client count 0
+
+2026-12-04 17:40:01,555 INFO groupCount = 2270, subscriberClientCount = 0, subscriberCount = 0
+
+2026-12-04 17:40:01,628 INFO toNotifyTaskSize = 0
+
+2026-12-04 17:40:01,629 INFO toClientNotifyTaskSize = 0
+
+2026-12-04 17:40:11,084 INFO [long-pulling] client count 0
+
+2026-12-04 17:40:11,556 INFO groupCount = 2270, subscriberClientCount = 0, subscriberCount = 0
+
+2026-12-04 17:40:11,630 INFO toNotifyTaskSize = 0
+
+2026-12-04 17:40:11,631 INFO toClientNotifyTaskSize = 0
+
+2026-12-04 17:40:21,085 INFO [long-pulling] client count 0
+
+2026-12-04 17:40:21,557 INFO groupCount = 2270, subscriberClientCount = 0, subscriberCount = 0
+
+2026-12-04 17:40:21,632 INFO toNotifyTaskSize = 0
+
+2026-12-04 17:40:21,632 INFO toClientNotifyTaskSize = 0
+
+2026-12-04 17:40:31,084 INFO [long-pulling] client count 0
+
+2026-12-04 17:40:31,556 INFO groupCount = 2270, subscriberClientCount = 0, subscriberCount = 0
+
+2026-12-04 17:40:31,631 INFO toNotifyTaskSize = 0
+
+2026-12-04 17:40:31,632 INFO toClientNotifyTaskSize = 0
+
+2026-12-04 17:40:41,085 INFO [long-pulling] client count 0
+
+2026-12-04 17:40:41,557 INFO groupCount = 2270, subscriberClientCount = 0, subscriberCount = 0
+
+2026-12-04 17:40:41,633 INFO toNotifyTaskSize = 0
+
+2026-12-04 17:40:41,634 INFO toClientNotifyTaskSize = 0
+
+2026-12-04 17:40:51,086 INFO [long-pulling] client count 0
+
+2026-12-04 17:40:51,558 INFO groupCount = 2270, subscriberClientCount = 0, subscriberCount = 0
+
+2026-12-04 17:40:51,635 INFO toNotifyTaskSize = 0
+
+2026-12-04 17:40:51,635 INFO toClientNotifyTaskSize = 0
+
+2026-12-04 17:41:01,086 INFO [long-pulling] client count 0
+
+2026-12-04 17:41:01,557 INFO groupCount = 2270, subscriberClientCount = 0, subscriberCount = 0
+
+2026-12-04 17:41:01,635 INFO toNotifyTaskSize = 0
+
+2026-12-04 17:41:01,635 INFO toClientNotifyTaskSize = 0
+
+2026-12-04 17:41:11,086 INFO [long-pulling] client count 0
+
+2026-12-04 17:41:11,558 INFO groupCount = 2270, subscriberClientCount = 0, subscriberCount = 0
+
+2026-12-04 17:41:11,636 INFO toNotifyTaskSize = 0
+
+2026-12-04 17:41:11,636 INFO toClientNotifyTaskSize = 0
+
+2026-12-04 17:41:21,088 INFO [long-pulling] client count 0
+
+2026-12-04 17:41:21,559 INFO groupCount = 2270, subscriberClientCount = 0, subscriberCount = 0
+
+2026-12-04 17:41:21,637 INFO toNotifyTaskSize = 0
+
+2026-12-04 17:41:21,637 INFO toClientNotifyTaskSize = 0
+
+2026-12-04 17:41:31,087 INFO [long-pulling] client count 0
+
+2026-12-04 17:41:31,558 INFO groupCount = 2270, subscriberClientCount = 0, subscriberCount = 0
+
+2026-12-04 17:41:31,636 INFO toNotifyTaskSize = 0
+
+2026-12-04 17:41:31,636 INFO toClientNotifyTaskSize = 0
+
+2026-12-04 17:41:41,088 INFO [long-pulling] client count 0
+
+2026-12-04 17:41:41,559 INFO groupCount = 2270, subscriberClientCount = 0, subscriberCount = 0
+
+2026-12-04 17:41:41,637 INFO toNotifyTaskSize = 0
+
+2026-12-04 17:41:41,637 INFO toClientNotifyTaskSize = 0
+
+2026-12-04 17:41:51,088 INFO [long-pulling] client count 0
+
+2026-12-04 17:41:51,560 INFO groupCount = 2270, subscriberClientCount = 0, subscriberCount = 0
+
+2026-12-04 17:41:51,638 INFO toNotifyTaskSize = 0
+
+2026-12-04 17:41:51,638 INFO toClientNotifyTaskSize = 0
+
+2026-12-04 17:42:01,088 INFO [long-pulling] client count 0
+
+2026-12-04 17:42:01,559 INFO groupCount = 2270, subscriberClientCount = 0, subscriberCount = 0
+
+2026-12-04 17:42:01,637 INFO toNotifyTaskSize = 0
+
+2026-12-04 17:42:01,638 INFO toClientNotifyTaskSize = 0
+
+2026-12-04 17:42:11,088 INFO [long-pulling] client count 0
+
+2026-12-04 17:42:11,560 INFO groupCount = 2270, subscriberClientCount = 0, subscriberCount = 0
+
+2026-12-04 17:42:11,639 INFO toNotifyTaskSize = 0
+
+2026-12-04 17:42:11,639 INFO toClientNotifyTaskSize = 0
+
+2026-12-04 17:42:21,089 INFO [long-pulling] client count 0
+
+2026-12-04 17:42:21,560 INFO groupCount = 2270, subscriberClientCount = 0, subscriberCount = 0
+
+2026-12-04 17:42:21,640 INFO toNotifyTaskSize = 0
+
+2026-12-04 17:42:21,641 INFO toClientNotifyTaskSize = 0
+
+2026-12-04 17:42:31,088 INFO [long-pulling] client count 0
+
+2026-12-04 17:42:31,559 INFO groupCount = 2270, subscriberClientCount = 0, subscriberCount = 0
+
+2026-12-04 17:42:31,640 INFO toNotifyTaskSize = 0
+
+2026-12-04 17:42:31,640 INFO toClientNotifyTaskSize = 0
+
+2026-12-04 17:42:41,089 INFO [long-pulling] client count 0
+
+2026-12-04 17:42:41,560 INFO groupCount = 2270, subscriberClientCount = 0, subscriberCount = 0
+
+2026-12-04 17:42:41,641 INFO toNotifyTaskSize = 0
+
+2026-12-04 17:42:41,641 INFO toClientNotifyTaskSize = 0
+
+2026-12-04 17:42:51,090 INFO [long-pulling] client count 0
+
+2026-12-04 17:42:51,561 INFO groupCount = 2270, subscriberClientCount = 0, subscriberCount = 0
+
+2026-12-04 17:42:51,642 INFO toNotifyTaskSize = 0
+
+2026-12-04 17:42:51,643 INFO toClientNotifyTaskSize = 0
+
+2026-12-04 17:43:01,089 INFO [long-pulling] client count 0
+
+2026-12-04 17:43:01,561 INFO groupCount = 2270, subscriberClientCount = 0, subscriberCount = 0
+
+2026-12-04 17:43:01,642 INFO toNotifyTaskSize = 0
+
+2026-12-04 17:43:01,642 INFO toClientNotifyTaskSize = 0
+
+2026-12-04 17:43:11,090 INFO [long-pulling] client count 0
+
+2026-12-04 17:43:11,562 INFO groupCount = 2270, subscriberClientCount = 0, subscriberCount = 0
+
+2026-12-04 17:43:11,643 INFO toNotifyTaskSize = 0
+
+2026-12-04 17:43:11,650 INFO toClientNotifyTaskSize = 0
+
+2026-12-04 17:43:21,091 INFO [long-pulling] client count 0
+
+2026-12-04 17:43:21,563 INFO groupCount = 2270, subscriberClientCount = 0, subscriberCount = 0
+
+2026-12-04 17:43:21,651 INFO toNotifyTaskSize = 0
+
+2026-12-04 17:43:21,652 INFO toClientNotifyTaskSize = 0
+
+2026-12-04 17:43:31,090 INFO [long-pulling] client count 0
+
+2026-12-04 17:43:31,563 INFO groupCount = 2270, subscriberClientCount = 0, subscriberCount = 0
+
+2026-12-04 17:43:31,651 INFO toNotifyTaskSize = 0
+
+2026-12-04 17:43:31,652 INFO toClientNotifyTaskSize = 0
+
+2026-12-04 17:43:41,091 INFO [long-pulling] client count 0
+
+2026-12-04 17:43:41,563 INFO groupCount = 2270, subscriberClientCount = 0, subscriberCount = 0
+
+2026-12-04 17:43:41,653 INFO toNotifyTaskSize = 0
+
+2026-12-04 17:43:41,653 INFO toClientNotifyTaskSize = 0
+
+2026-12-04 17:43:51,092 INFO [long-pulling] client count 0
+
+2026-12-04 17:43:51,564 INFO groupCount = 2270, subscriberClientCount = 0, subscriberCount = 0
+
+2026-12-04 17:43:51,654 INFO toNotifyTaskSize = 0
+
+2026-12-04 17:43:51,654 INFO toClientNotifyTaskSize = 0
+
+2026-12-04 17:44:01,091 INFO [long-pulling] client count 0
+
+2026-12-04 17:44:01,563 INFO groupCount = 2270, subscriberClientCount = 0, subscriberCount = 0
+
+2026-12-04 17:44:01,653 INFO toNotifyTaskSize = 0
+
+2026-12-04 17:44:01,654 INFO toClientNotifyTaskSize = 0
+
+2026-12-04 17:44:11,092 INFO [long-pulling] client count 0
+
+2026-12-04 17:44:11,564 INFO groupCount = 2270, subscriberClientCount = 0, subscriberCount = 0
+
+2026-12-04 17:44:11,655 INFO toNotifyTaskSize = 0
+
+2026-12-04 17:44:11,655 INFO toClientNotifyTaskSize = 0
+
+2026-12-04 17:44:21,093 INFO [long-pulling] client count 0
+
+2026-12-04 17:44:21,564 INFO groupCount = 2270, subscriberClientCount = 0, subscriberCount = 0
+
+2026-12-04 17:44:21,656 INFO toNotifyTaskSize = 0
+
+2026-12-04 17:44:21,656 INFO toClientNotifyTaskSize = 0
+
+2026-12-04 17:44:31,091 INFO [long-pulling] client count 0
+
+2026-12-04 17:44:31,563 INFO groupCount = 2270, subscriberClientCount = 0, subscriberCount = 0
+
+2026-12-04 17:44:31,655 INFO toNotifyTaskSize = 0
+
+2026-12-04 17:44:31,656 INFO toClientNotifyTaskSize = 0
+
+2026-12-04 17:44:41,092 INFO [long-pulling] client count 0
+
+2026-12-04 17:44:41,564 INFO groupCount = 2270, subscriberClientCount = 0, subscriberCount = 0
+
+2026-12-04 17:44:41,657 INFO toNotifyTaskSize = 0
+
+2026-12-04 17:44:41,657 INFO toClientNotifyTaskSize = 0
+
+2026-12-04 17:44:51,093 INFO [long-pulling] client count 0
+
+2026-12-04 17:44:51,565 INFO groupCount = 2270, subscriberClientCount = 0, subscriberCount = 0
+
+2026-12-04 17:44:51,658 INFO toNotifyTaskSize = 0
+
+2026-12-04 17:44:51,658 INFO toClientNotifyTaskSize = 0
+
+2026-12-04 17:45:01,092 INFO [long-pulling] client count 0
+
+2026-12-04 17:45:01,564 INFO groupCount = 2270, subscriberClientCount = 0, subscriberCount = 0
+
+2026-12-04 17:45:01,657 INFO toNotifyTaskSize = 0
+
+2026-12-04 17:45:01,658 INFO toClientNotifyTaskSize = 0
+
+2026-12-04 17:45:11,093 INFO [long-pulling] client count 0
+
+2026-12-04 17:45:11,565 INFO groupCount = 2270, subscriberClientCount = 0, subscriberCount = 0
+
+2026-12-04 17:45:11,659 INFO toNotifyTaskSize = 0
+
+2026-12-04 17:45:11,659 INFO toClientNotifyTaskSize = 0
+
+2026-12-04 17:45:21,094 INFO [long-pulling] client count 0
+
+2026-12-04 17:45:21,565 INFO groupCount = 2270, subscriberClientCount = 0, subscriberCount = 0
+
+2026-12-04 17:45:21,660 INFO toNotifyTaskSize = 0
+
+2026-12-04 17:45:21,661 INFO toClientNotifyTaskSize = 0
+
+2026-12-04 17:45:31,093 INFO [long-pulling] client count 0
+
+2026-12-04 17:45:31,564 INFO groupCount = 2270, subscriberClientCount = 0, subscriberCount = 0
+
+2026-12-04 17:45:31,660 INFO toNotifyTaskSize = 0
+
+2026-12-04 17:45:31,660 INFO toClientNotifyTaskSize = 0
+
+2026-12-04 17:45:41,093 INFO [long-pulling] client count 0
+
+2026-12-04 17:45:41,565 INFO groupCount = 2270, subscriberClientCount = 0, subscriberCount = 0
+
+2026-12-04 17:45:41,661 INFO toNotifyTaskSize = 0
+
+2026-12-04 17:45:41,662 INFO toClientNotifyTaskSize = 0
+
+2026-12-04 17:45:51,094 INFO [long-pulling] client count 0
+
+2026-12-04 17:45:51,565 INFO groupCount = 2270, subscriberClientCount = 0, subscriberCount = 0
+
+2026-12-04 17:45:51,662 INFO toNotifyTaskSize = 0
+
+2026-12-04 17:45:51,663 INFO toClientNotifyTaskSize = 0
+
+2026-12-04 17:46:01,094 INFO [long-pulling] client count 0
+
+2026-12-04 17:46:01,565 INFO groupCount = 2270, subscriberClientCount = 0, subscriberCount = 0
+
+2026-12-04 17:46:01,662 INFO toNotifyTaskSize = 0
+
+2026-12-04 17:46:01,666 INFO toClientNotifyTaskSize = 0
+
+2026-12-04 17:46:11,114 INFO [long-pulling] client count 0
+
+2026-12-04 17:46:11,659 INFO groupCount = 2270, subscriberClientCount = 0, subscriberCount = 0
+
+2026-12-04 17:46:11,668 INFO toNotifyTaskSize = 0
+
+2026-12-04 17:46:11,668 INFO toClientNotifyTaskSize = 0
+
+2026-12-04 17:46:21,140 INFO [long-pulling] client count 0
+
+2026-12-04 17:46:21,660 INFO groupCount = 2270, subscriberClientCount = 0, subscriberCount = 0
+
+2026-12-04 17:46:21,669 INFO toNotifyTaskSize = 0
+
+2026-12-04 17:46:21,670 INFO toClientNotifyTaskSize = 0
+
+2026-12-04 17:46:31,143 INFO [long-pulling] client count 0
+
+2026-12-04 17:46:31,659 INFO groupCount = 2270, subscriberClientCount = 0, subscriberCount = 0
+
+2026-12-04 17:46:31,669 INFO toNotifyTaskSize = 0
+
+2026-12-04 17:46:31,669 INFO toClientNotifyTaskSize = 0
+
+2026-12-04 17:46:41,144 INFO [long-pulling] client count 0
+
+2026-12-04 17:46:41,660 INFO groupCount = 2270, subscriberClientCount = 0, subscriberCount = 0
+
+2026-12-04 17:46:41,670 INFO toNotifyTaskSize = 0
+
+2026-12-04 17:46:41,671 INFO toClientNotifyTaskSize = 0
+
+2026-12-04 17:46:51,145 INFO [long-pulling] client count 0
+
+2026-12-04 17:46:51,661 INFO groupCount = 2270, subscriberClientCount = 0, subscriberCount = 0
+
+2026-12-04 17:46:51,671 INFO toNotifyTaskSize = 0
+
+2026-12-04 17:46:51,672 INFO toClientNotifyTaskSize = 0
+
+2026-12-04 17:47:01,145 INFO [long-pulling] client count 0
+
+2026-12-04 17:47:01,660 INFO groupCount = 2270, subscriberClientCount = 0, subscriberCount = 0
+
+2026-12-04 17:47:01,671 INFO toNotifyTaskSize = 0
+
+2026-12-04 17:47:01,672 INFO toClientNotifyTaskSize = 0
+
+2026-12-04 17:47:11,145 INFO [long-pulling] client count 0
+
+2026-12-04 17:47:11,661 INFO groupCount = 2270, subscriberClientCount = 0, subscriberCount = 0
+
+2026-12-04 17:47:11,672 INFO toNotifyTaskSize = 0
+
+2026-12-04 17:47:11,673 INFO toClientNotifyTaskSize = 0
+
+2026-12-04 17:47:21,146 INFO [long-pulling] client count 0
+
+2026-12-04 17:47:21,662 INFO groupCount = 2270, subscriberClientCount = 0, subscriberCount = 0
+
+2026-12-04 17:47:21,674 INFO toNotifyTaskSize = 0
+
+2026-12-04 17:47:21,674 INFO toClientNotifyTaskSize = 0
+
+2026-12-04 17:47:31,145 INFO [long-pulling] client count 0
+
+2026-12-04 17:47:31,661 INFO groupCount = 2270, subscriberClientCount = 0, subscriberCount = 0
+
+2026-12-04 17:47:31,673 INFO toNotifyTaskSize = 0
+
+2026-12-04 17:47:31,673 INFO toClientNotifyTaskSize = 0
+
+2026-12-04 17:47:41,146 INFO [long-pulling] client count 0
+
+2026-12-04 17:47:41,662 INFO groupCount = 2270, subscriberClientCount = 0, subscriberCount = 0
+
+2026-12-04 17:47:41,674 INFO toNotifyTaskSize = 0
+
+2026-12-04 17:47:41,675 INFO toClientNotifyTaskSize = 0
+
+2026-12-04 17:47:51,147 INFO [long-pulling] client count 0
+
+2026-12-04 17:47:51,663 INFO groupCount = 2270, subscriberClientCount = 0, subscriberCount = 0
+
+2026-12-04 17:47:51,675 INFO toNotifyTaskSize = 0
+
+2026-12-04 17:47:51,676 INFO toClientNotifyTaskSize = 0
+
+2026-12-04 17:48:01,146 INFO [long-pulling] client count 0
+
+2026-12-04 17:48:01,663 INFO groupCount = 2270, subscriberClientCount = 0, subscriberCount = 0
+
+2026-12-04 17:48:01,675 INFO toNotifyTaskSize = 0
+
+2026-12-04 17:48:01,676 INFO toClientNotifyTaskSize = 0
+
+2026-12-04 17:48:11,147 INFO [long-pulling] client count 0
+
+2026-12-04 17:48:11,664 INFO groupCount = 2270, subscriberClientCount = 0, subscriberCount = 0
+
+2026-12-04 17:48:11,677 INFO toNotifyTaskSize = 0
+
+2026-12-04 17:48:11,677 INFO toClientNotifyTaskSize = 0
+
+2026-12-04 17:48:21,148 INFO [long-pulling] client count 0
+
+2026-12-04 17:48:21,665 INFO groupCount = 2270, subscriberClientCount = 0, subscriberCount = 0
+
+2026-12-04 17:48:21,678 INFO toNotifyTaskSize = 0
+
+2026-12-04 17:48:21,679 INFO toClientNotifyTaskSize = 0
+
+2026-12-04 17:48:31,147 INFO [long-pulling] client count 0
+
+2026-12-04 17:48:31,664 INFO groupCount = 2270, subscriberClientCount = 0, subscriberCount = 0
+
+2026-12-04 17:48:31,678 INFO toNotifyTaskSize = 0
+
+2026-12-04 17:48:31,678 INFO toClientNotifyTaskSize = 0
+
+2026-12-04 17:48:41,148 INFO [long-pulling] client count 0
+
+2026-12-04 17:48:41,665 INFO groupCount = 2270, subscriberClientCount = 0, subscriberCount = 0
+
+2026-12-04 17:48:41,679 INFO toNotifyTaskSize = 0
+
+2026-12-04 17:48:41,680 INFO toClientNotifyTaskSize = 0
+
+2026-12-04 17:48:51,149 INFO [long-pulling] client count 0
+
+2026-12-04 17:48:51,666 INFO groupCount = 2270, subscriberClientCount = 0, subscriberCount = 0
+
+2026-12-04 17:48:51,681 INFO toNotifyTaskSize = 0
+
+2026-12-04 17:48:51,681 INFO toClientNotifyTaskSize = 0
+
+2026-12-04 17:49:01,148 INFO [long-pulling] client count 0
+
+2026-12-04 17:49:01,665 INFO groupCount = 2270, subscriberClientCount = 0, subscriberCount = 0
+
+2026-12-04 17:49:01,680 INFO toNotifyTaskSize = 0
+
+2026-12-04 17:49:01,680 INFO toClientNotifyTaskSize = 0
+
+2026-12-04 17:49:11,149 INFO [long-pulling] client count 0
+
+2026-12-04 17:49:11,665 INFO groupCount = 2270, subscriberClientCount = 0, subscriberCount = 0
+
+2026-12-04 17:49:11,681 INFO toNotifyTaskSize = 0
+
+2026-12-04 17:49:11,682 INFO toClientNotifyTaskSize = 0
+
+2026-12-04 17:49:21,150 INFO [long-pulling] client count 0
+
+2026-12-04 17:49:21,666 INFO groupCount = 2270, subscriberClientCount = 0, subscriberCount = 0
+
+2026-12-04 17:49:21,682 INFO toNotifyTaskSize = 0
+
+2026-12-04 17:49:21,683 INFO toClientNotifyTaskSize = 0
+
+2026-12-04 17:49:31,149 INFO [long-pulling] client count 0
+
+2026-12-04 17:49:31,666 INFO groupCount = 2270, subscriberClientCount = 0, subscriberCount = 0
+
+2026-12-04 17:49:31,682 INFO toNotifyTaskSize = 0
+
+2026-12-04 17:49:31,683 INFO toClientNotifyTaskSize = 0
+
+2026-12-04 17:49:41,150 INFO [long-pulling] client count 0
+
+2026-12-04 17:49:41,667 INFO groupCount = 2270, subscriberClientCount = 0, subscriberCount = 0
+
+2026-12-04 17:49:41,684 INFO toNotifyTaskSize = 0
+
+2026-12-04 17:49:41,684 INFO toClientNotifyTaskSize = 0
+
+2026-12-04 17:49:51,150 INFO [long-pulling] client count 0
+
+2026-12-04 17:49:51,668 INFO groupCount = 2270, subscriberClientCount = 0, subscriberCount = 0
+
+2026-12-04 17:49:51,685 INFO toNotifyTaskSize = 0
+
+2026-12-04 17:49:51,685 INFO toClientNotifyTaskSize = 0
+
+2026-12-04 17:50:01,149 INFO [long-pulling] client count 0
+
+2026-12-04 17:50:01,667 INFO groupCount = 2270, subscriberClientCount = 0, subscriberCount = 0
+
+2026-12-04 17:50:01,684 INFO toNotifyTaskSize = 0
+
+2026-12-04 17:50:01,685 INFO toClientNotifyTaskSize = 0
+
+2026-12-04 17:50:11,150 INFO [long-pulling] client count 0
+
+2026-12-04 17:50:11,668 INFO groupCount = 2270, subscriberClientCount = 0, subscriberCount = 0
+
+2026-12-04 17:50:11,686 INFO toNotifyTaskSize = 0
+
+2026-12-04 17:50:11,686 INFO toClientNotifyTaskSize = 0
+
+2026-12-04 17:50:21,151 INFO [long-pulling] client count 0
+
+2026-12-04 17:50:21,669 INFO groupCount = 2270, subscriberClientCount = 0, subscriberCount = 0
+
+2026-12-04 17:50:21,687 INFO toNotifyTaskSize = 0
+
+2026-12-04 17:50:21,687 INFO toClientNotifyTaskSize = 0
+
+2026-12-04 17:50:31,150 INFO [long-pulling] client count 0
+
+2026-12-04 17:50:31,668 INFO groupCount = 2270, subscriberClientCount = 0, subscriberCount = 0
+
+2026-12-04 17:50:31,686 INFO toNotifyTaskSize = 0
+
+2026-12-04 17:50:31,687 INFO toClientNotifyTaskSize = 0
+
+2026-12-04 17:50:41,151 INFO [long-pulling] client count 0
+
+2026-12-04 17:50:41,669 INFO groupCount = 2270, subscriberClientCount = 0, subscriberCount = 0
+
+2026-12-04 17:50:41,687 INFO toNotifyTaskSize = 0
+
+2026-12-04 17:50:41,688 INFO toClientNotifyTaskSize = 0
+
+2026-12-04 17:50:51,152 INFO [long-pulling] client count 0
+
+2026-12-04 17:50:51,670 INFO groupCount = 2270, subscriberClientCount = 0, subscriberCount = 0
+
+2026-12-04 17:50:51,689 INFO toNotifyTaskSize = 0
+
+2026-12-04 17:50:51,689 INFO toClientNotifyTaskSize = 0
+
+2026-12-04 17:51:01,152 INFO [long-pulling] client count 0
+
+2026-12-04 17:51:01,669 INFO groupCount = 2270, subscriberClientCount = 0, subscriberCount = 0
+
+2026-12-04 17:51:01,689 INFO toNotifyTaskSize = 0
+
+2026-12-04 17:51:01,689 INFO toClientNotifyTaskSize = 0
+
+2026-12-04 17:51:11,153 INFO [long-pulling] client count 0
+
+2026-12-04 17:51:11,670 INFO groupCount = 2270, subscriberClientCount = 0, subscriberCount = 0
+
+2026-12-04 17:51:11,690 INFO toNotifyTaskSize = 0
+
+2026-12-04 17:51:11,690 INFO toClientNotifyTaskSize = 0
+
+2026-12-04 17:51:21,154 INFO [long-pulling] client count 0
+
+2026-12-04 17:51:21,671 INFO groupCount = 2270, subscriberClientCount = 0, subscriberCount = 0
+
+2026-12-04 17:51:21,691 INFO toNotifyTaskSize = 0
+
+2026-12-04 17:51:21,691 INFO toClientNotifyTaskSize = 0
+
+2026-12-04 17:51:31,153 INFO [long-pulling] client count 0
+
+2026-12-04 17:51:31,670 INFO groupCount = 2270, subscriberClientCount = 0, subscriberCount = 0
+
+2026-12-04 17:51:31,690 INFO toNotifyTaskSize = 0
+
+2026-12-04 17:51:31,691 INFO toClientNotifyTaskSize = 0
+
+2026-12-04 17:51:41,154 INFO [long-pulling] client count 0
+
+2026-12-04 17:51:41,671 INFO groupCount = 2270, subscriberClientCount = 0, subscriberCount = 0
+
+2026-12-04 17:51:41,692 INFO toNotifyTaskSize = 0
+
+2026-12-04 17:51:41,692 INFO toClientNotifyTaskSize = 0
+
+2026-12-04 17:51:51,155 INFO [long-pulling] client count 0
+
+2026-12-04 17:51:51,672 INFO groupCount = 2270, subscriberClientCount = 0, subscriberCount = 0
+
+2026-12-04 17:51:51,693 INFO toNotifyTaskSize = 0
+
+2026-12-04 17:51:51,693 INFO toClientNotifyTaskSize = 0
+
+2026-12-04 17:52:01,154 INFO [long-pulling] client count 0
+
+2026-12-04 17:52:01,672 INFO groupCount = 2270, subscriberClientCount = 0, subscriberCount = 0
+
+2026-12-04 17:52:01,692 INFO toNotifyTaskSize = 0
+
+2026-12-04 17:52:01,693 INFO toClientNotifyTaskSize = 0
+
+2026-12-04 17:52:11,155 INFO [long-pulling] client count 0
+
+2026-12-04 17:52:11,673 INFO groupCount = 2270, subscriberClientCount = 0, subscriberCount = 0
+
+2026-12-04 17:52:11,693 INFO toNotifyTaskSize = 0
+
+2026-12-04 17:52:11,694 INFO toClientNotifyTaskSize = 0
+
+2026-12-04 17:52:21,156 INFO [long-pulling] client count 0
+
+2026-12-04 17:52:21,674 INFO groupCount = 2270, subscriberClientCount = 0, subscriberCount = 0
+
+2026-12-04 17:52:21,695 INFO toNotifyTaskSize = 0
+
+2026-12-04 17:52:21,695 INFO toClientNotifyTaskSize = 0
+
+2026-12-04 17:52:31,156 INFO [long-pulling] client count 0
+
+2026-12-04 17:52:31,673 INFO groupCount = 2270, subscriberClientCount = 0, subscriberCount = 0
+
+2026-12-04 17:52:31,694 INFO toNotifyTaskSize = 0
+
+2026-12-04 17:52:31,695 INFO toClientNotifyTaskSize = 0
+
+2026-12-04 17:52:41,156 INFO [long-pulling] client count 0
+
+2026-12-04 17:52:41,674 INFO groupCount = 2270, subscriberClientCount = 0, subscriberCount = 0
+
+2026-12-04 17:52:41,696 INFO toNotifyTaskSize = 0
+
+2026-12-04 17:52:41,697 INFO toClientNotifyTaskSize = 0
+
+2026-12-04 17:52:51,158 INFO [long-pulling] client count 0
+
+2026-12-04 17:52:51,675 INFO groupCount = 2270, subscriberClientCount = 0, subscriberCount = 0
+
+2026-12-04 17:52:51,697 INFO toNotifyTaskSize = 0
+
+2026-12-04 17:52:51,698 INFO toClientNotifyTaskSize = 0
+
+2026-12-04 17:53:01,157 INFO [long-pulling] client count 0
+
+2026-12-04 17:53:01,674 INFO groupCount = 2270, subscriberClientCount = 0, subscriberCount = 0
+
+2026-12-04 17:53:01,697 INFO toNotifyTaskSize = 0
+
+2026-12-04 17:53:01,698 INFO toClientNotifyTaskSize = 0
+
+2026-12-04 17:53:11,158 INFO [long-pulling] client count 0
+
+2026-12-04 17:53:11,675 INFO groupCount = 2270, subscriberClientCount = 0, subscriberCount = 0
+
+2026-12-04 17:53:11,698 INFO toNotifyTaskSize = 0
+
+2026-12-04 17:53:11,699 INFO toClientNotifyTaskSize = 0
+
+2026-12-04 17:53:21,159 INFO [long-pulling] client count 0
+
+2026-12-04 17:53:21,676 INFO groupCount = 2270, subscriberClientCount = 0, subscriberCount = 0
+
+2026-12-04 17:53:21,699 INFO toNotifyTaskSize = 0
+
+2026-12-04 17:53:21,700 INFO toClientNotifyTaskSize = 0
+
+2026-12-04 17:53:31,158 INFO [long-pulling] client count 0
+
+2026-12-04 17:53:31,675 INFO groupCount = 2270, subscriberClientCount = 0, subscriberCount = 0
+
+2026-12-04 17:53:31,699 INFO toNotifyTaskSize = 0
+
+2026-12-04 17:53:31,700 INFO toClientNotifyTaskSize = 0
+
+2026-12-04 17:53:41,159 INFO [long-pulling] client count 0
+
+2026-12-04 17:53:41,676 INFO groupCount = 2270, subscriberClientCount = 0, subscriberCount = 0
+
+2026-12-04 17:53:41,700 INFO toNotifyTaskSize = 0
+
+2026-12-04 17:53:41,701 INFO toClientNotifyTaskSize = 0
+
+2026-12-04 17:53:51,169 INFO [long-pulling] client count 0
+
+2026-12-04 17:53:51,677 INFO groupCount = 2270, subscriberClientCount = 0, subscriberCount = 0
+
+2026-12-04 17:53:51,702 INFO toNotifyTaskSize = 0
+
+2026-12-04 17:53:51,702 INFO toClientNotifyTaskSize = 0
+
+2026-12-04 17:54:01,168 INFO [long-pulling] client count 0
+
+2026-12-04 17:54:01,677 INFO groupCount = 2270, subscriberClientCount = 0, subscriberCount = 0
+
+2026-12-04 17:54:01,702 INFO toNotifyTaskSize = 0
+
+2026-12-04 17:54:01,703 INFO toClientNotifyTaskSize = 0
+
+2026-12-04 17:54:11,169 INFO [long-pulling] client count 0
+
+2026-12-04 17:54:11,678 INFO groupCount = 2270, subscriberClientCount = 0, subscriberCount = 0
+
+2026-12-04 17:54:11,703 INFO toNotifyTaskSize = 0
+
+2026-12-04 17:54:11,704 INFO toClientNotifyTaskSize = 0
+
+2026-12-04 17:54:21,170 INFO [long-pulling] client count 0
+
+2026-12-04 17:54:21,679 INFO groupCount = 2270, subscriberClientCount = 0, subscriberCount = 0
+
+2026-12-04 17:54:21,704 INFO toNotifyTaskSize = 0
+
+2026-12-04 17:54:21,705 INFO toClientNotifyTaskSize = 0
+
+2026-12-04 17:54:31,169 INFO [long-pulling] client count 0
+
+2026-12-04 17:54:31,678 INFO groupCount = 2270, subscriberClientCount = 0, subscriberCount = 0
+
+2026-12-04 17:54:31,704 INFO toNotifyTaskSize = 0
+
+2026-12-04 17:54:31,705 INFO toClientNotifyTaskSize = 0
+
+2026-12-04 17:54:41,170 INFO [long-pulling] client count 0
+
+2026-12-04 17:54:41,679 INFO groupCount = 2270, subscriberClientCount = 0, subscriberCount = 0
+
+2026-12-04 17:54:41,706 INFO toNotifyTaskSize = 0
+
+2026-12-04 17:54:41,706 INFO toClientNotifyTaskSize = 0
+
+2026-12-04 17:54:51,171 INFO [long-pulling] client count 0
+
+2026-12-04 17:54:51,679 INFO groupCount = 2270, subscriberClientCount = 0, subscriberCount = 0
+
+2026-12-04 17:54:51,707 INFO toNotifyTaskSize = 0
+
+2026-12-04 17:54:51,707 INFO toClientNotifyTaskSize = 0
+
+2026-12-04 17:55:01,170 INFO [long-pulling] client count 0
+
+2026-12-04 17:55:01,679 INFO groupCount = 2270, subscriberClientCount = 0, subscriberCount = 0
+
+2026-12-04 17:55:01,706 INFO toNotifyTaskSize = 0
+
+2026-12-04 17:55:01,707 INFO toClientNotifyTaskSize = 0
+
+2026-12-04 17:55:11,171 INFO [long-pulling] client count 0
+
+2026-12-04 17:55:11,679 INFO groupCount = 2270, subscriberClientCount = 0, subscriberCount = 0
+
+2026-12-04 17:55:11,708 INFO toNotifyTaskSize = 0
+
+2026-12-04 17:55:11,708 INFO toClientNotifyTaskSize = 0
+
+2026-12-04 17:55:21,172 INFO [long-pulling] client count 0
+
+2026-12-04 17:55:21,689 INFO groupCount = 2270, subscriberClientCount = 0, subscriberCount = 0
+
+2026-12-04 17:55:21,709 INFO toNotifyTaskSize = 0
+
+2026-12-04 17:55:21,751 INFO toClientNotifyTaskSize = 0
+
+2026-12-04 17:55:31,171 INFO [long-pulling] client count 0
+
+2026-12-04 17:55:31,731 INFO groupCount = 2270, subscriberClientCount = 0, subscriberCount = 0
+
+2026-12-04 17:55:31,758 INFO toNotifyTaskSize = 0
+
+2026-12-04 17:55:31,759 INFO toClientNotifyTaskSize = 0
+
+2026-12-04 17:55:41,175 INFO [long-pulling] client count 0
+
+2026-12-04 17:55:41,733 INFO groupCount = 2270, subscriberClientCount = 0, subscriberCount = 0
+
+2026-12-04 17:55:41,760 INFO toNotifyTaskSize = 0
+
+2026-12-04 17:55:41,760 INFO toClientNotifyTaskSize = 0
+
+2026-12-04 17:55:51,176 INFO [long-pulling] client count 0
+
+2026-12-04 17:55:51,734 INFO groupCount = 2270, subscriberClientCount = 0, subscriberCount = 0
+
+2026-12-04 17:55:51,761 INFO toNotifyTaskSize = 0
+
+2026-12-04 17:55:51,762 INFO toClientNotifyTaskSize = 0
+
+2026-12-04 17:56:01,176 INFO [long-pulling] client count 0
+
+2026-12-04 17:56:01,733 INFO groupCount = 2270, subscriberClientCount = 0, subscriberCount = 0
+
+2026-12-04 17:56:01,761 INFO toNotifyTaskSize = 0
+
+2026-12-04 17:56:01,761 INFO toClientNotifyTaskSize = 0
+
+2026-12-04 17:56:11,177 INFO [long-pulling] client count 0
+
+2026-12-04 17:56:11,734 INFO groupCount = 2270, subscriberClientCount = 0, subscriberCount = 0
+
+2026-12-04 17:56:11,762 INFO toNotifyTaskSize = 0
+
+2026-12-04 17:56:11,763 INFO toClientNotifyTaskSize = 0
+
+2026-12-04 17:56:21,178 INFO [long-pulling] client count 0
+
+2026-12-04 17:56:21,735 INFO groupCount = 2270, subscriberClientCount = 0, subscriberCount = 0
+
+2026-12-04 17:56:21,764 INFO toNotifyTaskSize = 0
+
+2026-12-04 17:56:21,765 INFO toClientNotifyTaskSize = 0
+
+2026-12-04 17:56:31,177 INFO [long-pulling] client count 0
+
+2026-12-04 17:56:31,734 INFO groupCount = 2270, subscriberClientCount = 0, subscriberCount = 0
+
+2026-12-04 17:56:31,764 INFO toNotifyTaskSize = 0
+
+2026-12-04 17:56:31,765 INFO toClientNotifyTaskSize = 0
+
+2026-12-04 17:56:41,178 INFO [long-pulling] client count 0
+
+2026-12-04 17:56:41,735 INFO groupCount = 2270, subscriberClientCount = 0, subscriberCount = 0
+
+2026-12-04 17:56:41,766 INFO toNotifyTaskSize = 0
+
+2026-12-04 17:56:41,767 INFO toClientNotifyTaskSize = 0
+
+2026-12-04 17:56:51,179 INFO [long-pulling] client count 0
+
+2026-12-04 17:56:51,736 INFO groupCount = 2270, subscriberClientCount = 0, subscriberCount = 0
+
+2026-12-04 17:56:51,768 INFO toNotifyTaskSize = 0
+
+2026-12-04 17:56:51,768 INFO toClientNotifyTaskSize = 0
+
+2026-12-04 17:57:01,178 INFO [long-pulling] client count 0
+
+2026-12-04 17:57:01,735 INFO groupCount = 2270, subscriberClientCount = 0, subscriberCount = 0
+
+2026-12-04 17:57:01,767 INFO toNotifyTaskSize = 0
+
+2026-12-04 17:57:01,768 INFO toClientNotifyTaskSize = 0
+
+2026-12-04 17:57:11,179 INFO [long-pulling] client count 0
+
+2026-12-04 17:57:11,735 INFO groupCount = 2270, subscriberClientCount = 0, subscriberCount = 0
+
+2026-12-04 17:57:11,768 INFO toNotifyTaskSize = 0
+
+2026-12-04 17:57:11,769 INFO toClientNotifyTaskSize = 0
+
+2026-12-04 17:57:21,180 INFO [long-pulling] client count 0
+
+2026-12-04 17:57:21,736 INFO groupCount = 2270, subscriberClientCount = 0, subscriberCount = 0
+
+2026-12-04 17:57:21,769 INFO toNotifyTaskSize = 0
+
+2026-12-04 17:57:21,770 INFO toClientNotifyTaskSize = 0
+
+2026-12-04 17:57:31,179 INFO [long-pulling] client count 0
+
+2026-12-04 17:57:31,736 INFO groupCount = 2270, subscriberClientCount = 0, subscriberCount = 0
+
+2026-12-04 17:57:31,769 INFO toNotifyTaskSize = 0
+
+2026-12-04 17:57:31,770 INFO toClientNotifyTaskSize = 0
+
+2026-12-04 17:57:41,180 INFO [long-pulling] client count 0
+
+2026-12-04 17:57:41,737 INFO groupCount = 2270, subscriberClientCount = 0, subscriberCount = 0
+
+2026-12-04 17:57:41,770 INFO toNotifyTaskSize = 0
+
+2026-12-04 17:57:41,771 INFO toClientNotifyTaskSize = 0
+
+2026-12-04 17:57:51,181 INFO [long-pulling] client count 0
+
+2026-12-04 17:57:51,737 INFO groupCount = 2270, subscriberClientCount = 0, subscriberCount = 0
+
+2026-12-04 17:57:51,772 INFO toNotifyTaskSize = 0
+
+2026-12-04 17:57:51,772 INFO toClientNotifyTaskSize = 0
+
+2026-12-04 17:58:01,180 INFO [long-pulling] client count 0
+
+2026-12-04 17:58:01,737 INFO groupCount = 2270, subscriberClientCount = 0, subscriberCount = 0
+
+2026-12-04 17:58:01,771 INFO toNotifyTaskSize = 0
+
+2026-12-04 17:58:01,772 INFO toClientNotifyTaskSize = 0
+
+2026-12-04 17:58:11,181 INFO [long-pulling] client count 0
+
+2026-12-04 17:58:11,737 INFO groupCount = 2270, subscriberClientCount = 0, subscriberCount = 0
+
+2026-12-04 17:58:11,772 INFO toNotifyTaskSize = 0
+
+2026-12-04 17:58:11,773 INFO toClientNotifyTaskSize = 0
+
+2026-12-04 17:58:21,182 INFO [long-pulling] client count 0
+
+2026-12-04 17:58:21,738 INFO groupCount = 2270, subscriberClientCount = 0, subscriberCount = 0
+
+2026-12-04 17:58:21,774 INFO toNotifyTaskSize = 0
+
+2026-12-04 17:58:21,774 INFO toClientNotifyTaskSize = 0
+
+2026-12-04 17:58:31,182 INFO [long-pulling] client count 0
+
+2026-12-04 17:58:31,737 INFO groupCount = 2270, subscriberClientCount = 0, subscriberCount = 0
+
+2026-12-04 17:58:31,773 INFO toNotifyTaskSize = 0
+
+2026-12-04 17:58:31,774 INFO toClientNotifyTaskSize = 0
+
+2026-12-04 17:58:41,183 INFO [long-pulling] client count 0
+
+2026-12-04 17:58:41,738 INFO groupCount = 2270, subscriberClientCount = 0, subscriberCount = 0
+
+2026-12-04 17:58:41,775 INFO toNotifyTaskSize = 0
+
+2026-12-04 17:58:41,775 INFO toClientNotifyTaskSize = 0
+
+2026-12-04 17:58:51,184 INFO [long-pulling] client count 0
+
+2026-12-04 17:58:51,739 INFO groupCount = 2270, subscriberClientCount = 0, subscriberCount = 0
+
+2026-12-04 17:58:51,776 INFO toNotifyTaskSize = 0
+
+2026-12-04 17:58:51,776 INFO toClientNotifyTaskSize = 0
+
+2026-12-04 17:59:01,183 INFO [long-pulling] client count 0
+
+2026-12-04 17:59:01,738 INFO groupCount = 2270, subscriberClientCount = 0, subscriberCount = 0
+
+2026-12-04 17:59:01,775 INFO toNotifyTaskSize = 0
+
+2026-12-04 17:59:01,776 INFO toClientNotifyTaskSize = 0
+
+2026-12-04 17:59:11,184 INFO [long-pulling] client count 0
+
+2026-12-04 17:59:11,738 INFO groupCount = 2270, subscriberClientCount = 0, subscriberCount = 0
+
+2026-12-04 17:59:11,776 INFO toNotifyTaskSize = 0
+
+2026-12-04 17:59:11,777 INFO toClientNotifyTaskSize = 0
+
+2026-12-04 17:59:21,184 INFO [long-pulling] client count 0
+
+2026-12-04 17:59:21,739 INFO groupCount = 2270, subscriberClientCount = 0, subscriberCount = 0
+
+2026-12-04 17:59:21,778 INFO toNotifyTaskSize = 0
+
+2026-12-04 17:59:21,778 INFO toClientNotifyTaskSize = 0
+
+2026-12-04 17:59:31,184 INFO [long-pulling] client count 0
+
+2026-12-04 17:59:31,738 INFO groupCount = 2270, subscriberClientCount = 0, subscriberCount = 0
+
+2026-12-04 17:59:31,778 INFO toNotifyTaskSize = 0
+
+2026-12-04 17:59:31,779 INFO toClientNotifyTaskSize = 0
+
+2026-12-04 17:59:41,185 INFO [long-pulling] client count 0
+
+2026-12-04 17:59:41,739 INFO groupCount = 2270, subscriberClientCount = 0, subscriberCount = 0
+
+2026-12-04 17:59:41,780 INFO toNotifyTaskSize = 0
+
+2026-12-04 17:59:41,780 INFO toClientNotifyTaskSize = 0
+
+2026-12-04 17:59:51,185 INFO [long-pulling] client count 0
+
+2026-12-04 17:59:51,740 INFO groupCount = 2270, subscriberClientCount = 0, subscriberCount = 0
+
+2026-12-04 17:59:51,781 INFO toNotifyTaskSize = 0
+
+2026-12-04 17:59:51,781 INFO toClientNotifyTaskSize = 0
+
+2026-12-04 18:00:01,185 INFO [long-pulling] client count 0
+
+2026-12-04 18:00:01,740 INFO groupCount = 2270, subscriberClientCount = 0, subscriberCount = 0
+
+2026-12-04 18:00:01,780 INFO toNotifyTaskSize = 0
+
+2026-12-04 18:00:01,781 INFO toClientNotifyTaskSize = 0
+
+2026-12-04 18:00:11,186 INFO [long-pulling] client count 0
+
+2026-12-04 18:00:11,740 INFO groupCount = 2270, subscriberClientCount = 0, subscriberCount = 0
+
+2026-12-04 18:00:11,781 INFO toNotifyTaskSize = 0
+
+2026-12-04 18:00:11,782 INFO toClientNotifyTaskSize = 0
+
+2026-12-04 18:00:21,187 INFO [long-pulling] client count 0
+
+2026-12-04 18:00:21,741 INFO groupCount = 2270, subscriberClientCount = 0, subscriberCount = 0
+
+2026-12-04 18:00:21,783 INFO toNotifyTaskSize = 0
+
+2026-12-04 18:00:21,783 INFO toClientNotifyTaskSize = 0
+
+2026-12-04 18:00:31,187 INFO [long-pulling] client count 0
+
+2026-12-04 18:00:31,740 INFO groupCount = 2270, subscriberClientCount = 0, subscriberCount = 0
+
+2026-12-04 18:00:31,783 INFO toNotifyTaskSize = 0
+
+2026-12-04 18:00:31,783 INFO toClientNotifyTaskSize = 0
+
+2026-12-04 18:00:41,187 INFO [long-pulling] client count 0
+
+2026-12-04 18:00:41,741 INFO groupCount = 2270, subscriberClientCount = 0, subscriberCount = 0
+
+2026-12-04 18:00:41,784 INFO toNotifyTaskSize = 0
+
+2026-12-04 18:00:41,785 INFO toClientNotifyTaskSize = 0
+
+2026-12-04 18:00:51,188 INFO [long-pulling] client count 0
+
+2026-12-04 18:00:51,742 INFO groupCount = 2270, subscriberClientCount = 0, subscriberCount = 0
+
+2026-12-04 18:00:51,785 INFO toNotifyTaskSize = 0
+
+2026-12-04 18:00:51,786 INFO toClientNotifyTaskSize = 0
+
+2026-12-04 18:01:01,188 INFO [long-pulling] client count 0
+
+2026-12-04 18:01:01,741 INFO groupCount = 2270, subscriberClientCount = 0, subscriberCount = 0
+
+2026-12-04 18:01:01,785 INFO toNotifyTaskSize = 0
+
+2026-12-04 18:01:01,786 INFO toClientNotifyTaskSize = 0
+
+2026-12-04 18:01:11,189 INFO [long-pulling] client count 0
+
+2026-12-04 18:01:11,742 INFO groupCount = 2270, subscriberClientCount = 0, subscriberCount = 0
+
+2026-12-04 18:01:11,786 INFO toNotifyTaskSize = 0
+
+2026-12-04 18:01:11,787 INFO toClientNotifyTaskSize = 0
+
+2026-12-04 18:01:21,189 INFO [long-pulling] client count 0
+
+2026-12-04 18:01:21,743 INFO groupCount = 2270, subscriberClientCount = 0, subscriberCount = 0
+
+2026-12-04 18:01:21,788 INFO toNotifyTaskSize = 0
+
