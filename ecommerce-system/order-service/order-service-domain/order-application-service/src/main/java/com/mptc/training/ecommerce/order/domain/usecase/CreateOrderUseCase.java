@@ -11,6 +11,7 @@ import com.mptc.training.ecommerce.order.domain.mapper.OrderDomainMapper;
 import com.mptc.training.ecommerce.order.domain.port.output.BusinessRepository;
 import com.mptc.training.ecommerce.order.domain.port.output.CustomerRepository;
 import com.mptc.training.ecommerce.order.domain.port.output.OrderRepository;
+import com.mptc.training.ecommerce.order.domain.port.output.publisher.OrderCreatedMessage;
 import com.mptc.training.ecommerce.order.domain.service.OrderDomainService;
 import com.mptc.training.ecommerce.domain.valueobject.BusinessId;
 import com.mptc.training.ecommerce.domain.valueobject.Money;
@@ -31,6 +32,7 @@ public class CreateOrderUseCase {
     private final BusinessRepository businessRepository;
     private final OrderDomainService orderDomainService;
     private final OrderDomainMapper orderDomainMapper;
+    private final OrderCreatedMessage orderCreatedMessage;
 
     public CreateOrderResult execute(CreateOrderCommand createOrderCommand) {
         log.info("executing CreateOrderUseCase: {}", createOrderCommand);
@@ -54,6 +56,8 @@ public class CreateOrderUseCase {
         if (savedOrder == null) {
             throw new OrderDomainException("Order Could not saved");
         }
+
+        orderCreatedMessage.publish(orderCreatedEvent);
 
         return new CreateOrderResult(savedOrder.getId().value());
     }

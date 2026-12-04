@@ -2,9 +2,11 @@ package com.mptc.training.ecommerce.customer.domain.dto;
 
 import lombok.Builder;
 
-@Builder
+import java.util.UUID;
+
 public record CreateCustomerCommand(
         String userId,
+        UUID customerId,
         String username,
         String familyName,
         String givenName,

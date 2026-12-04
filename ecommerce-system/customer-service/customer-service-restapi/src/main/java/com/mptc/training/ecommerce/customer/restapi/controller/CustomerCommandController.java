@@ -1,13 +1,10 @@
 package com.mptc.training.ecommerce.customer.restapi.controller;
 
 
-import com.mptc.training.ecommerce.customer.domain.dto.CreateCustomerCommand;
-import com.mptc.training.ecommerce.customer.domain.dto.CreateCustomerResult;
-import com.mptc.training.ecommerce.customer.domain.dto.DeactivateCustomerCommand;
-import com.mptc.training.ecommerce.customer.domain.dto.UpdateCustomerCommand;
-import com.mptc.training.ecommerce.customer.domain.dto.UpdateCustomerResult;
+import com.mptc.training.ecommerce.customer.domain.dto.*;
 import com.mptc.training.ecommerce.customer.domain.usecase.CreateCustomerUseCase;
 import com.mptc.training.ecommerce.customer.domain.usecase.DeactivateCustomerUseCase;
+import com.mptc.training.ecommerce.customer.domain.usecase.DeleteCustomerUseCase;
 import com.mptc.training.ecommerce.customer.domain.usecase.UpdateCustomerUseCase;
 import com.mptc.training.ecommerce.customer.restapi.dto.CustomerCreateRequest;
 import com.mptc.training.ecommerce.customer.restapi.dto.CustomerCreateResponse;
@@ -30,6 +27,7 @@ public class CustomerCommandController {
     private final CreateCustomerUseCase createCustomerUseCase;
     private final UpdateCustomerUseCase updateCustomerUseCase;
     private final DeactivateCustomerUseCase deactivateCustomerUseCase;
+    private final DeleteCustomerUseCase deleteCustomerUseCase;
 
     @PostMapping
     @ResponseStatus(HttpStatus.CREATED)
@@ -53,4 +51,10 @@ public class CustomerCommandController {
         deactivateCustomerUseCase.execute(new DeactivateCustomerCommand(customerId));
     }
 
+
+    @DeleteMapping("/{customerId}")
+    @ResponseStatus(HttpStatus.NO_CONTENT)
+    public void deleteCustomerById(@PathVariable UUID customerId){
+        deleteCustomerUseCase.execute(new DeleteCustomerCommand(customerId));
+    }
 }
