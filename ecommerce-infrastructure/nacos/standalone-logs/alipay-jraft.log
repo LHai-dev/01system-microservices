@@ -576,3 +576,5 @@ peers: "9f2226e67012:7848"
 
 2026-12-04 17:46:39,114 INFO Deleting snapshot /home/nacos/data/protocol/raft/naming_service_metadata/snapshot/snapshot_20.
 
+2026-12-04 17:46:39,117 INFO Truncated prefix logs in data path: /home/nacos/data/protocol/raft/naming_service_metadata/log from log index 21 to 21, cost 0 ms.
+

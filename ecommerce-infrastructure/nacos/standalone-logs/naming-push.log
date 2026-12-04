@@ -52,3 +52,5 @@
 
 2026-12-04 17:23:32,161 INFO [PUSH-SUCC] 5ms, all delay time 579ms, SLA 579ms, Service{namespace='dev', group='DEFAULT_GROUP', name='payment-service', ephemeral=true, revision=2}, originalSize=0, DataSize=0, target=172.20.224.1
 
+2026-12-04 17:53:34,751 INFO [PUSH-SUCC] 5ms, all delay time 600ms, SLA 600ms, Service{namespace='dev', group='DEFAULT_GROUP', name='payment-service', ephemeral=true, revision=1}, originalSize=1, DataSize=1, target=172.20.224.1
+

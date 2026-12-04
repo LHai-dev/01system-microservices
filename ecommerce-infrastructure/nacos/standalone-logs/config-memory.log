@@ -9864,3 +9864,11 @@
 
 2026-12-04 18:01:21,788 INFO toNotifyTaskSize = 0
 
+2026-12-04 18:01:21,789 INFO toClientNotifyTaskSize = 0
+
+2026-12-04 18:01:31,189 INFO [long-pulling] client count 0
+
+2026-12-04 18:01:31,742 INFO groupCount = 2270, subscriberClientCount = 0, subscriberCount = 0
+
+2026-12-04 18:01:31,788 INFO toNotifyTaskSize = 0
+

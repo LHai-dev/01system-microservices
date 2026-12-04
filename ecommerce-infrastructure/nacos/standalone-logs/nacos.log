@@ -1826,3 +1826,5 @@ ErrCode:400, ErrMsg:Skill name may only contain lowercase letters, numbers, and 
 
 2026-12-04 17:58:26,755 WARN clearConfigHistory, getBeforeStamp:2026-11-04 17:58:26.0, pageSize:1000
 
+2026-12-04 17:58:26,756 WARN history config cleaner successfully
+

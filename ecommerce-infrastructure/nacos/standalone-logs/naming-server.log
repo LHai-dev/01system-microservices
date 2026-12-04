@@ -170,3 +170,5 @@
 
 2026-12-04 17:53:34,151 INFO Client change for service Service{namespace='dev', group='DEFAULT_GROUP', name='payment-service', ephemeral=true, revision=0}, 1796378014006_172.18.0.1_49154
 
+2026-12-04 17:53:34,151 WARN [fuzzy-watch] service change matched,service key dev@@DEFAULT_GROUP@@payment-service,changed type ADD_SERVICE 
+

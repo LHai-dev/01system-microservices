@@ -68,3 +68,5 @@
 
 2026-12-04 17:18:29,360 INFO [ClientConnectionEventListenerRegistry] registry listener - RpcAckCallbackInitorOrCleaner
 
+2026-12-04 17:19:06,532 INFO nacos has been loaded, class: com.alibaba.nacos.core.remote.grpc.ConnectionGeneratorServiceImpl
+

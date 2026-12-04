@@ -41150,3 +41150,25 @@
 
 2026-12-04 18:01:24,833 INFO Out dated connection ,size=0
 
+2026-12-04 18:01:24,833 INFO Connection check task end
+
+2026-12-04 18:01:26,618 INFO ConnectionMetrics, totalCount = 8, detail = {long_connection=8, long_polling=0}
+
+2026-12-04 18:01:27,832 INFO Connection check task start
+
+2026-12-04 18:01:27,833 INFO Long connection metrics detail ,Total count =8, sdkCount=8,clusterCount=0
+
+2026-12-04 18:01:27,834 INFO Out dated connection ,size=0
+
+2026-12-04 18:01:27,834 INFO Connection check task end
+
+2026-12-04 18:01:29,617 INFO ConnectionMetrics, totalCount = 8, detail = {long_connection=8, long_polling=0}
+
+2026-12-04 18:01:30,835 INFO Connection check task start
+
+2026-12-04 18:01:30,836 INFO Long connection metrics detail ,Total count =8, sdkCount=8,clusterCount=0
+
+2026-12-04 18:01:30,836 INFO Out dated connection ,size=0
+
+2026-12-04 18:01:30,837 INFO Connection check task end
+

@@ -324,3 +324,5 @@
 
 2026-12-04 17:19:13,504 INFO No tps control rule of NAMING_DISTRO_VERIFY_FAIL found,content =null  
 
+2026-12-04 17:19:13,504 WARN Tps point for NAMING_DISTRO_VERIFY_FAIL registered, But tps control manager is no limit implementation.
+

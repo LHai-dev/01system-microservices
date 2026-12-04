@@ -243,3 +243,4 @@
 [2026-12-04T17:19:12.507+0800][gc,cpu      ] GC(12) User=0.00s Sys=0.00s Real=0.00s
 [2026-12-04T17:19:12.508+0800][gc,marking  ] GC(12) Concurrent Cleanup for Next Mark
 [2026-12-04T17:19:12.514+0800][gc,marking  ] GC(12) Concurrent Cleanup for Next Mark 6.684ms
+[2026-12-04T17:19:12.516+0800][gc          ] GC(12) Concurrent Mark Cycle 119.268ms

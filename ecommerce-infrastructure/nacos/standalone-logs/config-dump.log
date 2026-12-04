@@ -27268,3 +27268,5 @@
 
 2026-12-04 17:18:32,178 INFO [dump] remove  local disk cache,groupKey=nacos.ai.skills.bootstrap+nacos_internal+public 
 
+2026-12-04 17:18:32,179 INFO [dump] remove  local jvm cache,groupKey=nacos.ai.skills.bootstrap+nacos_internal+public 
+

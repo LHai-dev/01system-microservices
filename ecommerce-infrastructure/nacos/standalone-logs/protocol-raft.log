@@ -100,3 +100,5 @@
 
 2026-12-04 17:18:29,342 INFO This Raft event changes : RaftEvent{groupId='plugin_state', leader='null', term=null, raftClusterInfo=[9f2226e67012:7848]}
 
+2026-12-04 17:18:29,357 INFO This Raft event changes : RaftEvent{groupId='plugin_state', leader='9f2226e67012:7848', term=21, raftClusterInfo=[9f2226e67012:7848]}
+
