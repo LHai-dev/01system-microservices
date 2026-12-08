@@ -19,13 +19,3 @@
 2026-12-02 18:53:15,752|9f2226e67012|sentinel-flow|DEFAULT_GROUP|dev|null|1793785439455|pull|ok|2423356297|172.20.224.1|false|grpc
 2026-12-02 18:53:16,594|9f2226e67012|sentinel-degrade|DEFAULT_GROUP|dev|null|1793787776290|pull|ok|2421020304|172.20.224.1|false|grpc
 2026-12-02 18:53:16,607|9f2226e67012|sentinel-flow|DEFAULT_GROUP|dev|null|1793785439455|pull|ok|2423357152|172.20.224.1|false|grpc
-2026-12-04 17:18:31,882|9f2226e67012|nacos.ai.skills.bootstrap|nacos_internal|public|null|1796375911863|9f2226e67012|persist|pub|-1|725ce3743de596e331b7c7c46ff830c2
-2026-12-04 17:18:31,976|9f2226e67012|nacos.ai.skills.bootstrap|nacos_internal|public|null|1796375911863|172.18.0.2|dump|ok|112|13
-2026-12-04 17:18:32,098|9f2226e67012|nacos.ai.skills.bootstrap|nacos_internal|public|null|1796375912098|null|persist|remove|-1|null
-2026-12-04 17:18:32,179|9f2226e67012|nacos.ai.skills.bootstrap|nacos_internal|public|null|1796375912098|172.18.0.2|dump|remove-ok|81|0
-2026-12-04 17:19:06,813|9f2226e67012|order-service.yml|DEFAULT_GROUP|dev|null|1791975290163|pull|ok|4400656650|172.20.224.1|false|grpc
-2026-12-04 17:19:07,308|9f2226e67012|gateway-service.yml|DEFAULT_GROUP|dev|null|-1|pull|not-found|-1|172.20.224.1|false|grpc
-2026-12-04 17:19:12,077|9f2226e67012|sentinel-degrade|DEFAULT_GROUP|dev|null|1793787776290|pull|ok|2588175787|172.20.224.1|false|grpc
-2026-12-04 17:19:12,141|9f2226e67012|sentinel-flow|DEFAULT_GROUP|dev|null|1793785439455|pull|ok|2590512685|172.20.224.1|false|grpc
-2026-12-04 17:19:13,403|9f2226e67012|sentinel-degrade|DEFAULT_GROUP|dev|null|1793787776290|pull|ok|2588177113|172.20.224.1|false|grpc
-2026-12-04 17:19:13,415|9f2226e67012|sentinel-flow|DEFAULT_GROUP|dev|null|1793785439455|pull|ok|2590513960|172.20.224.1|false|grpc
