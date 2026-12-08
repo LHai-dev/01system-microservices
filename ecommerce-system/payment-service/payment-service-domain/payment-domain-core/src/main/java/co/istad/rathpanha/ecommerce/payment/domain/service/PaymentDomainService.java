@@ -1,12 +1,22 @@
 package co.istad.rathpanha.ecommerce.payment.domain.service;
 
+import co.istad.rathpanha.ecommerce.payment.domain.event.PaymentEvent;
 import com.mptc.training.ecommerce.domain.valueobject.PaymentStatus;
 import co.istad.rathpanha.ecommerce.payment.domain.entity.CreditEntry;
 import co.istad.rathpanha.ecommerce.payment.domain.entity.CreditHistory;
 import co.istad.rathpanha.ecommerce.payment.domain.entity.Payment;
 
-public interface PaymentDomainService {
-  CreditHistory validateAndInitiatePayment(Payment payment, CreditEntry creditEntry);
+import java.util.List;
 
-  void updatePaymentStatus(Payment payment, PaymentStatus newPaymentStatus);
+public interface PaymentDomainService {
+
+  PaymentEvent validateAndInitiatePayment(Payment payment,
+                                          CreditEntry creditEntry,
+                                          List<CreditHistory> creditHistories,
+                                          List<String> failureMessages);
+
+  PaymentEvent validateAndCancelPayment(Payment payment,
+                                        CreditEntry creditEntry,
+                                        List<CreditHistory> creditHistories,
+                                        List<String> failureMessages);
 }

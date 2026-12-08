@@ -38,3 +38,8 @@ spring:
       resourceserver:
         jwt:
           issuer-uri: "http://localhost:8888/realms/ecommerce"
+
+rocketmq:
+  name-server: localhost:9876
+  producer:
+    group: ${spring.application.name}-group

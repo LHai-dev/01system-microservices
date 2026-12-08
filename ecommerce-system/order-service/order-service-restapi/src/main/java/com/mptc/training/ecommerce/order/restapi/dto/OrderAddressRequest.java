@@ -1,5 +1,6 @@
 package com.mptc.training.ecommerce.order.restapi.dto;
 
+import com.fasterxml.jackson.annotation.JsonAlias;
 import jakarta.validation.constraints.NotNull;
 import jakarta.validation.constraints.Size;
 import lombok.Builder;
@@ -11,6 +12,7 @@ public record OrderAddressRequest(
         String street,
         @NotNull
         @Size(max = 10)
+        @JsonAlias("postalCode")
         String postCode,
         @NotNull
         @Size(max = 30)

@@ -19,7 +19,10 @@ import java.util.UUID;
 @Slf4j
 @EntityScan(basePackages = {"com.mptc.training.ecommerce.order.persistence"})
 @EnableJpaRepositories(basePackages = {"com.mptc.training.ecommerce.order.persistence"})
-@SpringBootApplication
+@SpringBootApplication(scanBasePackages = {
+        "com.mptc.training.ecommerce.order",
+        "com.mptc.training.ecommerce.rocketmq.producer"
+})
 @EnableDiscoveryClient
 public class OrderServiceApplication {
 
