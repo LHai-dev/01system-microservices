@@ -1,0 +1,96 @@
+x-service: &service
+  networks:
+    - ecommerce-net
+  restart: unless-stopped
+
+x-env: &env
+  SPRING_PROFILES_ACTIVE: dev
+  SPRING_CLOUD_NACOS_DISCOVERY_SERVER_ADDR: http://nacos:8848
+  SPRING_CLOUD_NACOS_CONFIG_SERVER_ADDR: http://nacos:8848
+
+services:
+  gateway-service:
+    <<: *service
+    build: { context: ./gateway-service, dockerfile: Dockerfile }
+    container_name: gateway-service
+    ports:
+      - "8585:8585"
+    environment:
+      <<: *env
+      SPRING_SECURITY_OAUTH2_CLIENT_PROVIDER_KEYCLOAK_ISSUER_URI: http://host.docker.internal:8888/realms/ecommerce
+
+  order-service:
+    <<: *service
+    build: { context: ./order-service, dockerfile: Dockerfile }
+    container_name: order-service
+    ports:
+      - "8550:8550"
+    environment:
+      <<: *env
+      SPRING_DATASOURCE_URL: jdbc:postgresql://ecommerce-pg:5432/db_order
+      ROCKETMQ_NAME_SERVER: rmqnamesrv:9876
+      SEATA_SERVICE_GROUPLIST_DEFAULT: seata-server:8091
+      SPRING_SECURITY_OAUTH2_RESOURCESERVER_JWT_ISSUER_URI: http://host.docker.internal:8888/realms/ecommerce
+
+  customer-service:
+    <<: *service
+    build: { context: ./customer-service, dockerfile: Dockerfile }
+    container_name: customer-service
+    ports:
+      - "8551:8551"
+    environment:
+      <<: *env
+      SPRING_DATASOURCE_URL: jdbc:postgresql://ecommerce-pg:5432/db_customer
+      SPRING_DATA_REDIS_HOST: redis
+
+  business-service:
+    <<: *service
+    build: { context: ./business-service, dockerfile: Dockerfile }
+    container_name: business-service
+    ports:
+      - "8552:8552"
+    environment:
+      <<: *env
+      SPRING_DATASOURCE_URL: jdbc:postgresql://ecommerce-pg:5432/db_business
+
+  payment-service:
+    <<: *service
+    build: { context: ./payment-service, dockerfile: Dockerfile }
+    container_name: payment-service
+    ports:
+      - "8553:8553"
+    environment:
+      <<: *env
+      SPRING_DATASOURCE_URL: jdbc:postgresql://ecommerce-pg:5432/db_payment
+      ROCKETMQ_NAME_SERVER: rmqnamesrv:9876
+
+  user-service:
+    <<: *service
+    build: { context: ./user-service, dockerfile: Dockerfile }
+    container_name: user-service
+    ports:
+      - "8554:8554"
+    environment:
+      <<: *env
+      SPRING_DATASOURCE_URL: jdbc:postgresql://ecommerce-pg:5432/db_user
+
+  notification-service:
+    <<: *service
+    build: { context: ./notification-service, dockerfile: Dockerfile }
+    container_name: notification-service
+    ports:
+      - "8555:8555"
+    environment:
+      <<: *env
+      ROCKETMQ_NAME_SERVER: rmqnamesrv:9876
+
+  redis:
+    <<: *service
+    image: redis:7-alpine
+    container_name: redis
+    ports:
+      - "6379:6379"
+
+networks:
+  ecommerce-net:
+    external: true

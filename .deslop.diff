@@ -1,0 +1,414 @@
+diff --git a/ecommerce-system/order-service/order-service-domain/order-application-service/src/main/java/com/mptc/training/ecommerce/order/domain/port/output/publisher/OrderCreatedMessage.java b/ecommerce-system/order-service/order-service-domain/order-application-service/src/main/java/com/mptc/training/ecommerce/order/domain/port/output/publisher/OrderCreatedMessagePublisher.java
+similarity index 68%
+rename from ecommerce-system/order-service/order-service-domain/order-application-service/src/main/java/com/mptc/training/ecommerce/order/domain/port/output/publisher/OrderCreatedMessage.java
+rename to ecommerce-system/order-service/order-service-domain/order-application-service/src/main/java/com/mptc/training/ecommerce/order/domain/port/output/publisher/OrderCreatedMessagePublisher.java
+index 00f6757..97b634c 100644
+--- a/ecommerce-system/order-service/order-service-domain/order-application-service/src/main/java/com/mptc/training/ecommerce/order/domain/port/output/publisher/OrderCreatedMessage.java
++++ b/ecommerce-system/order-service/order-service-domain/order-application-service/src/main/java/com/mptc/training/ecommerce/order/domain/port/output/publisher/OrderCreatedMessagePublisher.java
+@@ -3,5 +3,7 @@ package com.mptc.training.ecommerce.order.domain.port.output.publisher;
+ import com.mptc.training.ecommerce.domain.event.publisher.DomainEventPublisher;
+ import com.mptc.training.ecommerce.order.domain.event.OrderCreatedEvent;
+ 
+-public interface OrderCreatedMessage extends DomainEventPublisher<OrderCreatedEvent> {
+-}
++public interface OrderCreatedMessagePublisher
++        extends DomainEventPublisher<OrderCreatedEvent> {
++
++}
+\ No newline at end of file
+diff --git a/ecommerce-system/order-service/order-service-domain/order-application-service/src/main/java/com/mptc/training/ecommerce/order/domain/usecase/CancelOrderPaymentUseCase.java b/ecommerce-system/order-service/order-service-domain/order-application-service/src/main/java/com/mptc/training/ecommerce/order/domain/usecase/CancelOrderPaymentUseCase.java
+index 0253d9c..f0b6f2b 100644
+--- a/ecommerce-system/order-service/order-service-domain/order-application-service/src/main/java/com/mptc/training/ecommerce/order/domain/usecase/CancelOrderPaymentUseCase.java
++++ b/ecommerce-system/order-service/order-service-domain/order-application-service/src/main/java/com/mptc/training/ecommerce/order/domain/usecase/CancelOrderPaymentUseCase.java
+@@ -8,27 +8,25 @@ import com.mptc.training.ecommerce.order.domain.exception.OrderDomainException;
+ import com.mptc.training.ecommerce.order.domain.port.output.OrderRepository;
+ import com.mptc.training.ecommerce.order.domain.service.OrderDomainService;
+ import lombok.RequiredArgsConstructor;
++import lombok.extern.slf4j.Slf4j;
+ import org.springframework.stereotype.Component;
+ 
+ import java.util.UUID;
+-
+ @Component
++@Slf4j
+ @RequiredArgsConstructor
+ public class CancelOrderPaymentUseCase {
+ 
+     private final OrderRepository orderRepository;
+     private final OrderDomainService orderDomainService;
+ 
+-    public void execute(CancelOrderPaymentCommand command) {
+-        OrderId orderId = new OrderId(UUID.fromString(command.orderId()));
+-        Order order = orderRepository.findById(orderId)
+-                .orElseThrow(() -> new OrderDomainException("Order could not be found: " + orderId.value()));
+-        OrderStatus previousStatus = order.getOrderStatus();
+-        if (previousStatus == OrderStatus.CANCELLED) {
+-            return;
+-        }
+-
+-        orderDomainService.cancelOrder(order, command.failureMessages());
+-        orderRepository.updatePaymentState(order, previousStatus);
++    public void execute(CancelOrderPaymentCommand cancelOrderPaymentCommand) {
++        log.info("Cancel order payment: {}", cancelOrderPaymentCommand);
++        Order order = orderRepository.findById(new OrderId(UUID.fromString(cancelOrderPaymentCommand.orderId())))
++                .orElseThrow(() -> new OrderDomainException("Order could not be found!"));
++        orderDomainService.cancelOrder(order, cancelOrderPaymentCommand.failureMessages());
++        orderRepository.saveOrder(order);
++        log.info("Order with id: {} is cancelled", order.getId().value());
+     }
+-}
++
++}
+\ No newline at end of file
+diff --git a/ecommerce-system/order-service/order-service-domain/order-application-service/src/main/java/com/mptc/training/ecommerce/order/domain/usecase/CreateOrderUseCase.java b/ecommerce-system/order-service/order-service-domain/order-application-service/src/main/java/com/mptc/training/ecommerce/order/domain/usecase/CreateOrderUseCase.java
+index 2f7fdbb..ba0bd70 100644
+--- a/ecommerce-system/order-service/order-service-domain/order-application-service/src/main/java/com/mptc/training/ecommerce/order/domain/usecase/CreateOrderUseCase.java
++++ b/ecommerce-system/order-service/order-service-domain/order-application-service/src/main/java/com/mptc/training/ecommerce/order/domain/usecase/CreateOrderUseCase.java
+@@ -11,7 +11,7 @@ import com.mptc.training.ecommerce.order.domain.mapper.OrderDomainMapper;
+ import com.mptc.training.ecommerce.order.domain.port.output.BusinessRepository;
+ import com.mptc.training.ecommerce.order.domain.port.output.CustomerRepository;
+ import com.mptc.training.ecommerce.order.domain.port.output.OrderRepository;
+-import com.mptc.training.ecommerce.order.domain.port.output.publisher.OrderCreatedMessage;
++import com.mptc.training.ecommerce.order.domain.port.output.publisher.OrderCreatedMessagePublisher;
+ import com.mptc.training.ecommerce.order.domain.service.OrderDomainService;
+ import com.mptc.training.ecommerce.domain.valueobject.BusinessId;
+ import com.mptc.training.ecommerce.domain.valueobject.Money;
+@@ -32,7 +32,7 @@ public class CreateOrderUseCase {
+     private final BusinessRepository businessRepository;
+     private final OrderDomainService orderDomainService;
+     private final OrderDomainMapper orderDomainMapper;
+-    private final OrderCreatedMessage orderCreatedMessage;
++    private final OrderCreatedMessagePublisher orderCreatedMessage;
+ 
+     public CreateOrderResult execute(CreateOrderCommand createOrderCommand) {
+         log.info("executing CreateOrderUseCase: {}", createOrderCommand);
+diff --git a/ecommerce-system/order-service/order-service-main/pom.xml b/ecommerce-system/order-service/order-service-main/pom.xml
+index 08498a5..8a67552 100644
+--- a/ecommerce-system/order-service/order-service-main/pom.xml
++++ b/ecommerce-system/order-service/order-service-main/pom.xml
+@@ -25,6 +25,16 @@
+             <groupId>org.springframework.boot</groupId>
+             <artifactId>spring-boot-starter-security-oauth2-resource-server</artifactId>
+         </dependency>
++        <dependency>
++            <groupId>com.alibaba.cloud</groupId>
++            <artifactId>spring-cloud-starter-alibaba-seata</artifactId>
++        </dependency>
++        <!-- Seata brings ANTLR 4.8. Match the parser runtime used by Spring Data JPA and Hibernate. -->
++        <dependency>
++            <groupId>org.antlr</groupId>
++            <artifactId>antlr4-runtime</artifactId>
++            <version>4.13.2</version>
++        </dependency>
+ 
+         <dependency>
+             <groupId>org.postgresql</groupId>
+@@ -83,4 +93,4 @@
+         </plugins>
+     </build>
+ 
+-</project>
+\ No newline at end of file
++</project>
+diff --git a/ecommerce-system/order-service/order-service-main/src/main/java/com/mptc/training/ecommerce/order/OrderServiceApplication.java b/ecommerce-system/order-service/order-service-main/src/main/java/com/mptc/training/ecommerce/order/OrderServiceApplication.java
+index d643ecb..534032d 100644
+--- a/ecommerce-system/order-service/order-service-main/src/main/java/com/mptc/training/ecommerce/order/OrderServiceApplication.java
++++ b/ecommerce-system/order-service/order-service-main/src/main/java/com/mptc/training/ecommerce/order/OrderServiceApplication.java
+@@ -30,25 +30,25 @@ public class OrderServiceApplication {
+         SpringApplication.run(OrderServiceApplication.class, args);
+     }
+ 
+-    @Bean
+-    CommandLineRunner seedDatabase(CustomerJpaRepository customerRepository, BusinessJpaRepository businessRepository) {
+-        return args -> {
+-            CustomerEntity customer = new CustomerEntity();
+-            customer.setId(UUID.randomUUID());
+-            customer.setFamilyName("John");
+-            customer.setGivenName("Cena");
+-            customer.setUsername("johncena");
+-            customerRepository.save(customer);
+-
+-            BusinessEntity business = new BusinessEntity();
+-            business.setBusinessId(UUID.randomUUID());
+-            business.setProductId(UUID.randomUUID());
+-            business.setBusinessActive(true);
+-            business.setProductName("iPhone 18 Pro Max");
+-            business.setProductPrice(new BigDecimal("2000"));
+-            businessRepository.save(business);
+-
+-            log.info("Seeded customerId={}, businessId={}, productId={}", customer.getId(), business.getBusinessId(), business.getProductId());
+-        };
+-    }
++//    @Bean
++//    CommandLineRunner seedDatabase(CustomerJpaRepository customerRepository, BusinessJpaRepository businessRepository) {
++//        return args -> {
++//            CustomerEntity customer = new CustomerEntity();
++//            customer.setId(UUID.randomUUID());
++//            customer.setFamilyName("John");
++//            customer.setGivenName("Cena");
++//            customer.setUsername("johncena");
++//            customerRepository.save(customer);
++//
++//            BusinessEntity business = new BusinessEntity();
++//            business.setBusinessId(UUID.randomUUID());
++//            business.setProductId(UUID.randomUUID());
++//            business.setBusinessActive(true);
++//            business.setProductName("iPhone 18 Pro Max");
++//            business.setProductPrice(new BigDecimal("2000"));
++//            businessRepository.save(business);
++//
++//            log.info("Seeded customerId={}, businessId={}, productId={}", customer.getId(), business.getBusinessId(), business.getProductId());
++//        };
++//    }
+ }
+diff --git a/ecommerce-system/order-service/order-service-main/src/main/resources/application.yaml b/ecommerce-system/order-service/order-service-main/src/main/resources/application.yaml
+index 200ff8e..5b0db41 100644
+--- a/ecommerce-system/order-service/order-service-main/src/main/resources/application.yaml
++++ b/ecommerce-system/order-service/order-service-main/src/main/resources/application.yaml
+@@ -43,3 +43,21 @@ rocketmq:
+   name-server: localhost:9876
+   producer:
+     group: ${spring.application.name}-group
++seata:
++  application-id: ${spring.application.name}
++  enabled: true
++  tx-service-group: ${spring.application.name}-tx-group
++  enable-auto-data-source-proxy: false
++  config:
++    type: file
++    file:
++      name: file.conf
++  client:
++      rm:
++        saga-json-parser: jackson
++  service:
++    vgroup-mapping:
++      ${spring.application.name}-tx-group: default
++    grouplist:
++      default: 127.0.0.1:8091
++    disable-global-transaction: true
+\ No newline at end of file
+diff --git a/ecommerce-system/order-service/order-service-messaging/pom.xml b/ecommerce-system/order-service/order-service-messaging/pom.xml
+index 4ea6660..0ff3aca 100644
+--- a/ecommerce-system/order-service/order-service-messaging/pom.xml
++++ b/ecommerce-system/order-service/order-service-messaging/pom.xml
+@@ -17,6 +17,10 @@
+             <artifactId>order-application-service</artifactId>
+             <version>0.0.1-SNAPSHOT</version>
+         </dependency>
++        <dependency>
++            <groupId>com.mptc.training</groupId>
++            <artifactId>common-rocketmq</artifactId>
++        </dependency>
+         <dependency>
+             <groupId>com.mptc.training</groupId>
+             <artifactId>common-rocketmq</artifactId>
+diff --git a/ecommerce-system/order-service/order-service-messaging/src/main/java/com/mptc/training/ecommerce/order/messaging/listener/PaymentResponseRocketMQListener.java b/ecommerce-system/order-service/order-service-messaging/src/main/java/com/mptc/training/ecommerce/order/messaging/listener/PaymentResponseRocketMQListener.java
+new file mode 100644
+index 0000000..bb96dde
+--- /dev/null
++++ b/ecommerce-system/order-service/order-service-messaging/src/main/java/com/mptc/training/ecommerce/order/messaging/listener/PaymentResponseRocketMQListener.java
+@@ -0,0 +1,53 @@
++package com.mptc.training.ecommerce.order.messaging.listener;
++
++import com.mptc.training.ecommerce.order.domain.usecase.CancelOrderPaymentUseCase;
++import com.mptc.training.ecommerce.order.domain.usecase.CompleteOrderPaymentUseCase;
++import com.mptc.training.ecommerce.order.messaging.mapper.OrderMessagingMapper;
++import com.mptc.training.ecommerce.rocketmq.consumer.RocketMQConsumer;
++import com.mptc.training.ecommerce.rocketmq.model.PaymentResponseModel;
++import lombok.extern.slf4j.Slf4j;
++import org.apache.rocketmq.spring.annotation.RocketMQMessageListener;
++import org.springframework.messaging.Message;
++import org.springframework.stereotype.Component;
++import tools.jackson.databind.json.JsonMapper;
++
++@RocketMQMessageListener(
++        topic = "ecommerce_payment",
++        consumerGroup = "${spring.application.name}"
++)
++@Component
++@Slf4j
++public class PaymentResponseRocketMQListener extends RocketMQConsumer<PaymentResponseModel> {
++
++    private final CompleteOrderPaymentUseCase completeOrderPaymentUseCase;
++    private final CancelOrderPaymentUseCase cancelOrderPaymentUseCase;
++    private final OrderMessagingMapper orderMessagingMapper;
++
++    protected PaymentResponseRocketMQListener(JsonMapper jsonMapper,
++                                              CompleteOrderPaymentUseCase completeOrderPaymentUseCase,
++                                              OrderMessagingMapper orderMessagingMapper,
++                                              CancelOrderPaymentUseCase cancelOrderPaymentUseCase) {
++        super(jsonMapper);
++        this.completeOrderPaymentUseCase = completeOrderPaymentUseCase;
++        this.orderMessagingMapper = orderMessagingMapper;
++        this.cancelOrderPaymentUseCase = cancelOrderPaymentUseCase;
++    }
++
++    @Override
++    protected void handle(Message<PaymentResponseModel> message) {
++        PaymentResponseModel paymentResponseModel = message.getPayload();
++        log.info("Payment response received: {}", paymentResponseModel);
++        switch (paymentResponseModel.paymentStatus()) {
++            case COMPLETED -> completeOrderPaymentUseCase.execute(
++                    orderMessagingMapper.paymentResponseModelToCompleteOrderPaymentCommand(
++                            paymentResponseModel
++                    )
++            );
++            case CANCELLED, FAILED -> cancelOrderPaymentUseCase.execute(
++                    orderMessagingMapper.paymentResponseModelToCancelOrderPaymentCommand(
++                            paymentResponseModel
++                    )
++            );
++        }
++    }
++}
+\ No newline at end of file
+diff --git a/ecommerce-system/order-service/order-service-messaging/src/main/java/com/mptc/training/ecommerce/order/messaging/mapper/OrderMessagingMapper.java b/ecommerce-system/order-service/order-service-messaging/src/main/java/com/mptc/training/ecommerce/order/messaging/mapper/OrderMessagingMapper.java
+new file mode 100644
+index 0000000..345d53f
+--- /dev/null
++++ b/ecommerce-system/order-service/order-service-messaging/src/main/java/com/mptc/training/ecommerce/order/messaging/mapper/OrderMessagingMapper.java
+@@ -0,0 +1,17 @@
++package com.mptc.training.ecommerce.order.messaging.mapper;
++import com.mptc.training.ecommerce.order.domain.dto.CancelOrderPaymentCommand;
++import com.mptc.training.ecommerce.order.domain.dto.CompleteOrderPaymentCommand;
++import com.mptc.training.ecommerce.rocketmq.model.PaymentResponseModel;
++import org.mapstruct.Mapper;
++
++@Mapper(componentModel = "spring")
++public interface OrderMessagingMapper {
++
++    CompleteOrderPaymentCommand paymentResponseModelToCompleteOrderPaymentCommand(
++            PaymentResponseModel paymentResponseModel
++    );
++
++    CancelOrderPaymentCommand paymentResponseModelToCancelOrderPaymentCommand(
++            PaymentResponseModel paymentResponseModel
++    );
++}
+\ No newline at end of file
+diff --git a/ecommerce-system/order-service/order-service-messaging/src/main/java/com/mptc/training/ecommerce/order/messaging/publisher/OrderCreatedRocketMQPublisher.java b/ecommerce-system/order-service/order-service-messaging/src/main/java/com/mptc/training/ecommerce/order/messaging/publisher/OrderCreatedRocketMQPublisher.java
+index b111f4f..384f0f8 100644
+--- a/ecommerce-system/order-service/order-service-messaging/src/main/java/com/mptc/training/ecommerce/order/messaging/publisher/OrderCreatedRocketMQPublisher.java
++++ b/ecommerce-system/order-service/order-service-messaging/src/main/java/com/mptc/training/ecommerce/order/messaging/publisher/OrderCreatedRocketMQPublisher.java
+@@ -1,7 +1,7 @@
+ package com.mptc.training.ecommerce.order.messaging.publisher;
+ 
+ import com.mptc.training.ecommerce.order.domain.event.OrderCreatedEvent;
+-import com.mptc.training.ecommerce.order.domain.port.output.publisher.OrderCreatedMessage;
++import com.mptc.training.ecommerce.order.domain.port.output.publisher.OrderCreatedMessagePublisher;
+ import com.mptc.training.ecommerce.rocketmq.model.PaymentOrderStatus;
+ import com.mptc.training.ecommerce.rocketmq.model.PaymentRequestModel;
+ import com.mptc.training.ecommerce.rocketmq.producer.RocketMQProducer;
+@@ -11,11 +11,10 @@ import org.apache.rocketmq.common.message.MessageConst;
+ import org.springframework.messaging.Message;
+ import org.springframework.messaging.support.MessageBuilder;
+ import org.springframework.stereotype.Component;
+-
+ @Slf4j
+ @Component
+ @RequiredArgsConstructor
+-public class OrderCreatedRocketMQPublisher implements OrderCreatedMessage {
++public class OrderCreatedRocketMQPublisher implements OrderCreatedMessagePublisher {
+ 
+     private final RocketMQProducer rocketMQProducer;
+ 
+@@ -39,4 +38,4 @@ public class OrderCreatedRocketMQPublisher implements OrderCreatedMessage {
+ 
+         rocketMQProducer.send("ecommerce_order", "created", message);
+     }
+-}
++}
+\ No newline at end of file
+diff --git a/ecommerce-system/order-service/order-service-persistence/src/main/java/com/mptc/training/ecommerce/order/persistence/adapter/OrderRepositoryAdapter.java b/ecommerce-system/order-service/order-service-persistence/src/main/java/com/mptc/training/ecommerce/order/persistence/adapter/OrderRepositoryAdapter.java
+index 3ef3722..037baff 100644
+--- a/ecommerce-system/order-service/order-service-persistence/src/main/java/com/mptc/training/ecommerce/order/persistence/adapter/OrderRepositoryAdapter.java
++++ b/ecommerce-system/order-service/order-service-persistence/src/main/java/com/mptc/training/ecommerce/order/persistence/adapter/OrderRepositoryAdapter.java
+@@ -19,31 +19,31 @@ import java.util.Optional;
+ public class OrderRepositoryAdapter implements OrderRepository {
+ 
+     private final OrderJpaRepository orderJpaRepository;
+-    private final OrderPersistenceMapper orderMapper;
++    private final OrderPersistenceMapper orderPersistenceMapper;
+ 
+     @Override
+-    @Transactional(readOnly = true)
+-    public Optional<Order> findById(OrderId orderId) {
+-        return orderJpaRepository.findById(orderId.value()).map(orderMapper::orderEntityToOrder);
++    public Order saveOrder(Order order) {
++        // Map Order to OrderEntity
++        OrderEntity orderEntity = orderPersistenceMapper.orderToOrderEntity(order);
++
++        orderEntity.getOrderAddress().setOrder(orderEntity);
++        orderEntity.getItems()
++                .forEach(orderItemEntity -> orderItemEntity.setOrder(orderEntity));
++
++        // Save into database
++        OrderEntity savedOrderEntity = orderJpaRepository.save(orderEntity);
++        // Map OrderEntity to Order
++        return orderPersistenceMapper.orderEntityToOrder(savedOrderEntity);
+     }
+ 
+     @Override
+-    public void updatePaymentState(Order order, OrderStatus previousStatus) {
+-        int updated = orderJpaRepository.updatePaymentState(order.getId().value(), previousStatus,
+-                order.getOrderStatus(), orderMapper.mapFailureMessages(order.getFailureMessages()));
+-        if (updated == 0) {
+-            throw new OrderDomainException("Order status changed concurrently: " + order.getId().value());
+-        }
++    public Optional<Order> findById(OrderId orderId) {
++        return orderJpaRepository.findById(orderId.value())
++                .map(orderPersistenceMapper::orderEntityToOrder);
+     }
+ 
+     @Override
+-    public Order saveOrder(Order order) {
+-        OrderEntity orderEntity = orderMapper.orderToOrderEntity(order);
+-
+-        // Back-references must be set before save: order is part of OrderItemEntity's composite id.
+-        orderEntity.getOrderAddress().setOrder(orderEntity);
+-        orderEntity.getItems().forEach(orderItemEntity -> orderItemEntity.setOrder(orderEntity));
++    public void updatePaymentState(Order order, OrderStatus previousStatus) {
+ 
+-        return orderMapper.orderEntityToOrder(orderJpaRepository.save(orderEntity));
+     }
+ }
+\ No newline at end of file
+diff --git a/ecommerce-system/user-service/user-service-main/pom.xml b/ecommerce-system/user-service/user-service-main/pom.xml
+index 1cde890..74966f2 100644
+--- a/ecommerce-system/user-service/user-service-main/pom.xml
++++ b/ecommerce-system/user-service/user-service-main/pom.xml
+@@ -23,7 +23,16 @@
+             <groupId>com.mptc.training</groupId>
+             <artifactId>user-service-controller</artifactId>
+         </dependency>
++        <dependency>
++            <groupId>org.springframework.boot</groupId>
++            <artifactId>spring-boot-starter-actuator</artifactId>
++        </dependency>
+ 
++        <dependency>
++            <groupId>io.micrometer</groupId>
++            <artifactId>micrometer-registry-prometheus</artifactId>
++            <scope>runtime</scope>
++        </dependency>
+         <dependency>
+             <groupId>org.springdoc</groupId>
+             <artifactId>springdoc-openapi-starter-webmvc-api</artifactId>
+diff --git a/ecommerce-system/user-service/user-service-main/src/main/resources/application.yaml b/ecommerce-system/user-service/user-service-main/src/main/resources/application.yaml
+index 5d83834..cc7d6b7 100644
+--- a/ecommerce-system/user-service/user-service-main/src/main/resources/application.yaml
++++ b/ecommerce-system/user-service/user-service-main/src/main/resources/application.yaml
+@@ -38,4 +38,9 @@ spring:
+     show-sql: true
+     properties:
+       hibernate:
+-        format_sql: true
+\ No newline at end of file
++        format_sql: true
++management:
++  endpoints:
++    web:
++      exposure:
++        include: "*"
+\ No newline at end of file

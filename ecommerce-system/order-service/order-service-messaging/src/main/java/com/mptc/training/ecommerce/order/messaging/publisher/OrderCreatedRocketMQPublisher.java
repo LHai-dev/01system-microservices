@@ -1,7 +1,7 @@
 package com.mptc.training.ecommerce.order.messaging.publisher;
 
 import com.mptc.training.ecommerce.order.domain.event.OrderCreatedEvent;
-import com.mptc.training.ecommerce.order.domain.port.output.publisher.OrderCreatedMessage;
+import com.mptc.training.ecommerce.order.domain.port.output.publisher.OrderCreatedMessagePublisher;
 import com.mptc.training.ecommerce.rocketmq.model.PaymentOrderStatus;
 import com.mptc.training.ecommerce.rocketmq.model.PaymentRequestModel;
 import com.mptc.training.ecommerce.rocketmq.producer.RocketMQProducer;
@@ -15,7 +15,7 @@ import org.springframework.stereotype.Component;
 @Slf4j
 @Component
 @RequiredArgsConstructor
-public class OrderCreatedRocketMQPublisher implements OrderCreatedMessage {
+public class OrderCreatedRocketMQPublisher implements OrderCreatedMessagePublisher {
 
     private final RocketMQProducer rocketMQProducer;
 
@@ -24,7 +24,6 @@ public class OrderCreatedRocketMQPublisher implements OrderCreatedMessage {
         String orderId = domainEvent.getOrder().getId().value().toString();
         log.info("Order created event published: {}", orderId);
 
-        // Map domain event (OrderCreatedEvent) to contract model (PaymentRequestModel)
         PaymentRequestModel paymentRequestModel = PaymentRequestModel.builder()
                 .orderId(orderId)
                 .customerId(domainEvent.getOrder().getCustomerId().value().toString())

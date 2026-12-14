@@ -1,0 +1,16 @@
+2026-12-02 18:15:18,561 DEBUG auth start, request: GET /v3/console/core/namespace/list
+
+2026-12-02 18:15:18,577 DEBUG API is identity only, skip validate authority, request: GET /v3/console/core/namespace/list
+
+2026-12-02 18:15:18,868 DEBUG auth start, request: GET /v3/console/ai/skills/list
+
+2026-12-02 18:15:18,869 DEBUG auth permission: Permission{resource='Resource{namespaceId='public', group='DEFAULT_GROUP', name='', type='ai', properties={aiType=skill, action=r}}', action='r'}, nacosUser: NacosUser{token='eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJuYWNvcyIsImV4cCI6MTc5NjIyNDUxOH0.rvvHY4XEoH2c5KN-Vefw-YxjF4iG9MKHDL3kvx6L6dU', globalAdmin=false}
+
+2026-12-02 18:15:20,884 DEBUG auth start, request: GET /v3/console/cs/config/list
+
+2026-12-02 18:15:20,886 DEBUG auth permission: Permission{resource='Resource{namespaceId='public', group='', name='', type='config', properties={action=r}}', action='r'}, nacosUser: NacosUser{token='eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJuYWNvcyIsImV4cCI6MTc5NjIyNDUxOH0.rvvHY4XEoH2c5KN-Vefw-YxjF4iG9MKHDL3kvx6L6dU', globalAdmin=false}
+
+2026-12-02 18:15:23,739 DEBUG auth start, request: GET /v3/console/cs/config/list
+
+2026-12-02 18:15:23,740 DEBUG auth permission: Permission{resource='Resource{namespaceId='dev', group='', name='', type='config', properties={action=r}}', action='r'}, nacosUser: NacosUser{token='eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJuYWNvcyIsImV4cCI6MTc5NjIyNDUxOH0.rvvHY4XEoH2c5KN-Vefw-YxjF4iG9MKHDL3kvx6L6dU', globalAdmin=false}
+

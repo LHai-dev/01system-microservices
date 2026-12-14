@@ -1,0 +1,146 @@
+2026-12-11 18:45:44,933 INFO [SelectorManager] Load SelectorContextBuilder(class com.alibaba.nacos.naming.selector.context.CmdbSelectorContextBuilder) contextType(CMDB) successfully.
+
+2026-12-11 18:45:44,933 INFO [SelectorManager] Load SelectorContextBuilder(class com.alibaba.nacos.naming.selector.context.NoneSelectorContextBuilder) contextType(NONE) successfully.
+
+2026-12-11 18:45:44,934 INFO [SelectorManager] Load Selector(class com.alibaba.nacos.naming.selector.LabelSelector) type(label) contextType(CMDB) successfully.
+
+2026-12-11 18:45:44,934 INFO [SelectorManager] Load Selector(class com.alibaba.nacos.naming.selector.NoneSelector) type(none) contextType(NONE) successfully.
+
+2026-12-11 18:48:26,975 INFO [NamingServerHttpClientManager] Start destroying HTTP-Client
+
+2026-12-11 18:48:26,980 INFO [NamingServerHttpClientManager] Completed destruction of HTTP-Client
+
+2026-12-11 18:48:41,280 INFO [SelectorManager] Load SelectorContextBuilder(class com.alibaba.nacos.naming.selector.context.CmdbSelectorContextBuilder) contextType(CMDB) successfully.
+
+2026-12-11 18:48:41,280 INFO [SelectorManager] Load SelectorContextBuilder(class com.alibaba.nacos.naming.selector.context.NoneSelectorContextBuilder) contextType(NONE) successfully.
+
+2026-12-11 18:48:41,282 INFO [SelectorManager] Load Selector(class com.alibaba.nacos.naming.selector.LabelSelector) type(label) contextType(CMDB) successfully.
+
+2026-12-11 18:48:41,282 INFO [SelectorManager] Load Selector(class com.alibaba.nacos.naming.selector.NoneSelector) type(none) contextType(NONE) successfully.
+
+2026-12-11 18:49:06,453 INFO Client connection 1796986145995_172.19.0.7_42608 connect
+
+2026-12-11 18:49:06,634 INFO Client change for service Service{namespace='dev', group='DEFAULT_GROUP', name='user-service', ephemeral=true, revision=0}, 1796986145995_172.19.0.7_42608
+
+2026-12-11 18:49:06,639 WARN [fuzzy-watch] service change matched,service key dev@@DEFAULT_GROUP@@user-service,changed type ADD_SERVICE 
+
+2026-12-11 18:49:51,952 INFO Client connection 1796986191896_172.19.0.1_51712 connect
+
+2026-12-11 18:49:51,969 INFO Client change for service Service{namespace='dev', group='DEFAULT_GROUP', name='gateway-service', ephemeral=true, revision=0}, 1796986191896_172.19.0.1_51712
+
+2026-12-11 18:49:51,969 WARN [fuzzy-watch] service change matched,service key dev@@DEFAULT_GROUP@@gateway-service,changed type ADD_SERVICE 
+
+2026-12-11 18:51:05,109 INFO Client remove for service Service{namespace='dev', group='DEFAULT_GROUP', name='user-service', ephemeral=true, revision=1}, 1796986145995_172.19.0.7_42608
+
+2026-12-11 18:51:05,110 WARN [fuzzy-watch] service change matched,service key dev@@DEFAULT_GROUP@@user-service,changed type DELETE_SERVICE 
+
+2026-12-11 18:51:05,131 INFO Client connection 1796986145995_172.19.0.7_42608 disconnect, remove instances and subscribers
+
+2026-12-11 18:51:19,338 INFO Client connection 1796986279235_172.19.0.7_48398 connect
+
+2026-12-11 18:51:19,384 INFO Client change for service Service{namespace='dev', group='DEFAULT_GROUP', name='user-service', ephemeral=true, revision=2}, 1796986279235_172.19.0.7_48398
+
+2026-12-11 18:51:19,384 WARN [fuzzy-watch] service change matched,service key dev@@DEFAULT_GROUP@@user-service,changed type ADD_SERVICE 
+
+2026-12-11 18:53:18,926 INFO Client remove for service Service{namespace='dev', group='DEFAULT_GROUP', name='user-service', ephemeral=true, revision=3}, 1796986279235_172.19.0.7_48398
+
+2026-12-11 18:53:18,927 WARN [fuzzy-watch] service change matched,service key dev@@DEFAULT_GROUP@@user-service,changed type DELETE_SERVICE 
+
+2026-12-11 18:53:18,942 INFO Client connection 1796986279235_172.19.0.7_48398 disconnect, remove instances and subscribers
+
+2026-12-11 18:53:32,421 INFO Client connection 1796986412410_172.19.0.7_46802 connect
+
+2026-12-11 18:53:32,448 INFO Client change for service Service{namespace='dev', group='DEFAULT_GROUP', name='user-service', ephemeral=true, revision=4}, 1796986412410_172.19.0.7_46802
+
+2026-12-11 18:53:32,449 WARN [fuzzy-watch] service change matched,service key dev@@DEFAULT_GROUP@@user-service,changed type ADD_SERVICE 
+
+2026-12-11 18:56:14,402 INFO [NamingServerHttpClientManager] Start destroying HTTP-Client
+
+2026-12-11 18:56:14,410 INFO [NamingServerHttpClientManager] Completed destruction of HTTP-Client
+
+2026-12-11 18:56:14,448 INFO Client connection 1796986412410_172.19.0.7_46802 disconnect, remove instances and subscribers
+
+2026-12-11 18:56:14,449 WARN [fuzzy-watch] service change matched,service key dev@@DEFAULT_GROUP@@user-service,changed type DELETE_SERVICE 
+
+2026-12-11 18:56:14,460 INFO Client connection 1796986191896_172.19.0.1_51712 disconnect, remove instances and subscribers
+
+2026-12-11 18:56:31,288 INFO [SelectorManager] Load SelectorContextBuilder(class com.alibaba.nacos.naming.selector.context.CmdbSelectorContextBuilder) contextType(CMDB) successfully.
+
+2026-12-11 18:56:31,288 INFO [SelectorManager] Load SelectorContextBuilder(class com.alibaba.nacos.naming.selector.context.NoneSelectorContextBuilder) contextType(NONE) successfully.
+
+2026-12-11 18:56:31,290 INFO [SelectorManager] Load Selector(class com.alibaba.nacos.naming.selector.LabelSelector) type(label) contextType(CMDB) successfully.
+
+2026-12-11 18:56:31,290 INFO [SelectorManager] Load Selector(class com.alibaba.nacos.naming.selector.NoneSelector) type(none) contextType(NONE) successfully.
+
+2026-12-11 18:56:36,120 INFO Client connection 1796986595823_172.18.0.1_44588 connect
+
+2026-12-11 18:56:37,042 INFO Client change for service Service{namespace='dev', group='DEFAULT_GROUP', name='gateway-service', ephemeral=true, revision=0}, 1796986595823_172.18.0.1_44588
+
+2026-12-11 18:56:37,052 WARN [fuzzy-watch] service change matched,service key dev@@DEFAULT_GROUP@@gateway-service,changed type ADD_SERVICE 
+
+2026-12-11 18:57:34,550 INFO [NamingServerHttpClientManager] Start destroying HTTP-Client
+
+2026-12-11 18:57:34,555 INFO [NamingServerHttpClientManager] Completed destruction of HTTP-Client
+
+2026-12-11 18:57:34,622 INFO Client connection 1796986595823_172.18.0.1_44588 disconnect, remove instances and subscribers
+
+2026-12-11 18:57:34,628 WARN [fuzzy-watch] service change matched,service key dev@@DEFAULT_GROUP@@gateway-service,changed type DELETE_SERVICE 
+
+2026-12-11 18:57:50,509 INFO [SelectorManager] Load SelectorContextBuilder(class com.alibaba.nacos.naming.selector.context.CmdbSelectorContextBuilder) contextType(CMDB) successfully.
+
+2026-12-11 18:57:50,509 INFO [SelectorManager] Load SelectorContextBuilder(class com.alibaba.nacos.naming.selector.context.NoneSelectorContextBuilder) contextType(NONE) successfully.
+
+2026-12-11 18:57:50,511 INFO [SelectorManager] Load Selector(class com.alibaba.nacos.naming.selector.LabelSelector) type(label) contextType(CMDB) successfully.
+
+2026-12-11 18:57:50,512 INFO [SelectorManager] Load Selector(class com.alibaba.nacos.naming.selector.NoneSelector) type(none) contextType(NONE) successfully.
+
+2026-12-11 18:57:56,002 INFO Client connection 1796986675839_172.19.0.1_43632 connect
+
+2026-12-11 18:57:57,282 INFO Client connection 1796986677253_172.19.0.7_34404 connect
+
+2026-12-11 18:57:58,166 INFO Client change for service Service{namespace='dev', group='DEFAULT_GROUP', name='gateway-service', ephemeral=true, revision=0}, 1796986675839_172.19.0.1_43632
+
+2026-12-11 18:57:58,173 WARN [fuzzy-watch] service change matched,service key dev@@DEFAULT_GROUP@@gateway-service,changed type ADD_SERVICE 
+
+2026-12-11 18:57:59,414 INFO Client change for service Service{namespace='dev', group='DEFAULT_GROUP', name='user-service', ephemeral=true, revision=0}, 1796986677253_172.19.0.7_34404
+
+2026-12-11 18:57:59,415 WARN [fuzzy-watch] service change matched,service key dev@@DEFAULT_GROUP@@user-service,changed type ADD_SERVICE 
+
+2026-12-11 19:00:18,714 INFO Client remove for service Service{namespace='dev', group='DEFAULT_GROUP', name='user-service', ephemeral=true, revision=1}, 1796986677253_172.19.0.7_34404
+
+2026-12-11 19:00:18,715 WARN [fuzzy-watch] service change matched,service key dev@@DEFAULT_GROUP@@user-service,changed type DELETE_SERVICE 
+
+2026-12-11 19:00:18,734 INFO Client connection 1796986677253_172.19.0.7_34404 disconnect, remove instances and subscribers
+
+2026-12-11 19:00:35,381 INFO Client connection 1796986835369_172.19.0.7_54372 connect
+
+2026-12-11 19:00:35,407 INFO Client change for service Service{namespace='dev', group='DEFAULT_GROUP', name='user-service', ephemeral=true, revision=2}, 1796986835369_172.19.0.7_54372
+
+2026-12-11 19:00:35,408 WARN [fuzzy-watch] service change matched,service key dev@@DEFAULT_GROUP@@user-service,changed type ADD_SERVICE 
+
+2026-12-11 19:05:45,972 INFO Client remove for service Service{namespace='dev', group='DEFAULT_GROUP', name='gateway-service', ephemeral=true, revision=1}, 1796986675839_172.19.0.1_43632
+
+2026-12-11 19:05:45,972 WARN [fuzzy-watch] service change matched,service key dev@@DEFAULT_GROUP@@gateway-service,changed type DELETE_SERVICE 
+
+2026-12-11 19:05:45,978 INFO Client connection 1796986675839_172.19.0.1_43632 disconnect, remove instances and subscribers
+
+2026-12-11 19:07:20,032 WARN namespace : dev, [DEFAULT_GROUP@@gateway-service] services are automatically cleaned
+
+2026-12-11 19:07:50,579 INFO [NamingServerHttpClientManager] Start destroying HTTP-Client
+
+2026-12-11 19:07:50,584 INFO Client remove for service Service{namespace='dev', group='DEFAULT_GROUP', name='user-service', ephemeral=true, revision=3}, 1796986835369_172.19.0.7_54372
+
+2026-12-11 19:07:50,585 WARN [fuzzy-watch] service change matched,service key dev@@DEFAULT_GROUP@@user-service,changed type DELETE_SERVICE 
+
+2026-12-11 19:07:50,594 INFO [NamingServerHttpClientManager] Completed destruction of HTTP-Client
+
+2026-12-11 19:07:50,620 INFO Client connection 1796986835369_172.19.0.7_54372 disconnect, remove instances and subscribers
+
+2026-12-11 21:09:18,589 INFO [SelectorManager] Load SelectorContextBuilder(class com.alibaba.nacos.naming.selector.context.CmdbSelectorContextBuilder) contextType(CMDB) successfully.
+
+2026-12-11 21:09:18,589 INFO [SelectorManager] Load SelectorContextBuilder(class com.alibaba.nacos.naming.selector.context.NoneSelectorContextBuilder) contextType(NONE) successfully.
+
+2026-12-11 21:09:18,591 INFO [SelectorManager] Load Selector(class com.alibaba.nacos.naming.selector.LabelSelector) type(label) contextType(CMDB) successfully.
+
+2026-12-11 21:09:18,591 INFO [SelectorManager] Load Selector(class com.alibaba.nacos.naming.selector.NoneSelector) type(none) contextType(NONE) successfully.
+

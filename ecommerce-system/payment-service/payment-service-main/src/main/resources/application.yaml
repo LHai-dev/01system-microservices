@@ -32,3 +32,9 @@ rocketmq:
   name-server: localhost:9876
   producer:
     group: ${spring.application.name}-group
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: "*"

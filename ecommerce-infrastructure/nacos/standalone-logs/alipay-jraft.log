@@ -1,580 +1,620 @@
-2026-12-02 17:38:31,257 INFO SPI service [com.alipay.sofa.jraft.JRaftServiceFactory - com.alipay.sofa.jraft.core.DefaultJRaftServiceFactory] loading.
+2026-12-13 00:05:56,819 INFO Truncated prefix logs in data path: /home/nacos/data/protocol/raft/naming_instance_metadata/log from log index 3 to 3, cost 0 ms.
 
-2026-12-02 17:38:31,341 INFO SPI service [com.alipay.sofa.jraft.rpc.RaftRpcFactory - com.alibaba.nacos.core.distributed.raft.grpc.NacosGrpcRaftRpcFactory] loading.
+2026-12-13 00:07:00,851 INFO Truncated prefix logs in data path: /home/nacos/data/protocol/raft/naming_service_metadata/log from log index 3 to 3, cost 0 ms.
 
-2026-12-02 17:38:31,722 INFO SPI service [com.alipay.sofa.jraft.util.JRaftSignalHandler - com.alipay.sofa.jraft.NodeDescribeSignalHandler] loading.
+2026-12-13 00:27:05,475 INFO Truncated prefix logs in data path: /home/nacos/data/protocol/raft/lock_acquire_service_v2/log from log index 3 to 3, cost 0 ms.
 
-2026-12-02 17:38:31,724 INFO SPI service [com.alipay.sofa.jraft.util.JRaftSignalHandler - com.alipay.sofa.jraft.NodeMetricsSignalHandler] loading.
+2026-12-13 00:28:38,207 INFO Truncated prefix logs in data path: /home/nacos/data/protocol/raft/plugin_state/log from log index 3 to 3, cost 0 ms.
 
-2026-12-02 17:38:31,726 INFO SPI service [com.alipay.sofa.jraft.util.JRaftSignalHandler - com.alipay.sofa.jraft.ThreadPoolMetricsSignalHandler] loading.
+2026-12-13 00:29:25,345 INFO Truncated prefix logs in data path: /home/nacos/data/protocol/raft/naming_persistent_service/log from log index 3 to 3, cost 0 ms.
 
-2026-12-02 17:38:31,729 INFO SPI service [com.alipay.sofa.jraft.util.timer.RaftTimerFactory - com.alipay.sofa.jraft.util.timer.DefaultRaftTimerFactory] loading.
+2026-12-13 00:29:57,399 INFO Truncated prefix logs in data path: /home/nacos/data/protocol/raft/naming_persistent_service_v2/log from log index 3 to 3, cost 0 ms.
 
-2026-12-02 17:38:31,737 INFO The number of active nodes increment to 1.
+2026-12-13 00:35:56,676 INFO Truncated prefix logs in data path: /home/nacos/data/protocol/raft/naming_instance_metadata/log from log index 3 to 3, cost 0 ms.
 
-2026-12-02 17:38:31,973 INFO Truncated prefix logs in data path: /home/nacos/data/protocol/raft/naming_persistent_service_v2/log from log index 0 to 20, cost 1 ms.
+2026-12-13 00:37:00,786 INFO Truncated prefix logs in data path: /home/nacos/data/protocol/raft/naming_service_metadata/log from log index 3 to 3, cost 1 ms.
 
-2026-12-02 17:38:31,978 INFO Starts FSMCaller successfully.
+2026-12-13 00:57:05,382 INFO Truncated prefix logs in data path: /home/nacos/data/protocol/raft/lock_acquire_service_v2/log from log index 3 to 3, cost 0 ms.
 
-2026-12-02 17:38:31,988 INFO Loading snapshot, meta=last_included_index: 19
-last_included_term: 19
-peers: "9f2226e67012:7848"
+2026-12-13 00:58:38,114 INFO Truncated prefix logs in data path: /home/nacos/data/protocol/raft/plugin_state/log from log index 3 to 3, cost 0 ms.
+
+2026-12-13 00:59:25,241 INFO Truncated prefix logs in data path: /home/nacos/data/protocol/raft/naming_persistent_service/log from log index 3 to 3, cost 0 ms.
+
+2026-12-13 00:59:57,277 INFO Truncated prefix logs in data path: /home/nacos/data/protocol/raft/naming_persistent_service_v2/log from log index 3 to 3, cost 0 ms.
+
+2026-12-13 01:05:56,571 INFO Truncated prefix logs in data path: /home/nacos/data/protocol/raft/naming_instance_metadata/log from log index 3 to 3, cost 0 ms.
+
+2026-12-13 01:07:00,666 INFO Truncated prefix logs in data path: /home/nacos/data/protocol/raft/naming_service_metadata/log from log index 3 to 3, cost 0 ms.
+
+2026-12-13 01:27:05,229 INFO Truncated prefix logs in data path: /home/nacos/data/protocol/raft/lock_acquire_service_v2/log from log index 3 to 3, cost 0 ms.
+
+2026-12-13 01:28:37,989 INFO Truncated prefix logs in data path: /home/nacos/data/protocol/raft/plugin_state/log from log index 3 to 3, cost 1 ms.
+
+2026-12-13 01:29:25,128 INFO Truncated prefix logs in data path: /home/nacos/data/protocol/raft/naming_persistent_service/log from log index 3 to 3, cost 1 ms.
+
+2026-12-13 01:29:57,142 INFO Truncated prefix logs in data path: /home/nacos/data/protocol/raft/naming_persistent_service_v2/log from log index 3 to 3, cost 0 ms.
+
+2026-12-13 01:35:56,415 INFO Truncated prefix logs in data path: /home/nacos/data/protocol/raft/naming_instance_metadata/log from log index 3 to 3, cost 0 ms.
+
+2026-12-13 01:37:00,494 INFO Truncated prefix logs in data path: /home/nacos/data/protocol/raft/naming_service_metadata/log from log index 3 to 3, cost 0 ms.
+
+2026-12-13 01:57:05,115 INFO Truncated prefix logs in data path: /home/nacos/data/protocol/raft/lock_acquire_service_v2/log from log index 3 to 3, cost 1 ms.
+
+2026-12-13 01:58:37,849 INFO Truncated prefix logs in data path: /home/nacos/data/protocol/raft/plugin_state/log from log index 3 to 3, cost 0 ms.
+
+2026-12-13 01:59:24,980 INFO Truncated prefix logs in data path: /home/nacos/data/protocol/raft/naming_persistent_service/log from log index 3 to 3, cost 0 ms.
+
+2026-12-13 01:59:57,030 INFO Truncated prefix logs in data path: /home/nacos/data/protocol/raft/naming_persistent_service_v2/log from log index 3 to 3, cost 0 ms.
+
+2026-12-13 02:05:56,307 INFO Truncated prefix logs in data path: /home/nacos/data/protocol/raft/naming_instance_metadata/log from log index 3 to 3, cost 0 ms.
+
+2026-12-13 02:07:00,377 INFO Truncated prefix logs in data path: /home/nacos/data/protocol/raft/naming_service_metadata/log from log index 3 to 3, cost 0 ms.
+
+2026-12-13 02:27:05,040 INFO Truncated prefix logs in data path: /home/nacos/data/protocol/raft/lock_acquire_service_v2/log from log index 3 to 3, cost 0 ms.
+
+2026-12-13 02:28:37,748 INFO Truncated prefix logs in data path: /home/nacos/data/protocol/raft/plugin_state/log from log index 3 to 3, cost 0 ms.
+
+2026-12-13 02:29:24,869 INFO Truncated prefix logs in data path: /home/nacos/data/protocol/raft/naming_persistent_service/log from log index 3 to 3, cost 0 ms.
+
+2026-12-13 02:29:56,939 INFO Truncated prefix logs in data path: /home/nacos/data/protocol/raft/naming_persistent_service_v2/log from log index 3 to 3, cost 0 ms.
+
+2026-12-13 02:35:56,245 INFO Truncated prefix logs in data path: /home/nacos/data/protocol/raft/naming_instance_metadata/log from log index 3 to 3, cost 0 ms.
+
+2026-12-13 02:37:00,317 INFO Truncated prefix logs in data path: /home/nacos/data/protocol/raft/naming_service_metadata/log from log index 3 to 3, cost 0 ms.
+
+2026-12-13 02:57:04,894 INFO Truncated prefix logs in data path: /home/nacos/data/protocol/raft/lock_acquire_service_v2/log from log index 3 to 3, cost 0 ms.
+
+2026-12-13 02:58:37,690 INFO Truncated prefix logs in data path: /home/nacos/data/protocol/raft/plugin_state/log from log index 3 to 3, cost 0 ms.
+
+2026-12-13 02:59:24,805 INFO Truncated prefix logs in data path: /home/nacos/data/protocol/raft/naming_persistent_service/log from log index 3 to 3, cost 1 ms.
+
+2026-12-13 02:59:56,869 INFO Truncated prefix logs in data path: /home/nacos/data/protocol/raft/naming_persistent_service_v2/log from log index 3 to 3, cost 0 ms.
+
+2026-12-13 03:05:56,126 INFO Truncated prefix logs in data path: /home/nacos/data/protocol/raft/naming_instance_metadata/log from log index 3 to 3, cost 1 ms.
+
+2026-12-13 03:07:00,184 INFO Truncated prefix logs in data path: /home/nacos/data/protocol/raft/naming_service_metadata/log from log index 3 to 3, cost 0 ms.
+
+2026-12-13 03:27:04,796 INFO Truncated prefix logs in data path: /home/nacos/data/protocol/raft/lock_acquire_service_v2/log from log index 3 to 3, cost 0 ms.
+
+2026-12-13 03:28:37,565 INFO Truncated prefix logs in data path: /home/nacos/data/protocol/raft/plugin_state/log from log index 3 to 3, cost 0 ms.
+
+2026-12-13 03:29:24,636 INFO Truncated prefix logs in data path: /home/nacos/data/protocol/raft/naming_persistent_service/log from log index 3 to 3, cost 0 ms.
+
+2026-12-13 03:29:56,722 INFO Truncated prefix logs in data path: /home/nacos/data/protocol/raft/naming_persistent_service_v2/log from log index 3 to 3, cost 0 ms.
+
+2026-12-13 03:35:56,009 INFO Truncated prefix logs in data path: /home/nacos/data/protocol/raft/naming_instance_metadata/log from log index 3 to 3, cost 0 ms.
+
+2026-12-13 03:37:00,021 INFO Truncated prefix logs in data path: /home/nacos/data/protocol/raft/naming_service_metadata/log from log index 3 to 3, cost 0 ms.
+
+2026-12-13 03:57:04,649 INFO Truncated prefix logs in data path: /home/nacos/data/protocol/raft/lock_acquire_service_v2/log from log index 3 to 3, cost 0 ms.
+
+2026-12-13 03:58:37,441 INFO Truncated prefix logs in data path: /home/nacos/data/protocol/raft/plugin_state/log from log index 3 to 3, cost 1 ms.
+
+2026-12-13 03:59:24,563 INFO Truncated prefix logs in data path: /home/nacos/data/protocol/raft/naming_persistent_service/log from log index 3 to 3, cost 0 ms.
+
+2026-12-13 03:59:56,573 INFO Truncated prefix logs in data path: /home/nacos/data/protocol/raft/naming_persistent_service_v2/log from log index 3 to 3, cost 0 ms.
+
+2026-12-13 04:05:55,892 INFO Truncated prefix logs in data path: /home/nacos/data/protocol/raft/naming_instance_metadata/log from log index 3 to 3, cost 0 ms.
+
+2026-12-13 04:06:59,943 INFO Truncated prefix logs in data path: /home/nacos/data/protocol/raft/naming_service_metadata/log from log index 3 to 3, cost 0 ms.
+
+2026-12-13 04:27:04,573 INFO Truncated prefix logs in data path: /home/nacos/data/protocol/raft/lock_acquire_service_v2/log from log index 3 to 3, cost 0 ms.
+
+2026-12-13 04:28:37,329 INFO Truncated prefix logs in data path: /home/nacos/data/protocol/raft/plugin_state/log from log index 3 to 3, cost 0 ms.
+
+2026-12-13 04:29:24,440 INFO Truncated prefix logs in data path: /home/nacos/data/protocol/raft/naming_persistent_service/log from log index 3 to 3, cost 0 ms.
+
+2026-12-13 04:29:56,464 INFO Truncated prefix logs in data path: /home/nacos/data/protocol/raft/naming_persistent_service_v2/log from log index 3 to 3, cost 0 ms.
+
+2026-12-13 04:35:55,760 INFO Truncated prefix logs in data path: /home/nacos/data/protocol/raft/naming_instance_metadata/log from log index 3 to 3, cost 0 ms.
+
+2026-12-13 04:36:59,824 INFO Truncated prefix logs in data path: /home/nacos/data/protocol/raft/naming_service_metadata/log from log index 3 to 3, cost 0 ms.
+
+2026-12-13 04:57:04,449 INFO Truncated prefix logs in data path: /home/nacos/data/protocol/raft/lock_acquire_service_v2/log from log index 3 to 3, cost 0 ms.
+
+2026-12-13 04:58:37,202 INFO Truncated prefix logs in data path: /home/nacos/data/protocol/raft/plugin_state/log from log index 3 to 3, cost 0 ms.
+
+2026-12-13 04:59:24,315 INFO Truncated prefix logs in data path: /home/nacos/data/protocol/raft/naming_persistent_service/log from log index 3 to 3, cost 0 ms.
+
+2026-12-13 04:59:56,374 INFO Truncated prefix logs in data path: /home/nacos/data/protocol/raft/naming_persistent_service_v2/log from log index 3 to 3, cost 0 ms.
+
+2026-12-13 05:05:55,599 INFO Truncated prefix logs in data path: /home/nacos/data/protocol/raft/naming_instance_metadata/log from log index 3 to 3, cost 0 ms.
+
+2026-12-13 05:06:59,697 INFO Truncated prefix logs in data path: /home/nacos/data/protocol/raft/naming_service_metadata/log from log index 3 to 3, cost 0 ms.
+
+2026-12-13 05:27:04,305 INFO Truncated prefix logs in data path: /home/nacos/data/protocol/raft/lock_acquire_service_v2/log from log index 3 to 3, cost 0 ms.
+
+2026-12-13 05:28:37,065 INFO Truncated prefix logs in data path: /home/nacos/data/protocol/raft/plugin_state/log from log index 3 to 3, cost 1 ms.
+
+2026-12-13 05:29:24,201 INFO Truncated prefix logs in data path: /home/nacos/data/protocol/raft/naming_persistent_service/log from log index 3 to 3, cost 1 ms.
+
+2026-12-13 05:29:56,216 INFO Truncated prefix logs in data path: /home/nacos/data/protocol/raft/naming_persistent_service_v2/log from log index 3 to 3, cost 0 ms.
+
+2026-12-13 05:35:55,499 INFO Truncated prefix logs in data path: /home/nacos/data/protocol/raft/naming_instance_metadata/log from log index 3 to 3, cost 0 ms.
+
+2026-12-13 05:36:59,585 INFO Truncated prefix logs in data path: /home/nacos/data/protocol/raft/naming_service_metadata/log from log index 3 to 3, cost 0 ms.
+
+2026-12-13 05:57:04,203 INFO Truncated prefix logs in data path: /home/nacos/data/protocol/raft/lock_acquire_service_v2/log from log index 3 to 3, cost 0 ms.
+
+2026-12-13 05:58:36,973 INFO Truncated prefix logs in data path: /home/nacos/data/protocol/raft/plugin_state/log from log index 3 to 3, cost 0 ms.
+
+2026-12-13 05:59:24,036 INFO Truncated prefix logs in data path: /home/nacos/data/protocol/raft/naming_persistent_service/log from log index 3 to 3, cost 0 ms.
+
+2026-12-13 05:59:56,127 INFO Truncated prefix logs in data path: /home/nacos/data/protocol/raft/naming_persistent_service_v2/log from log index 3 to 3, cost 0 ms.
+
+2026-12-13 06:05:55,357 INFO Truncated prefix logs in data path: /home/nacos/data/protocol/raft/naming_instance_metadata/log from log index 3 to 3, cost 0 ms.
+
+2026-12-13 06:06:59,431 INFO Truncated prefix logs in data path: /home/nacos/data/protocol/raft/naming_service_metadata/log from log index 3 to 3, cost 0 ms.
+
+2026-12-13 06:27:04,112 INFO Truncated prefix logs in data path: /home/nacos/data/protocol/raft/lock_acquire_service_v2/log from log index 3 to 3, cost 1 ms.
+
+2026-12-13 06:28:36,830 INFO Truncated prefix logs in data path: /home/nacos/data/protocol/raft/plugin_state/log from log index 3 to 3, cost 0 ms.
+
+2026-12-13 06:29:23,942 INFO Truncated prefix logs in data path: /home/nacos/data/protocol/raft/naming_persistent_service/log from log index 3 to 3, cost 0 ms.
+
+2026-12-13 06:29:56,028 INFO Truncated prefix logs in data path: /home/nacos/data/protocol/raft/naming_persistent_service_v2/log from log index 3 to 3, cost 0 ms.
+
+2026-12-13 06:35:55,255 INFO Truncated prefix logs in data path: /home/nacos/data/protocol/raft/naming_instance_metadata/log from log index 3 to 3, cost 0 ms.
+
+2026-12-13 06:36:59,315 INFO Truncated prefix logs in data path: /home/nacos/data/protocol/raft/naming_service_metadata/log from log index 3 to 3, cost 0 ms.
+
+2026-12-13 06:57:03,975 INFO Truncated prefix logs in data path: /home/nacos/data/protocol/raft/lock_acquire_service_v2/log from log index 3 to 3, cost 0 ms.
+
+2026-12-13 06:58:36,712 INFO Truncated prefix logs in data path: /home/nacos/data/protocol/raft/plugin_state/log from log index 3 to 3, cost 0 ms.
+
+2026-12-13 06:59:23,809 INFO Truncated prefix logs in data path: /home/nacos/data/protocol/raft/naming_persistent_service/log from log index 3 to 3, cost 0 ms.
+
+2026-12-13 06:59:55,897 INFO Truncated prefix logs in data path: /home/nacos/data/protocol/raft/naming_persistent_service_v2/log from log index 3 to 3, cost 0 ms.
+
+2026-12-13 07:05:55,153 INFO Truncated prefix logs in data path: /home/nacos/data/protocol/raft/naming_instance_metadata/log from log index 3 to 3, cost 0 ms.
+
+2026-12-13 07:06:59,221 INFO Truncated prefix logs in data path: /home/nacos/data/protocol/raft/naming_service_metadata/log from log index 3 to 3, cost 0 ms.
+
+2026-12-13 07:27:03,810 INFO Truncated prefix logs in data path: /home/nacos/data/protocol/raft/lock_acquire_service_v2/log from log index 3 to 3, cost 0 ms.
+
+2026-12-13 07:28:36,615 INFO Truncated prefix logs in data path: /home/nacos/data/protocol/raft/plugin_state/log from log index 3 to 3, cost 0 ms.
+
+2026-12-13 07:29:23,701 INFO Truncated prefix logs in data path: /home/nacos/data/protocol/raft/naming_persistent_service/log from log index 3 to 3, cost 0 ms.
+
+2026-12-13 07:29:55,770 INFO Truncated prefix logs in data path: /home/nacos/data/protocol/raft/naming_persistent_service_v2/log from log index 3 to 3, cost 1 ms.
+
+2026-12-13 07:35:55,051 INFO Truncated prefix logs in data path: /home/nacos/data/protocol/raft/naming_instance_metadata/log from log index 3 to 3, cost 0 ms.
+
+2026-12-13 07:36:59,106 INFO Truncated prefix logs in data path: /home/nacos/data/protocol/raft/naming_service_metadata/log from log index 3 to 3, cost 0 ms.
+
+2026-12-13 07:57:03,690 INFO Truncated prefix logs in data path: /home/nacos/data/protocol/raft/lock_acquire_service_v2/log from log index 3 to 3, cost 0 ms.
+
+2026-12-13 07:58:36,503 INFO Truncated prefix logs in data path: /home/nacos/data/protocol/raft/plugin_state/log from log index 3 to 3, cost 1 ms.
+
+2026-12-13 07:59:23,552 INFO Truncated prefix logs in data path: /home/nacos/data/protocol/raft/naming_persistent_service/log from log index 3 to 3, cost 0 ms.
+
+2026-12-13 07:59:55,657 INFO Truncated prefix logs in data path: /home/nacos/data/protocol/raft/naming_persistent_service_v2/log from log index 3 to 3, cost 0 ms.
+
+2026-12-13 08:05:54,925 INFO Truncated prefix logs in data path: /home/nacos/data/protocol/raft/naming_instance_metadata/log from log index 3 to 3, cost 0 ms.
+
+2026-12-13 08:06:58,984 INFO Truncated prefix logs in data path: /home/nacos/data/protocol/raft/naming_service_metadata/log from log index 3 to 3, cost 1 ms.
+
+2026-12-13 08:27:03,553 INFO Truncated prefix logs in data path: /home/nacos/data/protocol/raft/lock_acquire_service_v2/log from log index 3 to 3, cost 1 ms.
+
+2026-12-13 08:28:36,355 INFO Truncated prefix logs in data path: /home/nacos/data/protocol/raft/plugin_state/log from log index 3 to 3, cost 0 ms.
+
+2026-12-13 08:29:23,456 INFO Truncated prefix logs in data path: /home/nacos/data/protocol/raft/naming_persistent_service/log from log index 3 to 3, cost 0 ms.
+
+2026-12-13 08:29:55,471 INFO Truncated prefix logs in data path: /home/nacos/data/protocol/raft/naming_persistent_service_v2/log from log index 3 to 3, cost 0 ms.
+
+2026-12-13 08:35:54,795 INFO Truncated prefix logs in data path: /home/nacos/data/protocol/raft/naming_instance_metadata/log from log index 3 to 3, cost 0 ms.
+
+2026-12-13 08:36:58,808 INFO Truncated prefix logs in data path: /home/nacos/data/protocol/raft/naming_service_metadata/log from log index 3 to 3, cost 1 ms.
+
+2026-12-13 08:57:03,450 INFO Truncated prefix logs in data path: /home/nacos/data/protocol/raft/lock_acquire_service_v2/log from log index 3 to 3, cost 0 ms.
+
+2026-12-13 08:58:36,205 INFO Truncated prefix logs in data path: /home/nacos/data/protocol/raft/plugin_state/log from log index 3 to 3, cost 0 ms.
+
+2026-12-13 08:59:23,301 INFO Truncated prefix logs in data path: /home/nacos/data/protocol/raft/naming_persistent_service/log from log index 3 to 3, cost 0 ms.
+
+2026-12-13 08:59:55,373 INFO Truncated prefix logs in data path: /home/nacos/data/protocol/raft/naming_persistent_service_v2/log from log index 3 to 3, cost 0 ms.
+
+2026-12-13 09:05:54,634 INFO Truncated prefix logs in data path: /home/nacos/data/protocol/raft/naming_instance_metadata/log from log index 3 to 3, cost 0 ms.
+
+2026-12-13 09:06:58,692 INFO Truncated prefix logs in data path: /home/nacos/data/protocol/raft/naming_service_metadata/log from log index 3 to 3, cost 0 ms.
+
+2026-12-13 09:27:03,315 INFO Truncated prefix logs in data path: /home/nacos/data/protocol/raft/lock_acquire_service_v2/log from log index 3 to 3, cost 0 ms.
+
+2026-12-13 09:28:36,046 INFO Truncated prefix logs in data path: /home/nacos/data/protocol/raft/plugin_state/log from log index 3 to 3, cost 0 ms.
+
+2026-12-13 09:29:23,131 INFO Truncated prefix logs in data path: /home/nacos/data/protocol/raft/naming_persistent_service/log from log index 3 to 3, cost 0 ms.
+
+2026-12-13 09:29:55,201 INFO Truncated prefix logs in data path: /home/nacos/data/protocol/raft/naming_persistent_service_v2/log from log index 3 to 3, cost 0 ms.
+
+2026-12-13 09:35:54,522 INFO Truncated prefix logs in data path: /home/nacos/data/protocol/raft/naming_instance_metadata/log from log index 3 to 3, cost 0 ms.
+
+2026-12-13 09:36:58,569 INFO Truncated prefix logs in data path: /home/nacos/data/protocol/raft/naming_service_metadata/log from log index 3 to 3, cost 0 ms.
+
+2026-12-13 09:57:03,182 INFO Truncated prefix logs in data path: /home/nacos/data/protocol/raft/lock_acquire_service_v2/log from log index 3 to 3, cost 1 ms.
+
+2026-12-13 09:58:35,953 INFO Truncated prefix logs in data path: /home/nacos/data/protocol/raft/plugin_state/log from log index 3 to 3, cost 1 ms.
+
+2026-12-13 09:59:23,047 INFO Truncated prefix logs in data path: /home/nacos/data/protocol/raft/naming_persistent_service/log from log index 3 to 3, cost 0 ms.
+
+2026-12-13 09:59:55,118 INFO Truncated prefix logs in data path: /home/nacos/data/protocol/raft/naming_persistent_service_v2/log from log index 3 to 3, cost 0 ms.
+
+2026-12-13 10:05:54,397 INFO Truncated prefix logs in data path: /home/nacos/data/protocol/raft/naming_instance_metadata/log from log index 3 to 3, cost 1 ms.
+
+2026-12-13 10:06:58,452 INFO Truncated prefix logs in data path: /home/nacos/data/protocol/raft/naming_service_metadata/log from log index 3 to 3, cost 1 ms.
+
+2026-12-13 10:27:03,110 INFO Truncated prefix logs in data path: /home/nacos/data/protocol/raft/lock_acquire_service_v2/log from log index 3 to 3, cost 0 ms.
+
+2026-12-13 10:28:35,859 INFO Truncated prefix logs in data path: /home/nacos/data/protocol/raft/plugin_state/log from log index 3 to 3, cost 0 ms.
+
+2026-12-13 10:29:22,969 INFO Truncated prefix logs in data path: /home/nacos/data/protocol/raft/naming_persistent_service/log from log index 3 to 3, cost 1 ms.
+
+2026-12-13 10:29:55,006 INFO Truncated prefix logs in data path: /home/nacos/data/protocol/raft/naming_persistent_service_v2/log from log index 3 to 3, cost 0 ms.
+
+2026-12-13 10:35:54,258 INFO Truncated prefix logs in data path: /home/nacos/data/protocol/raft/naming_instance_metadata/log from log index 3 to 3, cost 0 ms.
+
+2026-12-13 10:36:58,364 INFO Truncated prefix logs in data path: /home/nacos/data/protocol/raft/naming_service_metadata/log from log index 3 to 3, cost 1 ms.
+
+2026-12-13 10:57:02,986 INFO Truncated prefix logs in data path: /home/nacos/data/protocol/raft/lock_acquire_service_v2/log from log index 3 to 3, cost 0 ms.
+
+2026-12-13 10:58:35,701 INFO Truncated prefix logs in data path: /home/nacos/data/protocol/raft/plugin_state/log from log index 3 to 3, cost 0 ms.
+
+2026-12-13 10:59:22,794 INFO Truncated prefix logs in data path: /home/nacos/data/protocol/raft/naming_persistent_service/log from log index 3 to 3, cost 0 ms.
+
+2026-12-13 10:59:54,891 INFO Truncated prefix logs in data path: /home/nacos/data/protocol/raft/naming_persistent_service_v2/log from log index 3 to 3, cost 0 ms.
+
+2026-12-13 11:05:54,165 INFO Truncated prefix logs in data path: /home/nacos/data/protocol/raft/naming_instance_metadata/log from log index 3 to 3, cost 0 ms.
+
+2026-12-13 11:06:58,224 INFO Truncated prefix logs in data path: /home/nacos/data/protocol/raft/naming_service_metadata/log from log index 3 to 3, cost 0 ms.
+
+2026-12-13 11:27:02,826 INFO Truncated prefix logs in data path: /home/nacos/data/protocol/raft/lock_acquire_service_v2/log from log index 3 to 3, cost 0 ms.
+
+2026-12-13 11:28:35,589 INFO Truncated prefix logs in data path: /home/nacos/data/protocol/raft/plugin_state/log from log index 3 to 3, cost 1 ms.
+
+2026-12-13 11:29:22,722 INFO Truncated prefix logs in data path: /home/nacos/data/protocol/raft/naming_persistent_service/log from log index 3 to 3, cost 0 ms.
+
+2026-12-13 11:29:54,744 INFO Truncated prefix logs in data path: /home/nacos/data/protocol/raft/naming_persistent_service_v2/log from log index 3 to 3, cost 0 ms.
+
+2026-12-13 11:35:54,022 INFO Truncated prefix logs in data path: /home/nacos/data/protocol/raft/naming_instance_metadata/log from log index 3 to 3, cost 1 ms.
+
+2026-12-13 11:36:58,111 INFO Truncated prefix logs in data path: /home/nacos/data/protocol/raft/naming_service_metadata/log from log index 3 to 3, cost 0 ms.
+
+2026-12-13 11:57:02,700 INFO Truncated prefix logs in data path: /home/nacos/data/protocol/raft/lock_acquire_service_v2/log from log index 3 to 3, cost 0 ms.
+
+2026-12-13 11:58:35,531 INFO Truncated prefix logs in data path: /home/nacos/data/protocol/raft/plugin_state/log from log index 3 to 3, cost 0 ms.
+
+2026-12-13 11:59:22,570 INFO Truncated prefix logs in data path: /home/nacos/data/protocol/raft/naming_persistent_service/log from log index 3 to 3, cost 0 ms.
+
+2026-12-13 11:59:54,631 INFO Truncated prefix logs in data path: /home/nacos/data/protocol/raft/naming_persistent_service_v2/log from log index 3 to 3, cost 0 ms.
+
+2026-12-13 12:05:53,895 INFO Truncated prefix logs in data path: /home/nacos/data/protocol/raft/naming_instance_metadata/log from log index 3 to 3, cost 0 ms.
+
+2026-12-13 12:06:57,959 INFO Truncated prefix logs in data path: /home/nacos/data/protocol/raft/naming_service_metadata/log from log index 3 to 3, cost 1 ms.
+
+2026-12-13 12:27:02,580 INFO Truncated prefix logs in data path: /home/nacos/data/protocol/raft/lock_acquire_service_v2/log from log index 3 to 3, cost 0 ms.
+
+2026-12-13 12:28:35,390 INFO Truncated prefix logs in data path: /home/nacos/data/protocol/raft/plugin_state/log from log index 3 to 3, cost 1 ms.
+
+2026-12-13 12:29:22,453 INFO Truncated prefix logs in data path: /home/nacos/data/protocol/raft/naming_persistent_service/log from log index 3 to 3, cost 0 ms.
+
+2026-12-13 12:29:54,522 INFO Truncated prefix logs in data path: /home/nacos/data/protocol/raft/naming_persistent_service_v2/log from log index 3 to 3, cost 0 ms.
+
+2026-12-13 12:35:53,767 INFO Truncated prefix logs in data path: /home/nacos/data/protocol/raft/naming_instance_metadata/log from log index 3 to 3, cost 0 ms.
+
+2026-12-13 12:36:57,828 INFO Truncated prefix logs in data path: /home/nacos/data/protocol/raft/naming_service_metadata/log from log index 3 to 3, cost 0 ms.
+
+2026-12-13 12:57:02,398 INFO Truncated prefix logs in data path: /home/nacos/data/protocol/raft/lock_acquire_service_v2/log from log index 3 to 3, cost 0 ms.
+
+2026-12-13 12:58:35,198 INFO Truncated prefix logs in data path: /home/nacos/data/protocol/raft/plugin_state/log from log index 3 to 3, cost 0 ms.
+
+2026-12-13 12:59:22,301 INFO Truncated prefix logs in data path: /home/nacos/data/protocol/raft/naming_persistent_service/log from log index 3 to 3, cost 0 ms.
+
+2026-12-13 12:59:54,320 INFO Truncated prefix logs in data path: /home/nacos/data/protocol/raft/naming_persistent_service_v2/log from log index 3 to 3, cost 0 ms.
+
+2026-12-13 13:05:53,635 INFO Truncated prefix logs in data path: /home/nacos/data/protocol/raft/naming_instance_metadata/log from log index 3 to 3, cost 0 ms.
+
+2026-12-13 13:06:57,695 INFO Truncated prefix logs in data path: /home/nacos/data/protocol/raft/naming_service_metadata/log from log index 3 to 3, cost 0 ms.
+
+2026-12-13 13:27:02,296 INFO Truncated prefix logs in data path: /home/nacos/data/protocol/raft/lock_acquire_service_v2/log from log index 3 to 3, cost 0 ms.
+
+2026-12-13 13:28:35,126 INFO Truncated prefix logs in data path: /home/nacos/data/protocol/raft/plugin_state/log from log index 3 to 3, cost 0 ms.
+
+2026-12-13 13:29:22,190 INFO Truncated prefix logs in data path: /home/nacos/data/protocol/raft/naming_persistent_service/log from log index 3 to 3, cost 0 ms.
+
+2026-12-13 13:29:54,253 INFO Truncated prefix logs in data path: /home/nacos/data/protocol/raft/naming_persistent_service_v2/log from log index 3 to 3, cost 11 ms.
+
+2026-12-13 13:35:53,499 INFO Truncated prefix logs in data path: /home/nacos/data/protocol/raft/naming_instance_metadata/log from log index 3 to 3, cost 0 ms.
+
+2026-12-13 13:36:57,586 INFO Truncated prefix logs in data path: /home/nacos/data/protocol/raft/naming_service_metadata/log from log index 3 to 3, cost 0 ms.
+
+2026-12-13 13:57:02,183 INFO Truncated prefix logs in data path: /home/nacos/data/protocol/raft/lock_acquire_service_v2/log from log index 3 to 3, cost 0 ms.
+
+2026-12-13 13:58:34,993 INFO Truncated prefix logs in data path: /home/nacos/data/protocol/raft/plugin_state/log from log index 3 to 3, cost 0 ms.
+
+2026-12-13 13:59:22,037 INFO Truncated prefix logs in data path: /home/nacos/data/protocol/raft/naming_persistent_service/log from log index 3 to 3, cost 0 ms.
+
+2026-12-13 13:59:54,124 INFO Truncated prefix logs in data path: /home/nacos/data/protocol/raft/naming_persistent_service_v2/log from log index 3 to 3, cost 0 ms.
+
+2026-12-13 14:05:53,368 INFO Truncated prefix logs in data path: /home/nacos/data/protocol/raft/naming_instance_metadata/log from log index 3 to 3, cost 0 ms.
+
+2026-12-13 14:06:57,424 INFO Truncated prefix logs in data path: /home/nacos/data/protocol/raft/naming_service_metadata/log from log index 3 to 3, cost 0 ms.
+
+2026-12-13 15:15:24,577 INFO SPI service [com.alipay.sofa.jraft.JRaftServiceFactory - com.alipay.sofa.jraft.core.DefaultJRaftServiceFactory] loading.
+
+2026-12-13 15:15:24,691 INFO SPI service [com.alipay.sofa.jraft.rpc.RaftRpcFactory - com.alibaba.nacos.core.distributed.raft.grpc.NacosGrpcRaftRpcFactory] loading.
+
+2026-12-13 15:15:25,519 INFO SPI service [com.alipay.sofa.jraft.util.JRaftSignalHandler - com.alipay.sofa.jraft.NodeDescribeSignalHandler] loading.
+
+2026-12-13 15:15:25,522 INFO SPI service [com.alipay.sofa.jraft.util.JRaftSignalHandler - com.alipay.sofa.jraft.NodeMetricsSignalHandler] loading.
+
+2026-12-13 15:15:25,524 INFO SPI service [com.alipay.sofa.jraft.util.JRaftSignalHandler - com.alipay.sofa.jraft.ThreadPoolMetricsSignalHandler] loading.
+
+2026-12-13 15:15:25,529 INFO SPI service [com.alipay.sofa.jraft.util.timer.RaftTimerFactory - com.alipay.sofa.jraft.util.timer.DefaultRaftTimerFactory] loading.
+
+2026-12-13 15:15:25,542 INFO The number of active nodes increment to 1.
+
+2026-12-13 15:15:25,988 INFO Truncated prefix logs in data path: /home/nacos/data/protocol/raft/naming_persistent_service_v2/log from log index 0 to 3, cost 2 ms.
+
+2026-12-13 15:15:25,998 INFO Starts FSMCaller successfully.
+
+2026-12-13 15:15:26,023 INFO Loading snapshot, meta=last_included_index: 2
+last_included_term: 2
+peers: "17a8ee16f29c:7848"
 .
 
-2026-12-02 17:38:32,064 INFO Node <naming_persistent_service_v2/9f2226e67012:7848> onSnapshotLoadDone, last_included_index: 19
-last_included_term: 19
-peers: "9f2226e67012:7848"
+2026-12-13 15:15:26,146 INFO Node <naming_persistent_service_v2/17a8ee16f29c:7848> onSnapshotLoadDone, last_included_index: 2
+last_included_term: 2
+peers: "17a8ee16f29c:7848"
 
 
-2026-12-02 17:38:32,066 INFO Node <naming_persistent_service_v2/9f2226e67012:7848> target priority value has changed from: 0, to: -1.
+2026-12-13 15:15:26,153 INFO Node <naming_persistent_service_v2/17a8ee16f29c:7848> target priority value has changed from: 0, to: -1.
 
-2026-12-02 17:38:32,069 INFO Node <naming_persistent_service_v2/9f2226e67012:7848> init ballot box's lastCommittedIndex=19.
+2026-12-13 15:15:26,169 INFO Node <naming_persistent_service_v2/17a8ee16f29c:7848> init ballot box's lastCommittedIndex=2.
 
-2026-12-02 17:38:32,070 INFO Truncated prefix logs in data path: /home/nacos/data/protocol/raft/naming_persistent_service_v2/log from log index 20 to 20, cost 0 ms.
+2026-12-13 15:15:26,186 INFO Truncated prefix logs in data path: /home/nacos/data/protocol/raft/naming_persistent_service_v2/log from log index 3 to 3, cost 1 ms.
 
-2026-12-02 17:38:32,082 INFO Node <naming_persistent_service_v2/9f2226e67012:7848> init, term=19, lastLogId=LogId [index=19, term=19], conf=9f2226e67012:7848, oldConf=.
+2026-12-13 15:15:26,199 INFO Node <naming_persistent_service_v2/17a8ee16f29c:7848> init, term=2, lastLogId=LogId [index=2, term=2], conf=17a8ee16f29c:7848, oldConf=.
 
-2026-12-02 17:38:32,087 INFO Node <naming_persistent_service_v2/9f2226e67012:7848> start vote and grant vote self, term=19.
+2026-12-13 15:15:26,206 INFO Node <naming_persistent_service_v2/17a8ee16f29c:7848> start vote and grant vote self, term=2.
 
-2026-12-02 17:38:32,102 INFO Save raft meta, path=/home/nacos/data/protocol/raft/naming_persistent_service_v2/meta-data, term=20, votedFor=9f2226e67012:7848, cost time=12 ms
+2026-12-13 15:15:26,238 INFO Save raft meta, path=/home/nacos/data/protocol/raft/naming_persistent_service_v2/meta-data, term=3, votedFor=17a8ee16f29c:7848, cost time=25 ms
 
-2026-12-02 17:38:32,103 INFO Node <naming_persistent_service_v2/9f2226e67012:7848> become leader of group, term=20, conf=9f2226e67012:7848, oldConf=.
+2026-12-13 15:15:26,239 INFO Node <naming_persistent_service_v2/17a8ee16f29c:7848> become leader of group, term=3, conf=17a8ee16f29c:7848, oldConf=.
 
-2026-12-02 17:38:32,108 INFO -Djraft.recyclers.maxCapacityPerThread: 4096.
+2026-12-13 15:15:26,250 INFO -Djraft.recyclers.maxCapacityPerThread: 4096.
 
-2026-12-02 17:38:32,111 INFO Start the RaftGroupService successfully.
+2026-12-13 15:15:26,256 INFO Start the RaftGroupService successfully.
 
-2026-12-02 17:38:32,124 INFO onLeaderStart: term=20.
+2026-12-13 15:15:26,296 INFO onLeaderStart: term=3.
 
-2026-12-02 17:38:32,130 INFO The number of active nodes increment to 2.
+2026-12-13 15:15:26,297 INFO The number of active nodes increment to 2.
 
-2026-12-02 17:38:32,164 INFO Truncated prefix logs in data path: /home/nacos/data/protocol/raft/naming_persistent_service/log from log index 0 to 20, cost 1 ms.
+2026-12-13 15:15:26,434 INFO Starts FSMCaller successfully.
 
-2026-12-02 17:38:32,165 INFO Starts FSMCaller successfully.
+2026-12-13 15:15:26,438 INFO Truncated prefix logs in data path: /home/nacos/data/protocol/raft/naming_persistent_service/log from log index 0 to 3, cost 9 ms.
 
-2026-12-02 17:38:32,166 INFO Loading snapshot, meta=last_included_index: 19
-last_included_term: 19
-peers: "9f2226e67012:7848"
+2026-12-13 15:15:26,441 INFO Loading snapshot, meta=last_included_index: 2
+last_included_term: 2
+peers: "17a8ee16f29c:7848"
 .
 
-2026-12-02 17:38:32,169 INFO Node <naming_persistent_service/9f2226e67012:7848> onSnapshotLoadDone, last_included_index: 19
-last_included_term: 19
-peers: "9f2226e67012:7848"
+2026-12-13 15:15:26,445 INFO Node <naming_persistent_service/17a8ee16f29c:7848> onSnapshotLoadDone, last_included_index: 2
+last_included_term: 2
+peers: "17a8ee16f29c:7848"
 
 
-2026-12-02 17:38:32,169 INFO Node <naming_persistent_service/9f2226e67012:7848> target priority value has changed from: 0, to: -1.
+2026-12-13 15:15:26,446 INFO Node <naming_persistent_service/17a8ee16f29c:7848> target priority value has changed from: 0, to: -1.
 
-2026-12-02 17:38:32,170 INFO Node <naming_persistent_service/9f2226e67012:7848> init ballot box's lastCommittedIndex=19.
+2026-12-13 15:15:26,447 INFO Node <naming_persistent_service/17a8ee16f29c:7848> init ballot box's lastCommittedIndex=2.
 
-2026-12-02 17:38:32,172 INFO Truncated prefix logs in data path: /home/nacos/data/protocol/raft/naming_persistent_service/log from log index 20 to 20, cost 0 ms.
+2026-12-13 15:15:26,451 INFO Node <naming_persistent_service/17a8ee16f29c:7848> init, term=2, lastLogId=LogId [index=2, term=2], conf=17a8ee16f29c:7848, oldConf=.
 
-2026-12-02 17:38:32,172 INFO Node <naming_persistent_service/9f2226e67012:7848> init, term=19, lastLogId=LogId [index=19, term=19], conf=9f2226e67012:7848, oldConf=.
+2026-12-13 15:15:26,454 INFO Node <naming_persistent_service/17a8ee16f29c:7848> start vote and grant vote self, term=2.
 
-2026-12-02 17:38:32,173 INFO Node <naming_persistent_service/9f2226e67012:7848> start vote and grant vote self, term=19.
+2026-12-13 15:15:26,466 INFO Save raft meta, path=/home/nacos/data/protocol/raft/naming_persistent_service/meta-data, term=3, votedFor=17a8ee16f29c:7848, cost time=11 ms
 
-2026-12-02 17:38:32,178 INFO Save raft meta, path=/home/nacos/data/protocol/raft/naming_persistent_service/meta-data, term=20, votedFor=9f2226e67012:7848, cost time=3 ms
+2026-12-13 15:15:26,467 INFO Truncated prefix logs in data path: /home/nacos/data/protocol/raft/naming_persistent_service/log from log index 3 to 3, cost 0 ms.
 
-2026-12-02 17:38:32,178 INFO Node <naming_persistent_service/9f2226e67012:7848> become leader of group, term=20, conf=9f2226e67012:7848, oldConf=.
+2026-12-13 15:15:26,467 INFO Node <naming_persistent_service/17a8ee16f29c:7848> become leader of group, term=3, conf=17a8ee16f29c:7848, oldConf=.
 
-2026-12-02 17:38:32,179 INFO Start the RaftGroupService successfully.
+2026-12-13 15:15:26,474 INFO Start the RaftGroupService successfully.
 
-2026-12-02 17:38:32,181 INFO onLeaderStart: term=20.
+2026-12-13 15:15:26,486 INFO onLeaderStart: term=3.
 
-2026-12-02 17:38:32,202 INFO The number of active nodes increment to 3.
+2026-12-13 15:15:26,546 INFO The number of active nodes increment to 3.
 
-2026-12-02 17:38:32,253 INFO Truncated prefix logs in data path: /home/nacos/data/protocol/raft/naming_instance_metadata/log from log index 0 to 20, cost 1 ms.
+2026-12-13 15:15:26,727 INFO Starts FSMCaller successfully.
 
-2026-12-02 17:38:32,254 INFO Starts FSMCaller successfully.
+2026-12-13 15:15:26,729 INFO Truncated prefix logs in data path: /home/nacos/data/protocol/raft/naming_instance_metadata/log from log index 0 to 3, cost 6 ms.
 
-2026-12-02 17:38:32,255 INFO Loading snapshot, meta=last_included_index: 19
-last_included_term: 19
-peers: "9f2226e67012:7848"
+2026-12-13 15:15:26,730 INFO Loading snapshot, meta=last_included_index: 2
+last_included_term: 2
+peers: "17a8ee16f29c:7848"
 .
 
-2026-12-02 17:38:32,256 INFO Node <naming_instance_metadata/9f2226e67012:7848> onSnapshotLoadDone, last_included_index: 19
-last_included_term: 19
-peers: "9f2226e67012:7848"
+2026-12-13 15:15:26,766 INFO Node <naming_instance_metadata/17a8ee16f29c:7848> onSnapshotLoadDone, last_included_index: 2
+last_included_term: 2
+peers: "17a8ee16f29c:7848"
 
 
-2026-12-02 17:38:32,257 INFO Node <naming_instance_metadata/9f2226e67012:7848> target priority value has changed from: 0, to: -1.
+2026-12-13 15:15:26,773 INFO Node <naming_instance_metadata/17a8ee16f29c:7848> target priority value has changed from: 0, to: -1.
 
-2026-12-02 17:38:32,258 INFO Node <naming_instance_metadata/9f2226e67012:7848> init ballot box's lastCommittedIndex=19.
+2026-12-13 15:15:26,778 INFO Node <naming_instance_metadata/17a8ee16f29c:7848> init ballot box's lastCommittedIndex=2.
 
-2026-12-02 17:38:32,260 INFO Node <naming_instance_metadata/9f2226e67012:7848> init, term=19, lastLogId=LogId [index=19, term=19], conf=9f2226e67012:7848, oldConf=.
+2026-12-13 15:15:26,780 INFO Node <naming_instance_metadata/17a8ee16f29c:7848> init, term=2, lastLogId=LogId [index=2, term=2], conf=17a8ee16f29c:7848, oldConf=.
 
-2026-12-02 17:38:32,260 INFO Truncated prefix logs in data path: /home/nacos/data/protocol/raft/naming_instance_metadata/log from log index 20 to 20, cost 0 ms.
+2026-12-13 15:15:26,782 INFO Node <naming_instance_metadata/17a8ee16f29c:7848> start vote and grant vote self, term=2.
 
-2026-12-02 17:38:32,261 INFO Node <naming_instance_metadata/9f2226e67012:7848> start vote and grant vote self, term=19.
+2026-12-13 15:15:26,812 INFO Truncated prefix logs in data path: /home/nacos/data/protocol/raft/naming_instance_metadata/log from log index 3 to 3, cost 0 ms.
 
-2026-12-02 17:38:32,264 INFO Save raft meta, path=/home/nacos/data/protocol/raft/naming_instance_metadata/meta-data, term=20, votedFor=9f2226e67012:7848, cost time=3 ms
+2026-12-13 15:15:26,819 INFO Save raft meta, path=/home/nacos/data/protocol/raft/naming_instance_metadata/meta-data, term=3, votedFor=17a8ee16f29c:7848, cost time=35 ms
 
-2026-12-02 17:38:32,265 INFO Node <naming_instance_metadata/9f2226e67012:7848> become leader of group, term=20, conf=9f2226e67012:7848, oldConf=.
+2026-12-13 15:15:26,820 INFO Node <naming_instance_metadata/17a8ee16f29c:7848> become leader of group, term=3, conf=17a8ee16f29c:7848, oldConf=.
 
-2026-12-02 17:38:32,266 INFO Start the RaftGroupService successfully.
+2026-12-13 15:15:26,822 INFO Start the RaftGroupService successfully.
 
-2026-12-02 17:38:32,267 INFO onLeaderStart: term=20.
+2026-12-13 15:15:26,837 INFO The number of active nodes increment to 4.
 
-2026-12-02 17:38:32,270 INFO The number of active nodes increment to 4.
+2026-12-13 15:15:26,839 INFO onLeaderStart: term=3.
 
-2026-12-02 17:38:32,316 INFO Truncated prefix logs in data path: /home/nacos/data/protocol/raft/naming_service_metadata/log from log index 0 to 20, cost 0 ms.
+2026-12-13 15:15:27,044 INFO Truncated prefix logs in data path: /home/nacos/data/protocol/raft/naming_service_metadata/log from log index 0 to 3, cost 5 ms.
 
-2026-12-02 17:38:32,317 INFO Starts FSMCaller successfully.
+2026-12-13 15:15:27,051 INFO Starts FSMCaller successfully.
 
-2026-12-02 17:38:32,318 INFO Loading snapshot, meta=last_included_index: 19
-last_included_term: 19
-peers: "9f2226e67012:7848"
+2026-12-13 15:15:27,054 INFO Loading snapshot, meta=last_included_index: 2
+last_included_term: 2
+peers: "17a8ee16f29c:7848"
 .
 
-2026-12-02 17:38:32,321 INFO Node <naming_service_metadata/9f2226e67012:7848> onSnapshotLoadDone, last_included_index: 19
-last_included_term: 19
-peers: "9f2226e67012:7848"
+2026-12-13 15:15:27,057 INFO Node <naming_service_metadata/17a8ee16f29c:7848> onSnapshotLoadDone, last_included_index: 2
+last_included_term: 2
+peers: "17a8ee16f29c:7848"
 
 
-2026-12-02 17:38:32,322 INFO Node <naming_service_metadata/9f2226e67012:7848> target priority value has changed from: 0, to: -1.
+2026-12-13 15:15:27,058 INFO Node <naming_service_metadata/17a8ee16f29c:7848> target priority value has changed from: 0, to: -1.
 
-2026-12-02 17:38:32,322 INFO Node <naming_service_metadata/9f2226e67012:7848> init ballot box's lastCommittedIndex=19.
+2026-12-13 15:15:27,059 INFO Node <naming_service_metadata/17a8ee16f29c:7848> init ballot box's lastCommittedIndex=2.
 
-2026-12-02 17:38:32,323 INFO Node <naming_service_metadata/9f2226e67012:7848> init, term=19, lastLogId=LogId [index=19, term=19], conf=9f2226e67012:7848, oldConf=.
+2026-12-13 15:15:27,067 INFO Node <naming_service_metadata/17a8ee16f29c:7848> init, term=2, lastLogId=LogId [index=2, term=2], conf=17a8ee16f29c:7848, oldConf=.
 
-2026-12-02 17:38:32,324 INFO Node <naming_service_metadata/9f2226e67012:7848> start vote and grant vote self, term=19.
+2026-12-13 15:15:27,069 INFO Node <naming_service_metadata/17a8ee16f29c:7848> start vote and grant vote self, term=2.
 
-2026-12-02 17:38:32,326 INFO Truncated prefix logs in data path: /home/nacos/data/protocol/raft/naming_service_metadata/log from log index 20 to 20, cost 0 ms.
+2026-12-13 15:15:27,085 INFO Truncated prefix logs in data path: /home/nacos/data/protocol/raft/naming_service_metadata/log from log index 3 to 3, cost 0 ms.
 
-2026-12-02 17:38:32,328 INFO Save raft meta, path=/home/nacos/data/protocol/raft/naming_service_metadata/meta-data, term=20, votedFor=9f2226e67012:7848, cost time=3 ms
+2026-12-13 15:15:27,110 INFO Save raft meta, path=/home/nacos/data/protocol/raft/naming_service_metadata/meta-data, term=3, votedFor=17a8ee16f29c:7848, cost time=33 ms
 
-2026-12-02 17:38:32,329 INFO Node <naming_service_metadata/9f2226e67012:7848> become leader of group, term=20, conf=9f2226e67012:7848, oldConf=.
+2026-12-13 15:15:27,116 INFO Node <naming_service_metadata/17a8ee16f29c:7848> become leader of group, term=3, conf=17a8ee16f29c:7848, oldConf=.
 
-2026-12-02 17:38:32,330 INFO Start the RaftGroupService successfully.
+2026-12-13 15:15:27,124 INFO Start the RaftGroupService successfully.
 
-2026-12-02 17:38:32,331 INFO onLeaderStart: term=20.
+2026-12-13 15:15:27,141 INFO onLeaderStart: term=3.
 
-2026-12-02 17:38:33,194 INFO The number of active nodes increment to 5.
+2026-12-13 15:15:28,636 INFO The number of active nodes increment to 5.
 
-2026-12-02 17:38:33,244 INFO Truncated prefix logs in data path: /home/nacos/data/protocol/raft/lock_acquire_service_v2/log from log index 0 to 20, cost 1 ms.
+2026-12-13 15:15:28,744 INFO Starts FSMCaller successfully.
 
-2026-12-02 17:38:33,245 INFO Starts FSMCaller successfully.
+2026-12-13 15:15:28,745 INFO Truncated prefix logs in data path: /home/nacos/data/protocol/raft/lock_acquire_service_v2/log from log index 0 to 3, cost 4 ms.
 
-2026-12-02 17:38:33,246 INFO Loading snapshot, meta=last_included_index: 19
-last_included_term: 19
-peers: "9f2226e67012:7848"
+2026-12-13 15:15:28,750 INFO Loading snapshot, meta=last_included_index: 2
+last_included_term: 2
+peers: "17a8ee16f29c:7848"
 .
 
-2026-12-02 17:38:33,249 INFO Node <lock_acquire_service_v2/9f2226e67012:7848> onSnapshotLoadDone, last_included_index: 19
-last_included_term: 19
-peers: "9f2226e67012:7848"
+2026-12-13 15:15:28,760 INFO Node <lock_acquire_service_v2/17a8ee16f29c:7848> onSnapshotLoadDone, last_included_index: 2
+last_included_term: 2
+peers: "17a8ee16f29c:7848"
 
 
-2026-12-02 17:38:33,250 INFO Node <lock_acquire_service_v2/9f2226e67012:7848> target priority value has changed from: 0, to: -1.
+2026-12-13 15:15:28,761 INFO Node <lock_acquire_service_v2/17a8ee16f29c:7848> target priority value has changed from: 0, to: -1.
 
-2026-12-02 17:38:33,250 INFO Node <lock_acquire_service_v2/9f2226e67012:7848> init ballot box's lastCommittedIndex=19.
+2026-12-13 15:15:28,762 INFO Node <lock_acquire_service_v2/17a8ee16f29c:7848> init ballot box's lastCommittedIndex=2.
 
-2026-12-02 17:38:33,251 INFO Node <lock_acquire_service_v2/9f2226e67012:7848> init, term=19, lastLogId=LogId [index=19, term=19], conf=9f2226e67012:7848, oldConf=.
+2026-12-13 15:15:28,765 INFO Node <lock_acquire_service_v2/17a8ee16f29c:7848> init, term=2, lastLogId=LogId [index=2, term=2], conf=17a8ee16f29c:7848, oldConf=.
 
-2026-12-02 17:38:33,252 INFO Truncated prefix logs in data path: /home/nacos/data/protocol/raft/lock_acquire_service_v2/log from log index 20 to 20, cost 0 ms.
+2026-12-13 15:15:28,769 INFO Node <lock_acquire_service_v2/17a8ee16f29c:7848> start vote and grant vote self, term=2.
 
-2026-12-02 17:38:33,252 INFO Node <lock_acquire_service_v2/9f2226e67012:7848> start vote and grant vote self, term=19.
+2026-12-13 15:15:28,774 INFO Truncated prefix logs in data path: /home/nacos/data/protocol/raft/lock_acquire_service_v2/log from log index 3 to 3, cost 0 ms.
 
-2026-12-02 17:38:33,255 INFO Save raft meta, path=/home/nacos/data/protocol/raft/lock_acquire_service_v2/meta-data, term=20, votedFor=9f2226e67012:7848, cost time=3 ms
+2026-12-13 15:15:28,787 INFO Save raft meta, path=/home/nacos/data/protocol/raft/lock_acquire_service_v2/meta-data, term=3, votedFor=17a8ee16f29c:7848, cost time=16 ms
 
-2026-12-02 17:38:33,256 INFO Node <lock_acquire_service_v2/9f2226e67012:7848> become leader of group, term=20, conf=9f2226e67012:7848, oldConf=.
+2026-12-13 15:15:28,788 INFO Node <lock_acquire_service_v2/17a8ee16f29c:7848> become leader of group, term=3, conf=17a8ee16f29c:7848, oldConf=.
 
-2026-12-02 17:38:33,257 INFO Start the RaftGroupService successfully.
+2026-12-13 15:15:28,790 INFO Start the RaftGroupService successfully.
 
-2026-12-02 17:38:33,258 INFO onLeaderStart: term=20.
+2026-12-13 15:15:28,827 INFO onLeaderStart: term=3.
 
-2026-12-02 17:38:33,349 INFO The number of active nodes increment to 6.
+2026-12-13 15:15:29,146 INFO The number of active nodes increment to 6.
 
-2026-12-02 17:38:33,394 INFO Truncated prefix logs in data path: /home/nacos/data/protocol/raft/plugin_state/log from log index 0 to 20, cost 0 ms.
+2026-12-13 15:15:29,331 INFO Truncated prefix logs in data path: /home/nacos/data/protocol/raft/plugin_state/log from log index 0 to 3, cost 6 ms.
 
-2026-12-02 17:38:33,395 INFO Starts FSMCaller successfully.
+2026-12-13 15:15:29,344 INFO Starts FSMCaller successfully.
 
-2026-12-02 17:38:33,396 INFO Loading snapshot, meta=last_included_index: 19
-last_included_term: 19
-peers: "9f2226e67012:7848"
+2026-12-13 15:15:29,371 INFO Loading snapshot, meta=last_included_index: 2
+last_included_term: 2
+peers: "17a8ee16f29c:7848"
 .
 
-2026-12-02 17:38:33,400 INFO Node <plugin_state/9f2226e67012:7848> onSnapshotLoadDone, last_included_index: 19
-last_included_term: 19
-peers: "9f2226e67012:7848"
+2026-12-13 15:15:29,411 INFO Node <plugin_state/17a8ee16f29c:7848> onSnapshotLoadDone, last_included_index: 2
+last_included_term: 2
+peers: "17a8ee16f29c:7848"
 
 
-2026-12-02 17:38:33,400 INFO Node <plugin_state/9f2226e67012:7848> target priority value has changed from: 0, to: -1.
+2026-12-13 15:15:29,419 INFO Node <plugin_state/17a8ee16f29c:7848> target priority value has changed from: 0, to: -1.
 
-2026-12-02 17:38:33,401 INFO Node <plugin_state/9f2226e67012:7848> init ballot box's lastCommittedIndex=19.
+2026-12-13 15:15:29,422 INFO Node <plugin_state/17a8ee16f29c:7848> init ballot box's lastCommittedIndex=2.
 
-2026-12-02 17:38:33,402 INFO Node <plugin_state/9f2226e67012:7848> init, term=19, lastLogId=LogId [index=19, term=19], conf=9f2226e67012:7848, oldConf=.
+2026-12-13 15:15:29,425 INFO Node <plugin_state/17a8ee16f29c:7848> init, term=2, lastLogId=LogId [index=2, term=2], conf=17a8ee16f29c:7848, oldConf=.
 
-2026-12-02 17:38:33,403 INFO Node <plugin_state/9f2226e67012:7848> start vote and grant vote self, term=19.
+2026-12-13 15:15:29,429 INFO Node <plugin_state/17a8ee16f29c:7848> start vote and grant vote self, term=2.
 
-2026-12-02 17:38:33,406 INFO Truncated prefix logs in data path: /home/nacos/data/protocol/raft/plugin_state/log from log index 20 to 20, cost 0 ms.
+2026-12-13 15:15:29,440 INFO Truncated prefix logs in data path: /home/nacos/data/protocol/raft/plugin_state/log from log index 3 to 3, cost 1 ms.
 
-2026-12-02 17:38:33,406 INFO Save raft meta, path=/home/nacos/data/protocol/raft/plugin_state/meta-data, term=20, votedFor=9f2226e67012:7848, cost time=3 ms
+2026-12-13 15:15:29,453 INFO Save raft meta, path=/home/nacos/data/protocol/raft/plugin_state/meta-data, term=3, votedFor=17a8ee16f29c:7848, cost time=22 ms
 
-2026-12-02 17:38:33,407 INFO Node <plugin_state/9f2226e67012:7848> become leader of group, term=20, conf=9f2226e67012:7848, oldConf=.
+2026-12-13 15:15:29,454 INFO Node <plugin_state/17a8ee16f29c:7848> become leader of group, term=3, conf=17a8ee16f29c:7848, oldConf=.
 
-2026-12-02 17:38:33,407 INFO Start the RaftGroupService successfully.
+2026-12-13 15:15:29,456 INFO Start the RaftGroupService successfully.
 
-2026-12-02 17:38:33,409 INFO onLeaderStart: term=20.
+2026-12-13 15:15:29,461 INFO onLeaderStart: term=3.
 
-2026-12-02 17:54:43,327 INFO Deleting snapshot /home/nacos/data/protocol/raft/naming_persistent_service_v2/snapshot/snapshot_20.
+2026-12-13 15:36:28,787 INFO Deleting snapshot /home/nacos/data/protocol/raft/naming_service_metadata/snapshot/snapshot_3.
 
-2026-12-02 17:54:43,327 INFO Renaming /home/nacos/data/protocol/raft/naming_persistent_service_v2/snapshot/temp to /home/nacos/data/protocol/raft/naming_persistent_service_v2/snapshot/snapshot_20.
+2026-12-13 15:36:28,788 INFO Renaming /home/nacos/data/protocol/raft/naming_service_metadata/snapshot/temp to /home/nacos/data/protocol/raft/naming_service_metadata/snapshot/snapshot_3.
 
-2026-12-02 17:54:43,329 INFO Deleting snapshot /home/nacos/data/protocol/raft/naming_persistent_service_v2/snapshot/snapshot_19.
+2026-12-13 15:36:28,791 INFO Deleting snapshot /home/nacos/data/protocol/raft/naming_service_metadata/snapshot/snapshot_2.
 
-2026-12-02 17:54:43,332 INFO Truncated prefix logs in data path: /home/nacos/data/protocol/raft/naming_persistent_service_v2/log from log index 20 to 20, cost 0 ms.
+2026-12-13 15:36:28,804 INFO Truncated prefix logs in data path: /home/nacos/data/protocol/raft/naming_service_metadata/log from log index 3 to 3, cost 1 ms.
 
-2026-12-02 18:01:06,827 INFO Deleting snapshot /home/nacos/data/protocol/raft/naming_persistent_service/snapshot/snapshot_20.
+2026-12-13 15:39:34,906 INFO Deleting snapshot /home/nacos/data/protocol/raft/naming_persistent_service_v2/snapshot/snapshot_3.
 
-2026-12-02 18:01:06,828 INFO Renaming /home/nacos/data/protocol/raft/naming_persistent_service/snapshot/temp to /home/nacos/data/protocol/raft/naming_persistent_service/snapshot/snapshot_20.
+2026-12-13 15:39:34,907 INFO Renaming /home/nacos/data/protocol/raft/naming_persistent_service_v2/snapshot/temp to /home/nacos/data/protocol/raft/naming_persistent_service_v2/snapshot/snapshot_3.
 
-2026-12-02 18:01:06,830 INFO Deleting snapshot /home/nacos/data/protocol/raft/naming_persistent_service/snapshot/snapshot_19.
+2026-12-13 15:39:34,910 INFO Deleting snapshot /home/nacos/data/protocol/raft/naming_persistent_service_v2/snapshot/snapshot_2.
 
-2026-12-02 18:01:06,832 INFO Truncated prefix logs in data path: /home/nacos/data/protocol/raft/naming_persistent_service/log from log index 20 to 20, cost 0 ms.
+2026-12-13 15:39:34,919 INFO Truncated prefix logs in data path: /home/nacos/data/protocol/raft/naming_persistent_service_v2/log from log index 3 to 3, cost 1 ms.
 
-2026-12-02 18:01:31,186 INFO Deleting snapshot /home/nacos/data/protocol/raft/lock_acquire_service_v2/snapshot/snapshot_20.
+2026-12-13 15:40:34,111 INFO Deleting snapshot /home/nacos/data/protocol/raft/lock_acquire_service_v2/snapshot/snapshot_3.
 
-2026-12-02 18:01:31,187 INFO Renaming /home/nacos/data/protocol/raft/lock_acquire_service_v2/snapshot/temp to /home/nacos/data/protocol/raft/lock_acquire_service_v2/snapshot/snapshot_20.
+2026-12-13 15:40:34,112 INFO Renaming /home/nacos/data/protocol/raft/lock_acquire_service_v2/snapshot/temp to /home/nacos/data/protocol/raft/lock_acquire_service_v2/snapshot/snapshot_3.
 
-2026-12-02 18:01:31,189 INFO Deleting snapshot /home/nacos/data/protocol/raft/lock_acquire_service_v2/snapshot/snapshot_19.
+2026-12-13 15:40:34,114 INFO Deleting snapshot /home/nacos/data/protocol/raft/lock_acquire_service_v2/snapshot/snapshot_2.
 
-2026-12-02 18:01:31,194 INFO Truncated prefix logs in data path: /home/nacos/data/protocol/raft/lock_acquire_service_v2/log from log index 20 to 20, cost 0 ms.
+2026-12-13 15:40:34,117 INFO Truncated prefix logs in data path: /home/nacos/data/protocol/raft/lock_acquire_service_v2/log from log index 3 to 3, cost 0 ms.
 
-2026-12-02 18:04:47,652 INFO Deleting snapshot /home/nacos/data/protocol/raft/plugin_state/snapshot/snapshot_20.
+2026-12-13 15:43:51,637 INFO Deleting snapshot /home/nacos/data/protocol/raft/naming_instance_metadata/snapshot/snapshot_3.
 
-2026-12-02 18:04:47,652 INFO Renaming /home/nacos/data/protocol/raft/plugin_state/snapshot/temp to /home/nacos/data/protocol/raft/plugin_state/snapshot/snapshot_20.
+2026-12-13 15:43:51,638 INFO Renaming /home/nacos/data/protocol/raft/naming_instance_metadata/snapshot/temp to /home/nacos/data/protocol/raft/naming_instance_metadata/snapshot/snapshot_3.
 
-2026-12-02 18:04:47,654 INFO Deleting snapshot /home/nacos/data/protocol/raft/plugin_state/snapshot/snapshot_19.
+2026-12-13 15:43:51,639 INFO Deleting snapshot /home/nacos/data/protocol/raft/naming_instance_metadata/snapshot/snapshot_2.
 
-2026-12-02 18:04:47,656 INFO Truncated prefix logs in data path: /home/nacos/data/protocol/raft/plugin_state/log from log index 20 to 20, cost 0 ms.
+2026-12-13 15:43:51,642 INFO Truncated prefix logs in data path: /home/nacos/data/protocol/raft/naming_instance_metadata/log from log index 3 to 3, cost 0 ms.
 
-2026-12-02 18:05:29,142 INFO Deleting snapshot /home/nacos/data/protocol/raft/naming_service_metadata/snapshot/snapshot_20.
+2026-12-13 15:44:13,483 INFO Deleting snapshot /home/nacos/data/protocol/raft/plugin_state/snapshot/snapshot_3.
 
-2026-12-02 18:05:29,144 INFO Renaming /home/nacos/data/protocol/raft/naming_service_metadata/snapshot/temp to /home/nacos/data/protocol/raft/naming_service_metadata/snapshot/snapshot_20.
+2026-12-13 15:44:13,484 INFO Renaming /home/nacos/data/protocol/raft/plugin_state/snapshot/temp to /home/nacos/data/protocol/raft/plugin_state/snapshot/snapshot_3.
 
-2026-12-02 18:05:29,148 INFO Deleting snapshot /home/nacos/data/protocol/raft/naming_service_metadata/snapshot/snapshot_19.
+2026-12-13 15:44:13,486 INFO Deleting snapshot /home/nacos/data/protocol/raft/plugin_state/snapshot/snapshot_2.
 
-2026-12-02 18:05:29,153 INFO Truncated prefix logs in data path: /home/nacos/data/protocol/raft/naming_service_metadata/log from log index 20 to 20, cost 0 ms.
+2026-12-13 15:44:13,490 INFO Truncated prefix logs in data path: /home/nacos/data/protocol/raft/plugin_state/log from log index 3 to 3, cost 0 ms.
 
-2026-12-02 18:07:57,602 INFO Deleting snapshot /home/nacos/data/protocol/raft/naming_instance_metadata/snapshot/snapshot_20.
+2026-12-13 15:45:25,236 INFO Deleting snapshot /home/nacos/data/protocol/raft/naming_persistent_service/snapshot/snapshot_3.
 
-2026-12-02 18:07:57,603 INFO Renaming /home/nacos/data/protocol/raft/naming_instance_metadata/snapshot/temp to /home/nacos/data/protocol/raft/naming_instance_metadata/snapshot/snapshot_20.
+2026-12-13 15:45:25,237 INFO Renaming /home/nacos/data/protocol/raft/naming_persistent_service/snapshot/temp to /home/nacos/data/protocol/raft/naming_persistent_service/snapshot/snapshot_3.
 
-2026-12-02 18:07:57,605 INFO Deleting snapshot /home/nacos/data/protocol/raft/naming_instance_metadata/snapshot/snapshot_19.
+2026-12-13 15:45:25,238 INFO Deleting snapshot /home/nacos/data/protocol/raft/naming_persistent_service/snapshot/snapshot_2.
 
-2026-12-02 18:07:57,608 INFO Truncated prefix logs in data path: /home/nacos/data/protocol/raft/naming_instance_metadata/log from log index 20 to 20, cost 0 ms.
+2026-12-13 15:45:25,241 INFO Truncated prefix logs in data path: /home/nacos/data/protocol/raft/naming_persistent_service/log from log index 3 to 3, cost 0 ms.
 
-2026-12-02 18:24:43,236 INFO Truncated prefix logs in data path: /home/nacos/data/protocol/raft/naming_persistent_service_v2/log from log index 20 to 21, cost 1 ms.
+2026-12-13 16:06:28,627 INFO Truncated prefix logs in data path: /home/nacos/data/protocol/raft/naming_service_metadata/log from log index 3 to 4, cost 0 ms.
 
-2026-12-02 18:31:06,758 INFO Truncated prefix logs in data path: /home/nacos/data/protocol/raft/naming_persistent_service/log from log index 20 to 21, cost 0 ms.
+2026-12-13 16:09:34,785 INFO Truncated prefix logs in data path: /home/nacos/data/protocol/raft/naming_persistent_service_v2/log from log index 3 to 4, cost 0 ms.
 
-2026-12-02 18:31:31,071 INFO Truncated prefix logs in data path: /home/nacos/data/protocol/raft/lock_acquire_service_v2/log from log index 20 to 21, cost 0 ms.
+2026-12-13 16:10:33,995 INFO Truncated prefix logs in data path: /home/nacos/data/protocol/raft/lock_acquire_service_v2/log from log index 3 to 4, cost 0 ms.
 
-2026-12-02 18:34:47,541 INFO Truncated prefix logs in data path: /home/nacos/data/protocol/raft/plugin_state/log from log index 20 to 21, cost 0 ms.
+2026-12-13 16:13:51,482 INFO Truncated prefix logs in data path: /home/nacos/data/protocol/raft/naming_instance_metadata/log from log index 3 to 4, cost 0 ms.
 
-2026-12-02 18:35:29,022 INFO Truncated prefix logs in data path: /home/nacos/data/protocol/raft/naming_service_metadata/log from log index 20 to 21, cost 0 ms.
+2026-12-13 16:14:13,397 INFO Truncated prefix logs in data path: /home/nacos/data/protocol/raft/plugin_state/log from log index 3 to 4, cost 0 ms.
 
-2026-12-02 18:37:57,534 INFO Truncated prefix logs in data path: /home/nacos/data/protocol/raft/naming_instance_metadata/log from log index 20 to 21, cost 0 ms.
+2026-12-13 16:15:25,081 INFO Truncated prefix logs in data path: /home/nacos/data/protocol/raft/naming_persistent_service/log from log index 3 to 4, cost 0 ms.
 
-2026-12-02 18:54:43,134 INFO Truncated prefix logs in data path: /home/nacos/data/protocol/raft/naming_persistent_service_v2/log from log index 21 to 21, cost 0 ms.
-
-2026-12-02 19:01:06,657 INFO Truncated prefix logs in data path: /home/nacos/data/protocol/raft/naming_persistent_service/log from log index 21 to 21, cost 0 ms.
-
-2026-12-02 19:01:30,971 INFO Truncated prefix logs in data path: /home/nacos/data/protocol/raft/lock_acquire_service_v2/log from log index 21 to 21, cost 0 ms.
-
-2026-12-02 19:04:47,440 INFO Truncated prefix logs in data path: /home/nacos/data/protocol/raft/plugin_state/log from log index 21 to 21, cost 0 ms.
-
-2026-12-02 19:05:28,959 INFO Truncated prefix logs in data path: /home/nacos/data/protocol/raft/naming_service_metadata/log from log index 21 to 21, cost 1 ms.
-
-2026-12-02 19:07:57,405 INFO Truncated prefix logs in data path: /home/nacos/data/protocol/raft/naming_instance_metadata/log from log index 21 to 21, cost 0 ms.
-
-2026-12-02 19:24:43,002 INFO Truncated prefix logs in data path: /home/nacos/data/protocol/raft/naming_persistent_service_v2/log from log index 21 to 21, cost 0 ms.
-
-2026-12-02 19:31:06,520 INFO Truncated prefix logs in data path: /home/nacos/data/protocol/raft/naming_persistent_service/log from log index 21 to 21, cost 0 ms.
-
-2026-12-02 19:31:30,876 INFO Truncated prefix logs in data path: /home/nacos/data/protocol/raft/lock_acquire_service_v2/log from log index 21 to 21, cost 0 ms.
-
-2026-12-02 19:34:47,346 INFO Truncated prefix logs in data path: /home/nacos/data/protocol/raft/plugin_state/log from log index 21 to 21, cost 0 ms.
-
-2026-12-02 19:35:28,865 INFO Truncated prefix logs in data path: /home/nacos/data/protocol/raft/naming_service_metadata/log from log index 21 to 21, cost 0 ms.
-
-2026-12-02 19:37:57,320 INFO Truncated prefix logs in data path: /home/nacos/data/protocol/raft/naming_instance_metadata/log from log index 21 to 21, cost 0 ms.
-
-2026-12-02 19:54:42,913 INFO Truncated prefix logs in data path: /home/nacos/data/protocol/raft/naming_persistent_service_v2/log from log index 21 to 21, cost 0 ms.
-
-2026-12-02 20:01:06,434 INFO Truncated prefix logs in data path: /home/nacos/data/protocol/raft/naming_persistent_service/log from log index 21 to 21, cost 0 ms.
-
-2026-12-02 20:01:30,828 INFO Truncated prefix logs in data path: /home/nacos/data/protocol/raft/lock_acquire_service_v2/log from log index 21 to 21, cost 0 ms.
-
-2026-12-02 20:04:47,260 INFO Truncated prefix logs in data path: /home/nacos/data/protocol/raft/plugin_state/log from log index 21 to 21, cost 0 ms.
-
-2026-12-02 20:05:28,741 INFO Truncated prefix logs in data path: /home/nacos/data/protocol/raft/naming_service_metadata/log from log index 21 to 21, cost 0 ms.
-
-2026-12-02 20:07:57,254 INFO Truncated prefix logs in data path: /home/nacos/data/protocol/raft/naming_instance_metadata/log from log index 21 to 21, cost 0 ms.
-
-2026-12-04 17:18:27,160 INFO SPI service [com.alipay.sofa.jraft.JRaftServiceFactory - com.alipay.sofa.jraft.core.DefaultJRaftServiceFactory] loading.
-
-2026-12-04 17:18:27,242 INFO SPI service [com.alipay.sofa.jraft.rpc.RaftRpcFactory - com.alibaba.nacos.core.distributed.raft.grpc.NacosGrpcRaftRpcFactory] loading.
-
-2026-12-04 17:18:27,638 INFO SPI service [com.alipay.sofa.jraft.util.JRaftSignalHandler - com.alipay.sofa.jraft.NodeDescribeSignalHandler] loading.
-
-2026-12-04 17:18:27,639 INFO SPI service [com.alipay.sofa.jraft.util.JRaftSignalHandler - com.alipay.sofa.jraft.NodeMetricsSignalHandler] loading.
-
-2026-12-04 17:18:27,640 INFO SPI service [com.alipay.sofa.jraft.util.JRaftSignalHandler - com.alipay.sofa.jraft.ThreadPoolMetricsSignalHandler] loading.
-
-2026-12-04 17:18:27,644 INFO SPI service [com.alipay.sofa.jraft.util.timer.RaftTimerFactory - com.alipay.sofa.jraft.util.timer.DefaultRaftTimerFactory] loading.
-
-2026-12-04 17:18:27,652 INFO The number of active nodes increment to 1.
-
-2026-12-04 17:18:27,898 INFO Truncated prefix logs in data path: /home/nacos/data/protocol/raft/naming_persistent_service_v2/log from log index 0 to 21, cost 1 ms.
-
-2026-12-04 17:18:27,904 INFO Starts FSMCaller successfully.
-
-2026-12-04 17:18:27,914 INFO Loading snapshot, meta=last_included_index: 20
-last_included_term: 20
-peers: "9f2226e67012:7848"
-.
-
-2026-12-04 17:18:27,960 INFO Node <naming_persistent_service_v2/9f2226e67012:7848> onSnapshotLoadDone, last_included_index: 20
-last_included_term: 20
-peers: "9f2226e67012:7848"
-
-
-2026-12-04 17:18:27,961 INFO Node <naming_persistent_service_v2/9f2226e67012:7848> target priority value has changed from: 0, to: -1.
-
-2026-12-04 17:18:27,964 INFO Truncated prefix logs in data path: /home/nacos/data/protocol/raft/naming_persistent_service_v2/log from log index 21 to 21, cost 0 ms.
-
-2026-12-04 17:18:27,964 INFO Node <naming_persistent_service_v2/9f2226e67012:7848> init ballot box's lastCommittedIndex=20.
-
-2026-12-04 17:18:27,973 INFO Node <naming_persistent_service_v2/9f2226e67012:7848> init, term=20, lastLogId=LogId [index=20, term=20], conf=9f2226e67012:7848, oldConf=.
-
-2026-12-04 17:18:27,976 INFO Node <naming_persistent_service_v2/9f2226e67012:7848> start vote and grant vote self, term=20.
-
-2026-12-04 17:18:27,989 INFO Save raft meta, path=/home/nacos/data/protocol/raft/naming_persistent_service_v2/meta-data, term=21, votedFor=9f2226e67012:7848, cost time=10 ms
-
-2026-12-04 17:18:27,990 INFO Node <naming_persistent_service_v2/9f2226e67012:7848> become leader of group, term=21, conf=9f2226e67012:7848, oldConf=.
-
-2026-12-04 17:18:27,994 INFO -Djraft.recyclers.maxCapacityPerThread: 4096.
-
-2026-12-04 17:18:27,997 INFO Start the RaftGroupService successfully.
-
-2026-12-04 17:18:28,008 INFO onLeaderStart: term=21.
-
-2026-12-04 17:18:28,014 INFO The number of active nodes increment to 2.
-
-2026-12-04 17:18:28,050 INFO Truncated prefix logs in data path: /home/nacos/data/protocol/raft/naming_persistent_service/log from log index 0 to 21, cost 0 ms.
-
-2026-12-04 17:18:28,051 INFO Starts FSMCaller successfully.
-
-2026-12-04 17:18:28,053 INFO Loading snapshot, meta=last_included_index: 20
-last_included_term: 20
-peers: "9f2226e67012:7848"
-.
-
-2026-12-04 17:18:28,054 INFO Node <naming_persistent_service/9f2226e67012:7848> onSnapshotLoadDone, last_included_index: 20
-last_included_term: 20
-peers: "9f2226e67012:7848"
-
-
-2026-12-04 17:18:28,055 INFO Node <naming_persistent_service/9f2226e67012:7848> target priority value has changed from: 0, to: -1.
-
-2026-12-04 17:18:28,056 INFO Node <naming_persistent_service/9f2226e67012:7848> init ballot box's lastCommittedIndex=20.
-
-2026-12-04 17:18:28,058 INFO Node <naming_persistent_service/9f2226e67012:7848> init, term=20, lastLogId=LogId [index=20, term=20], conf=9f2226e67012:7848, oldConf=.
-
-2026-12-04 17:18:28,059 INFO Truncated prefix logs in data path: /home/nacos/data/protocol/raft/naming_persistent_service/log from log index 21 to 21, cost 0 ms.
-
-2026-12-04 17:18:28,059 INFO Node <naming_persistent_service/9f2226e67012:7848> start vote and grant vote self, term=20.
-
-2026-12-04 17:18:28,063 INFO Save raft meta, path=/home/nacos/data/protocol/raft/naming_persistent_service/meta-data, term=21, votedFor=9f2226e67012:7848, cost time=2 ms
-
-2026-12-04 17:18:28,063 INFO Node <naming_persistent_service/9f2226e67012:7848> become leader of group, term=21, conf=9f2226e67012:7848, oldConf=.
-
-2026-12-04 17:18:28,064 INFO Start the RaftGroupService successfully.
-
-2026-12-04 17:18:28,065 INFO onLeaderStart: term=21.
-
-2026-12-04 17:18:28,079 INFO The number of active nodes increment to 3.
-
-2026-12-04 17:18:28,129 INFO Truncated prefix logs in data path: /home/nacos/data/protocol/raft/naming_instance_metadata/log from log index 0 to 21, cost 1 ms.
-
-2026-12-04 17:18:28,130 INFO Starts FSMCaller successfully.
-
-2026-12-04 17:18:28,131 INFO Loading snapshot, meta=last_included_index: 20
-last_included_term: 20
-peers: "9f2226e67012:7848"
-.
-
-2026-12-04 17:18:28,133 INFO Node <naming_instance_metadata/9f2226e67012:7848> onSnapshotLoadDone, last_included_index: 20
-last_included_term: 20
-peers: "9f2226e67012:7848"
-
-
-2026-12-04 17:18:28,133 INFO Node <naming_instance_metadata/9f2226e67012:7848> target priority value has changed from: 0, to: -1.
-
-2026-12-04 17:18:28,134 INFO Node <naming_instance_metadata/9f2226e67012:7848> init ballot box's lastCommittedIndex=20.
-
-2026-12-04 17:18:28,136 INFO Node <naming_instance_metadata/9f2226e67012:7848> init, term=20, lastLogId=LogId [index=20, term=20], conf=9f2226e67012:7848, oldConf=.
-
-2026-12-04 17:18:28,140 INFO Node <naming_instance_metadata/9f2226e67012:7848> start vote and grant vote self, term=20.
-
-2026-12-04 17:18:28,141 INFO Truncated prefix logs in data path: /home/nacos/data/protocol/raft/naming_instance_metadata/log from log index 21 to 21, cost 0 ms.
-
-2026-12-04 17:18:28,145 INFO Save raft meta, path=/home/nacos/data/protocol/raft/naming_instance_metadata/meta-data, term=21, votedFor=9f2226e67012:7848, cost time=3 ms
-
-2026-12-04 17:18:28,145 INFO Node <naming_instance_metadata/9f2226e67012:7848> become leader of group, term=21, conf=9f2226e67012:7848, oldConf=.
-
-2026-12-04 17:18:28,146 INFO Start the RaftGroupService successfully.
-
-2026-12-04 17:18:28,148 INFO onLeaderStart: term=21.
-
-2026-12-04 17:18:28,150 INFO The number of active nodes increment to 4.
-
-2026-12-04 17:18:28,199 INFO Truncated prefix logs in data path: /home/nacos/data/protocol/raft/naming_service_metadata/log from log index 0 to 21, cost 1 ms.
-
-2026-12-04 17:18:28,200 INFO Starts FSMCaller successfully.
-
-2026-12-04 17:18:28,201 INFO Loading snapshot, meta=last_included_index: 20
-last_included_term: 20
-peers: "9f2226e67012:7848"
-.
-
-2026-12-04 17:18:28,203 INFO Node <naming_service_metadata/9f2226e67012:7848> onSnapshotLoadDone, last_included_index: 20
-last_included_term: 20
-peers: "9f2226e67012:7848"
-
-
-2026-12-04 17:18:28,204 INFO Node <naming_service_metadata/9f2226e67012:7848> target priority value has changed from: 0, to: -1.
-
-2026-12-04 17:18:28,204 INFO Node <naming_service_metadata/9f2226e67012:7848> init ballot box's lastCommittedIndex=20.
-
-2026-12-04 17:18:28,206 INFO Node <naming_service_metadata/9f2226e67012:7848> init, term=20, lastLogId=LogId [index=20, term=20], conf=9f2226e67012:7848, oldConf=.
-
-2026-12-04 17:18:28,206 INFO Truncated prefix logs in data path: /home/nacos/data/protocol/raft/naming_service_metadata/log from log index 21 to 21, cost 0 ms.
-
-2026-12-04 17:18:28,207 INFO Node <naming_service_metadata/9f2226e67012:7848> start vote and grant vote self, term=20.
-
-2026-12-04 17:18:28,211 INFO Save raft meta, path=/home/nacos/data/protocol/raft/naming_service_metadata/meta-data, term=21, votedFor=9f2226e67012:7848, cost time=3 ms
-
-2026-12-04 17:18:28,211 INFO Node <naming_service_metadata/9f2226e67012:7848> become leader of group, term=21, conf=9f2226e67012:7848, oldConf=.
-
-2026-12-04 17:18:28,212 INFO Start the RaftGroupService successfully.
-
-2026-12-04 17:18:28,214 INFO onLeaderStart: term=21.
-
-2026-12-04 17:18:29,103 INFO The number of active nodes increment to 5.
-
-2026-12-04 17:18:29,154 INFO Truncated prefix logs in data path: /home/nacos/data/protocol/raft/lock_acquire_service_v2/log from log index 0 to 21, cost 1 ms.
-
-2026-12-04 17:18:29,155 INFO Starts FSMCaller successfully.
-
-2026-12-04 17:18:29,156 INFO Loading snapshot, meta=last_included_index: 20
-last_included_term: 20
-peers: "9f2226e67012:7848"
-.
-
-2026-12-04 17:18:29,160 INFO Node <lock_acquire_service_v2/9f2226e67012:7848> onSnapshotLoadDone, last_included_index: 20
-last_included_term: 20
-peers: "9f2226e67012:7848"
-
-
-2026-12-04 17:18:29,161 INFO Node <lock_acquire_service_v2/9f2226e67012:7848> target priority value has changed from: 0, to: -1.
-
-2026-12-04 17:18:29,161 INFO Node <lock_acquire_service_v2/9f2226e67012:7848> init ballot box's lastCommittedIndex=20.
-
-2026-12-04 17:18:29,163 INFO Node <lock_acquire_service_v2/9f2226e67012:7848> init, term=20, lastLogId=LogId [index=20, term=20], conf=9f2226e67012:7848, oldConf=.
-
-2026-12-04 17:18:29,164 INFO Node <lock_acquire_service_v2/9f2226e67012:7848> start vote and grant vote self, term=20.
-
-2026-12-04 17:18:29,165 INFO Truncated prefix logs in data path: /home/nacos/data/protocol/raft/lock_acquire_service_v2/log from log index 21 to 21, cost 1 ms.
-
-2026-12-04 17:18:29,167 INFO Save raft meta, path=/home/nacos/data/protocol/raft/lock_acquire_service_v2/meta-data, term=21, votedFor=9f2226e67012:7848, cost time=3 ms
-
-2026-12-04 17:18:29,168 INFO Node <lock_acquire_service_v2/9f2226e67012:7848> become leader of group, term=21, conf=9f2226e67012:7848, oldConf=.
-
-2026-12-04 17:18:29,169 INFO Start the RaftGroupService successfully.
-
-2026-12-04 17:18:29,171 INFO onLeaderStart: term=21.
-
-2026-12-04 17:18:29,281 INFO The number of active nodes increment to 6.
-
-2026-12-04 17:18:29,334 INFO Truncated prefix logs in data path: /home/nacos/data/protocol/raft/plugin_state/log from log index 0 to 21, cost 1 ms.
-
-2026-12-04 17:18:29,335 INFO Starts FSMCaller successfully.
-
-2026-12-04 17:18:29,337 INFO Loading snapshot, meta=last_included_index: 20
-last_included_term: 20
-peers: "9f2226e67012:7848"
-.
-
-2026-12-04 17:18:29,342 INFO Node <plugin_state/9f2226e67012:7848> onSnapshotLoadDone, last_included_index: 20
-last_included_term: 20
-peers: "9f2226e67012:7848"
-
-
-2026-12-04 17:18:29,343 INFO Node <plugin_state/9f2226e67012:7848> target priority value has changed from: 0, to: -1.
-
-2026-12-04 17:18:29,343 INFO Node <plugin_state/9f2226e67012:7848> init ballot box's lastCommittedIndex=20.
-
-2026-12-04 17:18:29,345 INFO Node <plugin_state/9f2226e67012:7848> init, term=20, lastLogId=LogId [index=20, term=20], conf=9f2226e67012:7848, oldConf=.
-
-2026-12-04 17:18:29,347 INFO Node <plugin_state/9f2226e67012:7848> start vote and grant vote self, term=20.
-
-2026-12-04 17:18:29,347 INFO Truncated prefix logs in data path: /home/nacos/data/protocol/raft/plugin_state/log from log index 21 to 21, cost 0 ms.
-
-2026-12-04 17:18:29,352 INFO Save raft meta, path=/home/nacos/data/protocol/raft/plugin_state/meta-data, term=21, votedFor=9f2226e67012:7848, cost time=4 ms
-
-2026-12-04 17:18:29,352 INFO Node <plugin_state/9f2226e67012:7848> become leader of group, term=21, conf=9f2226e67012:7848, oldConf=.
-
-2026-12-04 17:18:29,353 INFO Start the RaftGroupService successfully.
-
-2026-12-04 17:18:29,355 INFO onLeaderStart: term=21.
-
-2026-12-04 17:33:53,456 INFO Deleting snapshot /home/nacos/data/protocol/raft/plugin_state/snapshot/snapshot_21.
-
-2026-12-04 17:33:53,456 INFO Renaming /home/nacos/data/protocol/raft/plugin_state/snapshot/temp to /home/nacos/data/protocol/raft/plugin_state/snapshot/snapshot_21.
-
-2026-12-04 17:33:53,458 INFO Deleting snapshot /home/nacos/data/protocol/raft/plugin_state/snapshot/snapshot_20.
-
-2026-12-04 17:33:53,463 INFO Truncated prefix logs in data path: /home/nacos/data/protocol/raft/plugin_state/log from log index 21 to 21, cost 1 ms.
-
-2026-12-04 17:36:57,952 INFO Deleting snapshot /home/nacos/data/protocol/raft/naming_persistent_service_v2/snapshot/snapshot_21.
-
-2026-12-04 17:36:57,953 INFO Renaming /home/nacos/data/protocol/raft/naming_persistent_service_v2/snapshot/temp to /home/nacos/data/protocol/raft/naming_persistent_service_v2/snapshot/snapshot_21.
-
-2026-12-04 17:36:57,954 INFO Deleting snapshot /home/nacos/data/protocol/raft/naming_persistent_service_v2/snapshot/snapshot_20.
-
-2026-12-04 17:36:57,957 INFO Truncated prefix logs in data path: /home/nacos/data/protocol/raft/naming_persistent_service_v2/log from log index 21 to 21, cost 0 ms.
-
-2026-12-04 17:38:43,339 INFO Deleting snapshot /home/nacos/data/protocol/raft/naming_persistent_service/snapshot/snapshot_21.
-
-2026-12-04 17:38:43,339 INFO Renaming /home/nacos/data/protocol/raft/naming_persistent_service/snapshot/temp to /home/nacos/data/protocol/raft/naming_persistent_service/snapshot/snapshot_21.
-
-2026-12-04 17:38:43,341 INFO Deleting snapshot /home/nacos/data/protocol/raft/naming_persistent_service/snapshot/snapshot_20.
-
-2026-12-04 17:38:43,344 INFO Truncated prefix logs in data path: /home/nacos/data/protocol/raft/naming_persistent_service/log from log index 21 to 21, cost 0 ms.
-
-2026-12-04 17:42:00,650 INFO Deleting snapshot /home/nacos/data/protocol/raft/naming_instance_metadata/snapshot/snapshot_21.
-
-2026-12-04 17:42:00,650 INFO Renaming /home/nacos/data/protocol/raft/naming_instance_metadata/snapshot/temp to /home/nacos/data/protocol/raft/naming_instance_metadata/snapshot/snapshot_21.
-
-2026-12-04 17:42:00,651 INFO Deleting snapshot /home/nacos/data/protocol/raft/naming_instance_metadata/snapshot/snapshot_20.
-
-2026-12-04 17:42:00,654 INFO Truncated prefix logs in data path: /home/nacos/data/protocol/raft/naming_instance_metadata/log from log index 21 to 21, cost 0 ms.
-
-2026-12-04 17:45:03,386 INFO Deleting snapshot /home/nacos/data/protocol/raft/lock_acquire_service_v2/snapshot/snapshot_21.
-
-2026-12-04 17:45:03,387 INFO Renaming /home/nacos/data/protocol/raft/lock_acquire_service_v2/snapshot/temp to /home/nacos/data/protocol/raft/lock_acquire_service_v2/snapshot/snapshot_21.
-
-2026-12-04 17:45:03,388 INFO Deleting snapshot /home/nacos/data/protocol/raft/lock_acquire_service_v2/snapshot/snapshot_20.
-
-2026-12-04 17:45:03,391 INFO Truncated prefix logs in data path: /home/nacos/data/protocol/raft/lock_acquire_service_v2/log from log index 21 to 21, cost 0 ms.
-
-2026-12-04 17:46:39,112 INFO Deleting snapshot /home/nacos/data/protocol/raft/naming_service_metadata/snapshot/snapshot_21.
-
-2026-12-04 17:46:39,113 INFO Renaming /home/nacos/data/protocol/raft/naming_service_metadata/snapshot/temp to /home/nacos/data/protocol/raft/naming_service_metadata/snapshot/snapshot_21.
-
-2026-12-04 17:46:39,114 INFO Deleting snapshot /home/nacos/data/protocol/raft/naming_service_metadata/snapshot/snapshot_20.
-
-2026-12-04 17:46:39,117 INFO Truncated prefix logs in data path: /home/nacos/data/protocol/raft/naming_service_metadata/log from log index 21 to 21, cost 0 ms.
+2026-12-13 16:36:28,562 INFO Truncated prefix logs in data path: /home/nacos/data/protocol/raft/naming_service_metadata/log from log index 4 to 4, cost 0 ms.
 

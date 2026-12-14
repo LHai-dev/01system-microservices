@@ -14,7 +14,7 @@ public class SecurityConfiguration {
     @Bean
     public SecurityFilterChain applyFilterChain(HttpSecurity httpSecurity) {
         //1.
-        httpSecurity.authorizeHttpRequests(endpoint -> endpoint.requestMatchers("/nacos/config").permitAll().anyRequest().authenticated());
+        httpSecurity.authorizeHttpRequests(endpoint -> endpoint.requestMatchers("/nacos/config", "/actuator/health", "/actuator/prometheus").permitAll().anyRequest().authenticated());
         //2.
         httpSecurity.sessionManagement(session -> session.sessionCreationPolicy(SessionCreationPolicy.STATELESS));
         //3. disable csrf generate token

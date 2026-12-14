@@ -19,18 +19,19 @@ import java.util.Optional;
 public class OrderRepositoryAdapter implements OrderRepository {
 
     private final OrderJpaRepository orderJpaRepository;
-    private final OrderPersistenceMapper orderMapper;
+    private final OrderPersistenceMapper orderPersistenceMapper;
 
     @Override
     @Transactional(readOnly = true)
     public Optional<Order> findById(OrderId orderId) {
-        return orderJpaRepository.findById(orderId.value()).map(orderMapper::orderEntityToOrder);
+        return orderJpaRepository.findById(orderId.value())
+                .map(orderPersistenceMapper::orderEntityToOrder);
     }
 
     @Override
     public void updatePaymentState(Order order, OrderStatus previousStatus) {
         int updated = orderJpaRepository.updatePaymentState(order.getId().value(), previousStatus,
-                order.getOrderStatus(), orderMapper.mapFailureMessages(order.getFailureMessages()));
+                order.getOrderStatus(), orderPersistenceMapper.mapFailureMessages(order.getFailureMessages()));
         if (updated == 0) {
             throw new OrderDomainException("Order status changed concurrently: " + order.getId().value());
         }
@@ -38,12 +39,12 @@ public class OrderRepositoryAdapter implements OrderRepository {
 
     @Override
     public Order saveOrder(Order order) {
-        OrderEntity orderEntity = orderMapper.orderToOrderEntity(order);
+        OrderEntity orderEntity = orderPersistenceMapper.orderToOrderEntity(order);
 
         // Back-references must be set before save: order is part of OrderItemEntity's composite id.
         orderEntity.getOrderAddress().setOrder(orderEntity);
         orderEntity.getItems().forEach(orderItemEntity -> orderItemEntity.setOrder(orderEntity));
 
-        return orderMapper.orderEntityToOrder(orderJpaRepository.save(orderEntity));
+        return orderPersistenceMapper.orderEntityToOrder(orderJpaRepository.save(orderEntity));
     }
 }

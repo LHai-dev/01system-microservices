@@ -20,7 +20,6 @@
         <dependency>
             <groupId>com.mptc.training</groupId>
             <artifactId>common-rocketmq</artifactId>
-            <version>0.0.1-SNAPSHOT</version>
         </dependency>
     </dependencies>
 </project>
